@@ -42,13 +42,13 @@ Places where Flatpak discussion takes place:
 
 Releases will appear at: https://github.com/flatpak/flatpak/releases
 
-Here is a list of [outstanding tasks](../Tasks).
+Here is a list of [outstanding tasks](../wiki/Tasks).
 
 ## Technical notes
 
- * [Sandbox implementation](../Sandbox)
- * [Application and runtime metadata](../Metadata)
- * [Application filesystem](../Filesystem)
+ * [Sandbox implementation](../wiki/Sandbox)
+ * [Application and runtime metadata](../wiki/Metadata)
+ * [Application filesystem](../wiki/Filesystem)
 
 ## Host system requirements
 
