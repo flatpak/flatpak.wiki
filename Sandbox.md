@@ -152,4 +152,4 @@ There are some initial designs for [the Portal user experience for GNOME](https:
 
 Existing portal APIs:
 
- * [Document Portal](../DocumentPortal)
+ * [Document Portal](../wiki/DocumentPortal)
