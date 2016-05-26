@@ -3,9 +3,10 @@ This page describes the sandbox implementation of Flatpak as it currently exists
 Flatpak uses a helper called flatpak-helper to set up the sandbox. flatpak-helper needs the CAP_SYSADMIN and CAP_MKNOD
 capabilities. It can either be installed with these file capabilities, or setuid root, in which case it will acquire the capabilities it needs and then go back to the real user id.
 
-## Current sandbox
+## The current Flatpak sandbox
 
-The current default sandbox of flatpak setup is:
+The current default sandbox of Flatpak setup is:
+
  * All processes run as the user with no capabilities
  * All processes run in a transient systemd user scope with the name flatpak-$appid-$pid
  * A filesystem namespace where:
@@ -73,7 +74,7 @@ Optionally there are flags to:
  * Bind mount run/user/$uid/flatpak-monitor to get resolv.conf and localtime updates. This also sets the TZ environment variable so that glibc picks up the new localtime.
  * Bind mount the host /dev/dri
 
-## More Sandboxing we want
+## More sandboxing we want
 
 There are a few things we could to to further sandbox applications that we're not doing today.
 
