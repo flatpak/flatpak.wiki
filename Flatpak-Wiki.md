@@ -1,5 +1,3 @@
-# Flatpak
-
 Welcome! 
 These wiki pages include information that is primarily for Flatpak developers. However, this might be interesting if you want to know about how Flatpak works.
 
