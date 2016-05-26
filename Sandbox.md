@@ -1,13 +1,13 @@
-This page describes the sandbox implementation of xdg-app as it currently exists, and how we want to have it work, as well as what we need to change in the Linux environment for this to work.
+This page describes the sandbox implementation of Flatpak as it currently exists, and how we want to have it work, as well as what we need to change in the Linux environment for this to work.
 
-xdg-app uses a helper called xdg-app-helper to set up the sandbox. xdg-app-helper needs the CAP_SYSADMIN and CAP_MKNOD
+Flatpak uses a helper called flatpak-helper to set up the sandbox. flatpak-helper needs the CAP_SYSADMIN and CAP_MKNOD
 capabilities. It can either be installed with these file capabilities, or setuid root, in which case it will acquire the capabilities it needs and then go back to the real user id.
 
 ## Current sandbox
 
-The current default sandbox of xdg-app setup is:
+The current default sandbox of flatpak setup is:
  * All processes run as the user with no capabilities
- * All processes run in a transient systemd user scope with the name xdg-app-$appid-$pid
+ * All processes run in a transient systemd user scope with the name flatpak-$appid-$pid
  * A filesystem namespace where:
    * / is a private tmpfs not visible anywhere else. This is pivot_root:ed into so it is the new / and all other mounts from the host are unmounted from the namespace.
    * /usr is a bind mount of the runtime
@@ -23,7 +23,7 @@ The current default sandbox of xdg-app setup is:
    * /etc has
      * passwd & group bind mounted from host
      * machine-id bind mounted from host
-     * resolve.conf symlinked to /run/user/$pid/xdg-app-monitor/resolv.conf
+     * resolve.conf symlinked to /run/user/$pid/flatpak-monitor/resolv.conf
      * everything else in /usr/etc has a symlink from /etc
    * All mounts are nosuid
    * All mounts are nodev except:
@@ -48,8 +48,8 @@ The current default sandbox of xdg-app setup is:
    * XDG_DATA_DIRS=/app/share:/usr/share
    * XDG_RUNTIME_DIR=/run/user/$pid
 
-There is also a dbus-activated service (xdg-app-session-helper) in the user session (outside the sandbox) which
-monitors /etc/resolv.conf and /etc/localtime and copies them to /run/user/$uid/xdg-app-monitor/ every time they
+There is also a dbus-activated service (flatpak-session-helper) in the user session (outside the sandbox) which
+monitors /etc/resolv.conf and /etc/localtime and copies them to /run/user/$uid/flatpak-monitor/ every time they
 change. If this directory is mounted into the sandbox, system setting changes are propagated to the app.
 
 Optionally there are flags to:
@@ -70,7 +70,7 @@ Optionally there are flags to:
    * wayland compositor
    * X11 unix domain socket
  * Bind mount /run/user/$uid/dconf directory if the home directory is visible to the user
- * Bind mount run/user/$uid/xdg-app-monitor to get resolv.conf and localtime updates. This also sets the TZ environment variable so that glibc picks up the new localtime.
+ * Bind mount run/user/$uid/flatpak-monitor to get resolv.conf and localtime updates. This also sets the TZ environment variable so that glibc picks up the new localtime.
  * Bind mount the host /dev/dri
 
 ## More Sandboxing we want
