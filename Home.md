@@ -52,5 +52,5 @@ Here is a list of [outstanding tasks](../wiki/Tasks).
 ## Host system requirements
 
 OSTree uses hardlinks, but has otherwise very little requirements on the underlying filesystem.
-The sandbox setup code is using kernel namespaces, the clone() syscall, and bind mounts.
+The sandbox setup code is using kernel namespaces, the clone() syscall, seccomp filters, bind mounts, as well as cgroups and systemd --user.
 In order to provide access to services like X11, Wayland, D-Bus or pulseaudio, these services must be present in the user session, of course.
