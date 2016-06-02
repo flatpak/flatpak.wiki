@@ -40,6 +40,7 @@ The current default sandbox of Flatpak setup is:
  * A private pid namespace with a minimal init process that reaps zombies
  * PR_SET_NO_NEW_PRIVS set so that execve() can never raise privileges for any child
  * A watcher monitor that exits when pid 2 (the initial process) of the app exits, returning its exit status
+ * A private user namespace
  * A private ipc namespace
  * A private network namespace with only an ipv4 loopback device
  * A session dbus socket is available which goes through a filtering proxy. The app is allowed to own its own app id, and sub-names on the bus, and is only allowed to talk to org.freedesktop.DBus.
@@ -79,10 +80,6 @@ Optionally there are flags to:
 
 There are a few things we could to to further sandbox applications that we're not doing today.
 
-### user namespaces
-
-If user namespaces are available we could use it to avoid having to have a setuid helper. It would also let us limit access between users.
-
 ### kdbus
 
 kdbus policies allow us to add per-name (or per-name-with-wildcard) policies of can-own, can-see, can-talk-to.
@@ -91,6 +88,8 @@ what the app can do.
 
 A good policy would be that apps can own their own id as a name, as well as see and talk to the bus and a few dbus
 apis that we deem "safe".
+
+We are currently approximating the kdbus policy features using a filtering D-Bus proxy, but this adds extra overhead for every D-Bus message.
 
 ### SELinux
 
