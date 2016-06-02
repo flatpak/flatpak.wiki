@@ -1,7 +1,7 @@
 This page describes the sandbox implementation of Flatpak as it currently exists, and how we want to have it work, as well as what we need to change in the Linux environment for this to work.
 
-Flatpak uses a helper called flatpak-helper to set up the sandbox. flatpak-helper needs the CAP_SYSADMIN and CAP_MKNOD
-capabilities. It can either be installed with these file capabilities, or setuid root, in which case it will acquire the capabilities it needs and then go back to the real user id.
+Flatpak uses a helper called flatpak-bwrap (borrowed from project atomic's [bubblewrap](https://github.com/projectatomic/bubblewrap)) to set up the sandbox. flatpak-bwrap needs
+the CAP_SYSADMIN and CAP_MKNOD capabilities. It can either be installed with these file capabilities, or setuid root, in which case it will acquire the capabilities it needs and then go back to the real user id.
 
 ## The current Flatpak sandbox
 
@@ -41,7 +41,7 @@ The current default sandbox of Flatpak setup is:
  * A watcher monitor that exits when pid 2 (the initial process) of the app exits, returning its exit status
  * A private ipc namespace
  * A private network namespace with only an ipv4 loopback device
- * A session dbus socket is availible which goes through a filtering proxy. The app is allowed to own its own app id, and sub-names on the bus, and is only allowed to talk to org.freedesktop.DBus.
+ * A session dbus socket is available which goes through a filtering proxy. The app is allowed to own its own app id, and sub-names on the bus, and is only allowed to talk to org.freedesktop.DBus.
  * Environment variables set:
    * PATH=/app/bin:/usr/bin
    * LD_LIBRARY_PATH=/app/lib
