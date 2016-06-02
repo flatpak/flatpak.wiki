@@ -2,7 +2,7 @@ Much more remains to be done. Here is an unsorted list of tasks. This list is ba
 
  * Create app bundles for a few 'real' apps: firefox, chromium, libreoffice (in progress)
  * Create one or two alternative runtimes to verify the machinery further (Mate ? KDE ?) (Dan Vratil is working on KDE)
- * Make sure xdg-app works on top of Fedora Atomic Host; need to add gnome-shell, gdm, etc on the host side
+ * Make sure Flatpak works on top of Fedora Atomic Host; need to add gnome-shell, gdm, etc on the host side
  * Investigate how distributions can provide their own build of the 'Gnome' runtime.
  * Speed up the initial download of applications. [In progress](https://bugzilla.gnome.org/show_bug.cgi?id=721799)
  * Documentation
