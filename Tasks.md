@@ -6,9 +6,9 @@ Much more remains to be done. Here is an unsorted list of tasks. This list is ba
  * Investigate how distributions can provide their own build of the 'Gnome' runtime.
  * Speed up the initial download of applications. [In progress](https://bugzilla.gnome.org/show_bug.cgi?id=721799)
  * Documentation
-  * Document app bundle format. [In progress](../Filesystem)
-  * Document the sandboxing. [In progress](../Sandbox)
-  * Document requirements on the host system. [In progress](../Home)
+  * Document app bundle format. [In progress](./Filesystem)
+  * Document the sandboxing. [In progress](./Sandbox)
+  * Document requirements on the host system. [In progress](./Home)
   * Document how to build runtimes.
  * Integrate with gnome-software
   * Install matching locales when the user changes session language.
