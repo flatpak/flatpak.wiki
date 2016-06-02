@@ -36,6 +36,7 @@ The current default sandbox of Flatpak setup is:
      * /proc (except /proc/sys, proc/sysrq-trigger, /proc/irq and /proc/bus which are read-only)
      * /dev/pts
      * /dev/shm
+ * Seccomp is used to disable unnecessary system calls
  * A private pid namespace with a minimal init process that reaps zombies
  * PR_SET_NO_NEW_PRIVS set so that execve() can never raise privileges for any child
  * A watcher monitor that exits when pid 2 (the initial process) of the app exits, returning its exit status
@@ -81,26 +82,6 @@ There are a few things we could to to further sandbox applications that we're no
 ### user namespaces
 
 If user namespaces are available we could use it to avoid having to have a setuid helper. It would also let us limit access between users.
-
-### seccomp
-
-This allows us to forbid certain syscalls, for instance all kexec and module loading syscalls, as well as
-iffy things like open_by_handle_at, swapon, etc. We can also limit socket use so that old crufty network systems
-like appletalk don't work.
-
-Doing this should be easy, but I'm not sure what the runtime overhead cost is per syscall.
-
-Existing uses of seccomp that can be used for inspiration are [[http://cgit.freedesktop.org/systemd/systemd/tree/src/nspawn/nspawn.c#n2482||here]] and [[https://github.com/sandstorm-io/sandstorm/blob/master/src/sandstorm/supervisor.c%2B%2B||here]]
-
-### cgroups
-
-We don't currently use cgroups because the kernel APIs are horrible. The proper solution is to use systemd --user
-in the session and then use the equivalent dbus api to `systemd-run --scope --user`. Unfortunately that does not
-work at the moment as the user systemd does not listen to the session bus. systemd-run uses a private socket which
-seems like a bit of a hack. Hopefully this will be fixed with kdbus.
-
-If we had cgroups that makes for a very nice identifier for the running application instance. It would also allow
-us to set a device cgroup to limit the set of device node types the app could open.
 
 ### kdbus
 
