@@ -41,7 +41,7 @@ Places where Flatpak discussion takes place:
 
 Releases will appear at: https://github.com/flatpak/flatpak/releases
 
-Here is a list of [outstanding tasks](../wiki/Tasks).
+Here is a list of [outstanding tasks](https://github.com/flatpak/flatpak/issues).
 
 ## Technical notes
 
