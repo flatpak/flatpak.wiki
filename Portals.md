@@ -1,7 +1,7 @@
 Portals are high-level session bus APIs that provide selective access to resources to sandboxed applications. The implicit expectation of portals is that the user will always be involved in granting or rejecting a portal request,
 thus most portal APIs will lead to user interaction in the form of dialogs.
 
-Since such dialogs must fit into the user experience of the desktop shell, the portal APIs are implemented by a generic frontend which calls out to desktop-specific implementations that provide the actual UI. The bus name through which the portal APIs are available is `org.freedesktop.portal.!Desktop`, with the object path `/org/freedesktop/portal/desktop` implementing the various portal interfaces.
+Since such dialogs must fit into the user experience of the desktop shell, the portal APIs are implemented by a generic frontend called xdg-desktop-portal which calls out to desktop-specific implementations that provide the actual UI. The bus name through which the portal APIs are available is `org.freedesktop.portal.!Desktop`, with the object path `/org/freedesktop/portal/desktop` implementing the various portal interfaces.
 
 ## The FileChooser portal
 
@@ -105,3 +105,25 @@ The second parameter (`u`) is a response code, with the following meaning:
 The third parameter (`s`) is the uri for the selected file, or "" if no file was selected.
 
 The fourth parameter (`a{sv}`) is currently unused.
+
+## Implementing portals
+
+The xdg-desktop-portal frontend is registering portal implementations by loading key files from `/usr/share/flatpak/portals/`. The key files must have a .portal extension and look like this:
+
+    [portal]
+    DBusName=org.freedesktop.impl.portal.desktop.gtk
+    Interfaces=org.freedesktop.portal.FileChooser
+    UseIn=gnome
+
+The following keys are required in the portal group:
+ * DBusName: The name that the backend is taking on the bus
+ * Interfaces: List of portal interfaces that the backend implements
+ * UseIn: List of desktop identifiers for which this backend is suitable, matched against the `XDG_SESSION_DESKTOP` environment variable
+
+The backend is expected to implemement the `impl` interfaces corresponding to the portal interfaces that it supports, at the object path `/org/freedesktop/portal/desktop`.
+
+The `impl` interface name for a portal interface is obtained by replacing the `org.freedesktop.portal.` prefix with `org.freedesktop.impl.portal.`.
+
+The `impl` interface has all the same methods as the portal interface, with two additional string parameters prepended to the argument list: the first string is the bus name of the application making the call, the second string is its application id.
+
+The `impl` interface also has all the same signals as the portal interface, with one additional parameter prepended to the argument list: the bus name of the application that this signal should be directed back at.
