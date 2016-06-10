@@ -1,19 +1,19 @@
 Portals are high-level session bus APIs that provide selective access to resources to sandboxed applications. The implicit expectation of portals is that the user will always be involved in granting or rejecting a portal request,
-thus most portal APIs will lead to user interaction in the form of dialogs. Since such dialogs must fit into the user experience of the desktop shell, the portal APIs are implemented by a generic frontend which calls out to desktop-specific implementations that provide the actual UI. The bus name through which the portal APIs are
-available is org.freedesktop.portal.!Desktop, with the object path /org/freedesktop/portal/desktop implementing
-the various portal interfaces.
+thus most portal APIs will lead to user interaction in the form of dialogs.
+
+Since such dialogs must fit into the user experience of the desktop shell, the portal APIs are implemented by a generic frontend which calls out to desktop-specific implementations that provide the actual UI. The bus name through which the portal APIs are available is `org.freedesktop.portal.!Desktop`, with the object path `/org/freedesktop/portal/desktop` implementing the various portal interfaces.
 
 ## The FileChooser portal
 
-The file chooser portal provides indirect file access to sandboxed applications. The basic idea of the portal is that sandboxed apps are not allowed to directly open files (outside the filesystem ''playground'' that is part of the sandbox). Instead, the portal can be used to selectively make files available inside the sandbox, via a fuse filesystem that is mounted at /run/user/$uid/doc/.
+The file chooser portal provides indirect file access to sandboxed applications. The basic idea of the portal is that sandboxed apps are not allowed to directly open files (outside the filesystem ''playground'' that is part of the sandbox). Instead, the portal can be used to selectively make files available inside the sandbox, via a fuse filesystem that is mounted at `/run/user/$uid/doc/`.
 
-A number of D-Bus services are working in concert to achieve this. The document portal service maintains a database of what apps have access to what files. This database is backing the fuse filesystem that is mounted at /run/user/$uid/doc/ inside the sandbox. It is also mounted outside the sandbox, so you can easily inspect it. Per-application access permissions are stored using the permission store D-Bus service.
+A number of D-Bus services are working in concert to achieve this. The document portal service maintains a database of what apps have access to what files. This database is backing the fuse filesystem that is mounted at `/run/user/$uid/doc/` inside the sandbox. It is also mounted outside the sandbox, so you can easily inspect it. Per-application access permissions are stored using the permission store D-Bus service.
 
-Applications are not expected to interact directly with the document portal or the permission store. To open a file outside the sandbox, apps use the filechooser portal, which interacts with the user to select the document to open, then adds it to the document portal, and returns a file uri pointing into the fuse filesystem to the app.
+Applications are not expected to interact directly with the document portal or the permission store. To open a file outside the sandbox, apps use the file chooser portal, which interacts with the user to select the document to open, then adds it to the document portal, and returns a file uri pointing into the fuse filesystem to the app.
 
 ### org.freedesktop.portal.FileChooser
 
-The filechooser portal is available under the name org.freedesktop.portal.!Desktop on the session bus.
+The filechooser portal is available under the name `org.freedesktop.portal.!Desktop` on the session bus.
 
 ### Methods
 
@@ -55,7 +55,7 @@ The return value (`o`) is a handle to match the `SaveFileResponse` signal that s
 
 `Close :: (o) → ()`
 
-Closes a file chooser that has been opened with one of the OpenFile, OpenFiles or SaveFile methods.
+Closes a file chooser that has been opened with one of the `OpenFile`, `OpenFiles` or `SaveFile` methods.
 
 The sole parameter (`o`) is the handle returned by that call.
 
@@ -63,45 +63,45 @@ The sole parameter (`o`) is the handle returned by that call.
 
 `OpenFileResponse :: (ousa{sv})`
 
-This signal is emitted when the user interaction started by an OpenFile call is ended.
+This signal is emitted when the user interaction started by an `OpenFile` call is ended.
 
-The first parameter (`o`) is a handle that matches the handle returned by the OpenFile call.
+The first parameter (`o`) is a handle that matches the handle returned by the `OpenFile` call.
 
 The second parameter (`u`) is a response code, with the following meaning:
 * 0 (success): a file is returned
 * 1 (cancel): the user canceled the dialog without selecting a file
 * 2 (delete): the dialog was closed in some way without selecting a file
 
-The third parameter (`s`) is the URI for the selected file, or "" if no file was selected.
+The third parameter (`s`) is the uri for the selected file, or "" if no file was selected.
 
 The fourth parameter (`a{sv}`) is currently unused.
 
 `OpenFilesResponse :: (ouasa{sv})`
 
-This signal is emitted when the user interaction started by an OpenFiles call is ended.
+This signal is emitted when the user interaction started by an `OpenFiles` call is ended.
 
-The first parameter (`o`) is a handle that matches the handle returned by the OpenFile call.
+The first parameter (`o`) is a handle that matches the handle returned by the `OpenFiles` call.
 
 The second parameter (`u`) is a response code, with the following meaning:
 * 0 (success): no files are returned
 * 1 (cancel): the user canceled the dialog without selecting a file
 * 2 (delete): the dialog was closed in some way without selecting a file
 
-The third parameter (`as`) contains the URIs for the selected files, or [] if no file was selected.
+The third parameter (`as`) contains the uri for the selected files, or `[]` if no file was selected.
 
 The fourth parameter (`a{sv}`) is currently unused.
 
 `SaveFileResponse :: (ousa{sv})`
 
-This signal is emitted when the user interaction started by an SaveFile call is ended.
+This signal is emitted when the user interaction started by a `SaveFile` call is ended.
 
-The first parameter (`o`) is a handle that matches the handle returned by the OpenFile call.
+The first parameter (`o`) is a handle that matches the handle returned by the `SaveFile` call.
 
 The second parameter (`u`) is a response code, with the following meaning:
 * 0 (success): a file is returned
 * 1 (cancel): the user canceled the dialog without selecting a file
 * 2 (delete): the dialog was closed in some way without selecting a file
 
-The third parameter (`s`) is the URI for the selected file, or "" if no file was selected.
+The third parameter (`s`) is the uri for the selected file, or "" if no file was selected.
 
 The fourth parameter (`a{sv}`) is currently unused.
