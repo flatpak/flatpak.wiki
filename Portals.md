@@ -1,7 +1,7 @@
 Portals are high-level session bus APIs that provide selective access to resources to sandboxed applications. The implicit expectation of portals is that the user will always be involved in granting or rejecting a portal request,
 thus most portal APIs will lead to user interaction in the form of dialogs.
 
-Since such dialogs must fit into the user experience of the desktop shell, the portal APIs are implemented by a generic frontend called xdg-desktop-portal which calls out to desktop-specific implementations that provide the actual UI. The bus name through which the portal APIs are available is `org.freedesktop.portal.!Desktop`, with the object path `/org/freedesktop/portal/desktop` implementing the various portal interfaces.
+Since such dialogs must fit into the user experience of the desktop shell, the portal APIs are implemented by a generic frontend called xdg-desktop-portal which calls out to desktop-specific implementations that provide the actual UI. The bus name through which the portal APIs are available is `org.freedesktop.portal.Desktop`, with the object path `/org/freedesktop/portal/desktop` implementing the various portal interfaces.
 
 ## The FileChooser portal
 
@@ -15,7 +15,7 @@ Applications are not expected to interact directly with the document portal or t
 
 ### org.freedesktop.portal.FileChooser
 
-The filechooser portal is available under the name `org.freedesktop.portal.!Desktop` on the session bus.
+The file chooser portal is available under the name `org.freedesktop.portal.Desktop` on the session bus.
 
 ### Methods
 
