@@ -1,0 +1,20 @@
+# A list of source repositories with example applications
+
+##Runtimes and SDKs
+
+- [Freedesktop.org](https://github.com/flatpak/freedesktop-sdk-base)
+- [KDE](https://github.com/KDE/flatpak-kde-runtime)
+- [CentOS](https://github.com/matthiasclasen/flatpak-runtime/)
+- [GNOME](https://git.gnome.org/browse/gnome-sdk-images)
+
+##Applications
+
+- [KDE](https://github.com/KDE/flatpak-kde-applications)
+- [GNOME](https://git.gnome.org/browse/gnome-apps-nightly/)
+- [Firefox](https://github.com/vrutkovs/firefox-flatpak)
+- [LibreOffice](https://gerrit.libreoffice.org/gitweb?p=dev-tools.git;a=tree;f=flatpak)
+- [Spotify](https://github.com/alexlarsson/spotify-app/)
+- [Blender](https://git.framasoft.org/bochecha/blender-flatpak)
+- [Electron](https://github.com/vrutkovs/flatpak-electron)
+- [GStreamer codec, RetroArch, MPV](https://github.com/hadess/flatpak-fusion)
+- [Commercial games](https://github.com/hadess/flatpak-games)
