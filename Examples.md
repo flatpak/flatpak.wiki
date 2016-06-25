@@ -17,4 +17,5 @@
 - [Blender](https://git.framasoft.org/bochecha/blender-flatpak)
 - [Electron](https://github.com/vrutkovs/flatpak-electron)
 - [GStreamer codec, RetroArch, MPV](https://github.com/hadess/flatpak-fusion)
+- [Pithos, GnomeMpv](https://github.com/TingPing/flatpak-packages)
 - [Commercial games](https://github.com/hadess/flatpak-games)
