@@ -19,3 +19,4 @@
 - [GStreamer codec, RetroArch, MPV](https://github.com/hadess/flatpak-fusion)
 - [Pithos, GnomeMpv](https://github.com/TingPing/flatpak-packages)
 - [Commercial games](https://github.com/hadess/flatpak-games)
+- [Gimp, MyPaint, Scribus, Darktable](https://github.com/alexlarsson/nightly-build-apps)
