@@ -2,7 +2,8 @@
 
 ##Runtimes and SDKs
 
-- [Freedesktop.org](https://github.com/flatpak/freedesktop-sdk-base)
+- [Freedesktop.org yocto base](https://github.com/flatpak/freedesktop-sdk-base)
+- [Freedesktop.org](https://github.com/flatpak/freedesktop-sdk-images)
 - [KDE](https://github.com/KDE/flatpak-kde-runtime)
 - [CentOS](https://github.com/matthiasclasen/flatpak-runtime/)
 - [GNOME](https://git.gnome.org/browse/gnome-sdk-images)
