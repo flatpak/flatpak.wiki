@@ -8,7 +8,7 @@ This page provides a brief timeline of Flatpak's history. It provides informatio
 
 **July 2012** - "GNOME OS" session held at GUADEC: a high level discussion of GNOME application developer experience ([see minutes](https://mail.gnome.org/archives/gnome-os-list/2012-August/msg00002.html)). One outcome was a commitment to plan a new application bundling format.
 
-**September 2012** - Alex releases experimental ["bundler" framewark](https://github.com/alexlarsson/bundler)
+**September 2012** - Alex releases experimental ["bundler" framework](https://github.com/alexlarsson/bundler)
 
 **January 2013** - planning meetings at [GNOME Developer Experience hackfest, Brussels](https://wiki.gnome.org/DeveloperExperience/Hackfest2013)
  * Discussion of ["Linux Apps" proposal](https://docs.google.com/document/d/1QTgxakyUVFMkvr-xFY2Xg9lYjcJLd6kPTl3Ij5_dL7Q/edit)
