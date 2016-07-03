@@ -21,3 +21,4 @@
 - [Pithos, GnomeMpv](https://github.com/TingPing/flatpak-packages)
 - [Commercial games](https://github.com/hadess/flatpak-games)
 - [Gimp, MyPaint, Scribus, Darktable](https://github.com/alexlarsson/nightly-build-apps)
+- [Minecraft](https://github.com/Kekun/flatpak-minecraft)
