@@ -6,6 +6,7 @@
 - [Freedesktop.org](https://github.com/flatpak/freedesktop-sdk-images)
 - [KDE](https://github.com/KDE/flatpak-kde-runtime)
 - [CentOS](https://github.com/matthiasclasen/flatpak-runtime/)
+- [OpenSUSE](https://github.com/fcrozat/opensuse-flatpak-runtime)
 - [GNOME](https://git.gnome.org/browse/gnome-sdk-images)
 
 ##Applications
