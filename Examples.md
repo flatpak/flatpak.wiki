@@ -14,6 +14,7 @@
 - [KDE](https://github.com/KDE/flatpak-kde-applications)
 - [GNOME](https://git.gnome.org/browse/gnome-apps-nightly/)
 - [Firefox](https://github.com/vrutkovs/firefox-flatpak)
+- [Thunderbird](https://github.com/mariospr/thunderbird-flatpak)
 - [LibreOffice](https://gerrit.libreoffice.org/gitweb?p=dev-tools.git;a=tree;f=flatpak)
 - [Spotify](https://github.com/alexlarsson/spotify-app/)
 - [Blender](https://git.framasoft.org/bochecha/blender-flatpak)
