@@ -32,3 +32,4 @@
 - [CubicSDR](https://github.com/cjcliffe/CubicSDR-flatpak)
 - [Lollypop](https://github.com/yogurt1/lollypop-flatpak) (music player)
 - [WebStorm](https://github.com/yogurt1/webstorm-flatpak)
+- [Tomahawk](https://www.tomahawk-player.org/) (music player)
