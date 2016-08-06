@@ -33,3 +33,4 @@
 - [Lollypop](https://github.com/yogurt1/lollypop-flatpak) (music player)
 - [WebStorm](https://github.com/yogurt1/webstorm-flatpak)
 - [Tomahawk](https://www.tomahawk-player.org/) (music player)
+- [SparkleShare](https://github.com/hbons/org.sparkleshare.SparkleShare)
