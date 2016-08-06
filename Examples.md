@@ -30,3 +30,4 @@
 - [HexChat](https://github.com/ebassi/hexchat-flatpak)
 - [Skype, Skypeforlinux](https://gitlab.com/teuf/skype-flatpak)
 - [CubicSDR](https://github.com/cjcliffe/CubicSDR-flatpak)
+- [Lollypop](https://github.com/yogurt1/lollypop-flatpak) (music player)
