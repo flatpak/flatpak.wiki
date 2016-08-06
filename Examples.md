@@ -16,6 +16,7 @@
 - [Firefox](https://github.com/vrutkovs/firefox-flatpak)
 - [Thunderbird](https://github.com/mariospr/thunderbird-flatpak)
 - [LibreOffice](https://gerrit.libreoffice.org/gitweb?p=dev-tools.git;a=tree;f=flatpak)
+- [MonoDevelop](https://github.com/directhex/monodevelop-flatpak)
 - [Spotify](https://github.com/alexlarsson/spotify-app/)
 - [Blender](https://git.framasoft.org/bochecha/blender-flatpak)
 - [Electron](https://github.com/vrutkovs/flatpak-electron)
