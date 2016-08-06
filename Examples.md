@@ -27,3 +27,4 @@
 - [Minecraft](https://github.com/Kekun/flatpak-minecraft)
 - [Telegram Desktop Client](https://github.com/grulja/nightly-build-apps/blob/master/org.telegram.TelegramDesktopDevel.json)
 - [HexChat](https://github.com/ebassi/hexchat-flatpak)
+- [Skype, Skypeforlinux](https://gitlab.com/teuf/skype-flatpak)
