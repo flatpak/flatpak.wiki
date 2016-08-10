@@ -28,6 +28,7 @@
 - [Commercial games](https://github.com/hadess/flatpak-games)
 - [Gimp, MyPaint, Scribus, Darktable](https://github.com/alexlarsson/nightly-build-apps)
 - [Minecraft](https://github.com/Kekun/flatpak-minecraft)
+- [Minetest](https://github.com/est31/minetest-flatpak)
 - [Telegram Desktop Client](https://github.com/grulja/nightly-build-apps/blob/master/org.telegram.TelegramDesktopDevel.json)
 - [HexChat](https://github.com/ebassi/hexchat-flatpak)
 - [Skype, Skypeforlinux](https://gitlab.com/teuf/skype-flatpak)
