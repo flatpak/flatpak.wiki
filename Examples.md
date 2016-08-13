@@ -24,7 +24,7 @@
 - [Electron](https://github.com/vrutkovs/flatpak-electron)
 - [Pitivi](https://phabricator.freedesktop.org/diffusion/PTV/browse/master/build/flatpak/pitivi.template.json)
 - [GStreamer codec, RetroArch, MPV](https://github.com/hadess/flatpak-fusion)
-- [Pithos, GnomeMpv, HexChat](https://github.com/TingPing/flatpak-packages)
+- [Pithos, GnomeMpv, HexChat, Transmission-Remote-Gtk](https://github.com/TingPing/flatpak-packages)
 - [Commercial games](https://github.com/hadess/flatpak-games)
 - [Gimp, MyPaint, Scribus, Darktable](https://github.com/alexlarsson/nightly-build-apps)
 - [Minecraft](https://github.com/Kekun/flatpak-minecraft)
