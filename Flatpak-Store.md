@@ -20,6 +20,7 @@ Non-goals:
 
 ## Basic functional/practical requirements
 
+ * Infrastructure - hardware and bandwidth for the service.
  * Application author identification - a mechanism for ensuring that whoever submitted a application is its author.
  * Human review of submitted applications - to ensure that they are compliant with legal requirements, to check the identity of the submitter.
  * Application updates - need to be able to distribute updates to applications once they have been included in the store.
