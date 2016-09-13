@@ -27,3 +27,15 @@ If you've just built an application and want to test it, you don't have to expor
 Note: This will be a typical "build" environment, so the app may not have access to all the permissions it requests. If you need these you have to manually specify them again. If you're using flatpak-builder to
 build the app you can use the `flatpak-builder --run` helper which will automatically call `flatpak build` with all the finish-args that your manifest specified.
 
+# Testing an app with a different runtime
+
+You can (for testing) run an application with a different runtime than it typically uses.
+For instance, to run stable gedit with the latest unstable gnome runtime you can do:
+```
+flatpak run --runtime-version=master org.gnome.gedit"
+```
+You can also use a completely different runtime (but same version number):
+```
+flatpak run --runtime=org.gnome.Sdk org.gnome.gedit
+```
+Note: If you just want to use the sdk instead of the platform like the above, a better approach is to use `-d`.
