@@ -21,11 +21,10 @@ Long writeup with background and motivation: https://lists.freedesktop.org/archi
 *     API that lets us add a 'push to flathub' button to gnome-builder
 *     Commandline utility to upload build inputs and trigger a build 
 
-Resources
+## Resources
 
-    How many machines / vms do we need for this ?
-    How much bandwidth do we expect this will need ?
-    Do we need per-user quotas and / or other mechanisms to prevent abuse ?
-    Who do we need to contact for access to machines ?
-        Alex knows the current build machines for flatpak / continuous 
-    What about ongoing monitoring / maintenance ? How does this work for continuous and the current flatpak build infrastructure ? 
+*     How many machines / vms do we need for this ?
+*     How much bandwidth do we expect this will need ?
+*     Do we need per-user quotas and / or other mechanisms to prevent abuse ?
+*     Who do we need to contact for access to machines ? Alex knows the current build machines for flatpak / continuous 
+*     What about ongoing monitoring / maintenance ? How does this work for continuous and the current flatpak build infrastructure ? 
