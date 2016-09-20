@@ -37,3 +37,8 @@ Long writeup with background and motivation: https://lists.freedesktop.org/archi
 1. When the build is done, it sends mail or informs the user in some other way
 1. User can test the build
 1. Eventually, user signs the build and makes it generally available
+
+## Naming conventions
+
+* Source branches will be named source/APP_ID/BRANCH
+* json files should be required to be named APP_ID.json
