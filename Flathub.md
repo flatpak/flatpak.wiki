@@ -28,3 +28,12 @@ Long writeup with background and motivation: https://lists.freedesktop.org/archi
 *     Do we need per-user quotas and / or other mechanisms to prevent abuse ?
 *     Who do we need to contact for access to machines ? Alex knows the current build machines for flatpak / continuous 
 *     What about ongoing monitoring / maintenance ? How does this work for continuous and the current flatpak build infrastructure ? 
+
+## Workflow
+
+1. User uploads a tarball of build inputs (json file, patches, scripts, etc)
+1. Flathub imports this into the source branch of the ostree repository
+1. Flathub queues a build
+1. When the build is done, it sends mail or informs the user in some other way
+1. User can test the build
+1. Eventually, user signs the build and makes it generally available
