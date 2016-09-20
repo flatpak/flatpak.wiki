@@ -42,3 +42,7 @@ Long writeup with background and motivation: https://lists.freedesktop.org/archi
 
 * Source branches will be named source/APP_ID/BRANCH
 * json files should be required to be named APP_ID.json
+
+## Build system considerations
+
+* vms ?
