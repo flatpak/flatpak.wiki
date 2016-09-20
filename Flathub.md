@@ -45,4 +45,4 @@ Long writeup with background and motivation: https://lists.freedesktop.org/archi
 
 ## Build system considerations
 
-* vms ?
+* vms per user ? per build ?
