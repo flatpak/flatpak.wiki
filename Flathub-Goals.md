@@ -1,5 +1,3 @@
-# Flathub Goals
-
 This is a UX design page for Flathub. It details user experience and functional goals for the design, along with possible workflows.
 
 ## Initial feature set
