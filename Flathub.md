@@ -1,5 +1,3 @@
-# Flathub
-
 Planning and design pages for Flathub, a build and distribution service for Flatpak.
 
 Long writeup with background and motivation: https://lists.freedesktop.org/archives/xdg-app/2016-August/000378.html
