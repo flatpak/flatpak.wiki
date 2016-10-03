@@ -12,8 +12,8 @@ Long writeup with background and motivation: https://lists.freedesktop.org/archi
 
 ## UX Design
 
- * [Goals and workflows](Flathub/Goals)
- * [Relevant Art](Flathub/RelevantArt)
+ * [Goals and workflows](Flathub-Goals)
+ * [Relevant Art](Flathub-Relevant-Art)
  * [Jorge García Oncins's Linux App Store Proposal](https://drive.google.com/file/d/0B-021DnJVTcZSXNyQWFZS0JDYmc/view)
 
 ## Technical Design
