@@ -1,3 +1,5 @@
+Initial notes by Matthias Clasen:
+
 ## Initial feature set
 
 *     Register and authenticate as a user.
@@ -25,3 +27,11 @@
 1. When the build is done, it sends mail or informs the user in some other way
 1. User can test the build
 1. Eventually, user signs the build and makes it generally available
+
+Some other things from Allan Day's notes:
+
+ * Application author identification - a mechanism for ensuring that whoever submitted a application is its author.
+ * Human review of submitted applications - to ensure that they are compliant with legal requirements, to check the identity of the submitter.
+ * Application updates - need to be able to distribute updates to applications once they have been included in the store.
+ * Application reporting and revocation - if an application misbehaves in a serious way it should be possible to report it and remove it from the store.
+ * License compliance - when distributing Free Software, it is necessary to comply with whatever license submitted applications are distributed under.
