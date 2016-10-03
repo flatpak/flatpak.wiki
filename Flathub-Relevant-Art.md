@@ -1,0 +1,1 @@
+Services and projects that are interesting for Flathub design.
