@@ -9,6 +9,7 @@ Long writeup with background and motivation: https://lists.freedesktop.org/archi
  * Allow developers to build their apps using an online service
  * Allow developers to conveniently distribute their apps without having to maintain their own repository
  * Allow users to find all the latest Flatpak apps from one place
+ * Provide users with a trusted source for apps: no malicious apps, expectation that all apps are official and from the application author.
 
 ## UX Design
 
