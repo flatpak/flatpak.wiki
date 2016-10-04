@@ -2,7 +2,7 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 ## High-Level Goals
 
-* Easy and obvious for a new application developer to build and publish an app .
+* Easy and obvious for a application developer new to Flatpak to build and publish an app .
 * Site organisation should be clear and as simple as possible
 * Reflect and reinforce Flatpak concepts and workflows
 * Modern and attractive in appearance/experience
