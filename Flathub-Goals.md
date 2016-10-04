@@ -39,7 +39,9 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 ### Publishing
 
-* Push successful builds to a public facing repository
+* Set up and make nightly builds available to install
+* Make alpha/beta builds available to install
+* Push stable versions to a public facing repository
  * Human review of new apps, to ensure licence compliance/identity of the submitter?
 * Update a published app
 * Revert a published app
