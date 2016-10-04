@@ -82,5 +82,5 @@ He doesn't want Jeff to do releases though.
 
 **Peter** really like watching Magic Tournaments over Twitch.
 1. He looks for a app in the software center on his OS.
-2. Finds GNOME Switch and installs it.
+2. Finds GNOME Twitch and installs it.
 3. Two days later, he gets the update that Jeff built and Robert released.
