@@ -35,3 +35,9 @@ Services and projects that are interesting for Flathub design.
 ![](https://developer.apple.com/library/content/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Art/4-CreateNewApp_2x.png)
 
 ![](https://developer.apple.com/library/content/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Art/4-NewApp_2x.png)
+
+## Windows Dev Center
+
+![](http://wiki.genexus.com/commwiki/servlet/apgetwikiimage?27336,3)
+
+![](http://media.apcmag.com/wp-content/uploads/sites/20/2012/11/apcnews2012win8_store_thumb_mainImage5.jpg5.jpg)
