@@ -41,3 +41,5 @@ Services and projects that are interesting for Flathub design.
 ![](http://wiki.genexus.com/commwiki/servlet/apgetwikiimage?27336,3)
 
 ![](http://media.apcmag.com/wp-content/uploads/sites/20/2012/11/apcnews2012win8_store_thumb_mainImage5.jpg5.jpg)
+
+![](https://helpx.adobe.com/digital-publishing-suite/help/windows-publishing-guide/_jcr_content/main-pars/image_5.img.png/win_description.png)
