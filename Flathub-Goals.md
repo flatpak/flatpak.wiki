@@ -18,28 +18,39 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 ## Initial feature set
 
-Initial notes by Matthias Clasen:
+### Accounts and project admin
 
-*     Register and authenticate as a user.
-*     Create and edit projects.
-*     Assign members to projects
-*     Create OSTree repositories for a user
-*     Create OSTree repositories for a project
-*     Maintain member permissions for project repos.
-*     Create and/or register GPG keys for users/projects/repos.
-      These would be used automatically for signing builds in the repos. 
-*     Trigger a build in a repository by uploading a json file or a tarball
-      with json file + dependent files. 
-*     Keep all build inputs around in a git repository or in a branch of the ostree
-*     Migrate a commit from one repo/branch to another. For instance, you may
-      have a testing repo where you build things. Once tested you can then take the latest build from that and put (+re-sign) in the stable repo that you give to users. (This is the build-commit-from flatpak command.) 
-*     A well known Flathub project+repo that contains the curated "Linux upstream app store".
-*     API that lets us add a 'push to flathub' button to gnome-builder
-*     Commandline utility to upload build inputs and trigger a build 
+* Register and authenticate as a user
+* Create and edit projects
+ * Should be a way to identify yourself as the author of an app/domain. eg. the official GIMP project
+ * Might need to be some statement about licence compliance
+* Assign members to projects
+* Create OSTree repositories for a user
+* Create OSTree repositories for a project
+* Maintain member permissions for project repos
+* Create and/or register GPG keys for users/projects/repos; these would be used automatically for signing builds in the repos
+
+### Building
+
+* Trigger a build in a repository by uploading a json file or a tarball with json file + dependent files
+* See an overview of builds for a project - build history, queued builds, which builds have been migrated where
+* Keep all build inputs around in a git repository or in a branch of the ostree
+* Migrate a commit from one repo/branch to another. For instance, you may have a testing repo where you build things. Once tested you can then take the latest build from that and put (+re-sign) in the stable repo that you give to users. (This is the build-commit-from flatpak command.) 
+
+### Publishing
+
+* Push successful builds to a public facing repository
+ * Human review of new apps, to ensure licence compliance/identity of the submitter?
+* Update a published app
+* Revert a published app
+
+### Tooling and integration
+
+* 'Push to Flathub' button in GNOME Builder
+* Commandline utility to upload build inputs and trigger a build 
+* Application reporting and revocation - users need a way to report an application if it misbehaves in a serious way; it should be possible to remove apps from the store and notify users who already have it installed
 
 ## Workflow
-
-Notes by Matthias Clasen:
 
 1. User uploads a tarball of build inputs (json file, patches, scripts, etc)
 1. Flathub imports this into the source branch of the ostree repository
@@ -47,13 +58,3 @@ Notes by Matthias Clasen:
 1. When the build is done, it sends mail or informs the user in some other way
 1. User can test the build
 1. Eventually, user signs the build and makes it generally available
-
-## Other functional goals
-
-Some other things from Allan Day's notes:
-
- * Application author identification - a mechanism for ensuring that whoever submitted a application is its author.
- * Human review of submitted applications - to ensure that they are compliant with legal requirements, to check the identity of the submitter.
- * Application updates - need to be able to distribute updates to applications once they have been included in the store.
- * Application reporting and revocation - if an application misbehaves in a serious way it should be possible to report it and remove it from the store.
- * License compliance - when distributing Free Software, it is necessary to comply with whatever license submitted applications are distributed under.
