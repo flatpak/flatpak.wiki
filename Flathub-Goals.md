@@ -1,5 +1,12 @@
 This is a UX design page for Flathub. It details user experience and functional goals for the design, along with possible workflows.
 
+## High-Level Goals
+
+* Easy and obvious for a new user to build and publish an app .
+* Site organisation should be clear and as simple as possible
+* Reflect and reinforce Flatpak concepts and workflows
+* Modern and attractive in appearance/experience
+
 ## Initial feature set
 
 Initial notes by Matthias Clasen:
