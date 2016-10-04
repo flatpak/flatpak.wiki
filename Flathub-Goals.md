@@ -54,9 +54,16 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 ## Workflow
 
-1. User uploads a tarball of build inputs (json file, patches, scripts, etc)
-1. Flathub imports this into the source branch of the ostree repository
-1. Flathub queues a build
-1. When the build is done, it sends mail or informs the user in some other way
-1. User can test the build
-1. Eventually, user signs the build and makes it generally available
+Robert is an application developer of GNOME Twitch, a twitch client.
+He uses Builder for development and stores his code on GitHub.
+He wants to distribute new versions of his application rapidly, and Flatpak looks like a good option.
+
+1. He starts by creating an account. It asks for his name, e-mail address and password.
+2. Next he registers the name of his application.
+3. He enters the build inputs (via uploading a tarball?) (json file, patches, scripts, etc)
+4. (Flathub imports this into the source branch of the ostree repository)
+5. He sees that the build get queud. (will he get a time estimation?)
+6. He logs out from FlatHub.
+7. A while later he gets an e-mail that the build is done.
+8. He downloads and tests the build on his local machine.
+9. After verifying that it works, he signs the build with his gpg-key and publishes it.
