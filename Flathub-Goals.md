@@ -7,6 +7,15 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Reflect and reinforce Flatpak concepts and workflows
 * Modern and attractive in appearance/experience
 
+## Users
+
+* Application developers - build, test and publish applications
+* Admins - monitor the infrastructure, review published applications
+* End users
+  * Applications will typically be installed through a local app store app
+  * Will likely want to use Flathub as a public/web presence for Flatpak apps
+  * Might need information about how to get Flatpak apps, depending on their distribution/desktop environment
+
 ## Initial feature set
 
 Initial notes by Matthias Clasen:
