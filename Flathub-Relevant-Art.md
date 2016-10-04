@@ -25,3 +25,13 @@ Services and projects that are interesting for Flathub design.
 ![](https://lh3.googleusercontent.com/0pntKWDFk_A-g4Rsd35AJ09y-D4FtlR-uXehnDS5yESWyZWaX4E6gT1SXzxcGfom_KdTP3rDWQ=w1920-h1080-no)
 
 ![](https://lh3.googleusercontent.com/jIwI_q_9TjrXAtbjMANyXKlZ40Rc1QDE-c8-U3FdeZ3PzHGJ5ST7dzas3JwJx5n9srAY2cKlrg=w1920-h1080-no)
+
+## [iTunes Connect](https://developer.apple.com/library/content/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Chapters/CreatingiTunesConnectRecord.html)
+
+![](http://photos.appleinsidercdn.com/gallery/16469-13351-160407-Developer-l.jpg)
+
+![](https://developer.apple.com/library/content/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Art/4-AddNewApp.png)
+
+![](https://developer.apple.com/library/content/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Art/4-CreateNewApp_2x.png)
+
+![](https://developer.apple.com/library/content/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Art/4-NewApp_2x.png)
