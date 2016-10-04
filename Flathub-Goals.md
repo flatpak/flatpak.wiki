@@ -23,12 +23,12 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Register and authenticate as a user
 * Create and edit projects
  * Should be a way to identify yourself as the author of an app/domain. eg. the official GIMP project
+ * We're only going to accept open source projects in the first instance
  * Might need to be some statement about licence compliance
 * Assign members to projects
-* Create OSTree repositories for a user
-* Create OSTree repositories for a project
 * Maintain member permissions for project repos
-* Create and/or register GPG keys for users/projects/repos; these would be used automatically for signing builds in the repos
+* Create OSTree repositories for a project
+* Allow releases to be signed using GPG. This might involved GPG keys being registered (possibly per repo, but could be per user or per project).
 
 ### Building
 
@@ -59,10 +59,10 @@ He uses Builder for development and stores his code on GitHub.
 He wants to distribute new versions of his application rapidly, and Flatpak looks like a good option.
 
 1. He starts by creating an account. It asks for his name, e-mail address and password.
-2. Next he registers the name of his application.
+2. Next he creates a project for his application and gives the project a name
 3. He enters the build inputs (via uploading a tarball?) (json file, patches, scripts, etc)
 4. (Flathub imports this into the source branch of the ostree repository)
-5. He sees that the build get queud. (will he get a time estimation?)
+5. He sees that the build get queued. (will he get a time estimation?)
 6. He logs out from FlatHub.
 7. A while later he gets an e-mail that the build is done.
 8. He downloads and tests the build on his local machine.
