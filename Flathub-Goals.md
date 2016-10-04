@@ -54,7 +54,7 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 ## Workflow
 
-Robert is an application developer of GNOME Twitch, a twitch client.
+**Robert** is an application developer of GNOME Twitch, a twitch client.
 He uses Builder for development and stores his code on GitHub.
 He wants to distribute new versions of his application rapidly, and Flatpak looks like a good option.
 
@@ -68,7 +68,7 @@ He wants to distribute new versions of his application rapidly, and Flatpak look
 8. He downloads and tests the build on his local machine.
 9. After verifying that it works, he signs the build with his gpg-key and publishes it.
 
-Jeff is a codeveloper of Robert, but Robert is the maintainer.
+**Jeff** is a codeveloper of Robert, but Robert is the maintainer.
 Robert wants to add Jeff to the organization, so that he can upload changes and trigger builds.
 He doesn't want Jeff to do releases though.
 
@@ -80,7 +80,7 @@ He doesn't want Jeff to do releases though.
 6. Robert logs in, download and test the build that Jeff did.
 7. It works fine, so he releases it.
 
-Peter really like watching Magic Tournaments over Twitch.
+**Peter** really like watching Magic Tournaments over Twitch.
 1. He looks for a app in the software center on his OS.
 2. Finds GNOME Switch and installs it.
 3. Two days later, he gets the update that Jeff built and Robert released.
