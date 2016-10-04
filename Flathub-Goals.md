@@ -21,6 +21,8 @@ This is a UX design page for Flathub. It details user experience and functional 
 ### Accounts and project admin
 
 * Register and authenticate as a user
+ * Upload a GPG key for your user account
+* Edit user details
 * Create and edit projects
  * Should be a way to identify yourself as the author of an app/domain. eg. the official GIMP project
  * We're only going to accept open source projects in the first instance
@@ -28,11 +30,12 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Assign members to projects
 * Maintain member permissions for project repos
 * Create OSTree repositories for a project
-* Allow releases to be signed using GPG. This might involved GPG keys being registered (possibly per repo, but could be per user or per project).
+* Allow releases to be signed using GPG. Current running theory: the infrastructure will automatically generate a key for each repository. The user will then have to authenticate using their personal GPG key in order to make a release.
 
 ### Building
 
 * Trigger a build in a repository by uploading a json file or a tarball with json file + dependent files
+* Manually trigger through the website, a CLI, or an IDE.
 * See an overview of builds for a project - build history, queued builds, which builds have been migrated where
 * Keep all build inputs around in a git repository or in a branch of the ostree
 * Migrate a commit from one repo/branch to another. For instance, you may have a testing repo where you build things. Once tested you can then take the latest build from that and put (+re-sign) in the stable repo that you give to users. (This is the build-commit-from flatpak command.) 
