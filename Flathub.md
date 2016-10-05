@@ -17,7 +17,7 @@ Long writeup with background and motivation: https://lists.freedesktop.org/archi
 
 ## Technical Design
 
- * [Owen Taylor's architecture notes](https://docs.google.com/document/d/1XN6Guk2au02d3a-WYLwoYU8K41Py6cUkH3laokQZ-rQ/edit)
+ * [Owen Taylor's architecture notes](https://docs.google.com/document/d/1aq6ZT1neJbWwjR94GaVjay0QMGsF7hBh7rl)
  * [Thoughs on versioning](https://docs.google.com/document/d/11c3lVf0bqPYESdWXhAf2Eo5IIAWzo28J0qpQ9-knys0/edit?usp=sharing)
  * [Initial braindump on requirements](https://docs.google.com/document/d/1XN6Guk2au02d3a-WYLwoYU8K41Py6cUkH3laokQZ-rQ/edit)
 
