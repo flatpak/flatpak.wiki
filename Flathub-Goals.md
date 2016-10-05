@@ -29,8 +29,8 @@ This is a UX design page for Flathub. It details user experience and functional 
  * Might need to be some statement about licence compliance
 * Assign members to projects
 * Maintain member permissions for project repos
-* Create OSTree repositories for a project
-* Allow releases to be signed using GPG. Current running theory: the infrastructure will automatically generate a key for each repository. The user will then have to authenticate using their personal GPG key in order to make a release.
+* Create OSTree repositories for a project. We always use one repository per application to simplify the workflow.
+* Allow releases to be signed using GPG. Current running theory: the infrastructure will automatically generate a key for each repository. The user will then optionally be able to authenticate using their personal GPG key in order to make a release.
 
 ### Building
 
