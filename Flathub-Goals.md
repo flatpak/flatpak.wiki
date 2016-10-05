@@ -63,7 +63,7 @@ He wants to distribute new versions of his application rapidly, and Flatpak look
 
 1. He starts by creating an account. It asks for his name, e-mail address and password.
 2. Next he creates a project for his application and gives the project a name
-3. He enters the build inputs (via uploading a tarball?) (json file, patches, scripts, etc)
+3. He enters the build inputs (via uploading a tarball? always require a git repo with inputs?) (json file, patches, scripts, etc)
 4. (Flathub imports this into the source branch of the ostree repository)
 5. He sees that the build get queued. (will he get a time estimation?)
 6. He logs out from FlatHub.
