@@ -27,30 +27,32 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Edit user details
  * Picture, name, email address, website/Github URL, bio, password...
 * Create apps (each app is a single OSTree repository)
- * Should there be a way to identify yourself as the author of an app/domain? eg. the official GIMP project
+ * Identify yourself as the author of the app, or as a member of the official development team (will likely have to be done through the domain)
  * We're only going to accept open source projects in the first instance; will need a statement about this somewhere
  * Might need to be some statement or argeement about licence compliance
-* Edit app properties?
+* Edit app properties
 * Remove apps
 * Apps always belong to a user (or a team, but that'll come later); this is reflected in the URL. Example: "flathub.com/alexl/gnome-contacts"
  * This makes it possible for different people to have builds of the same app; or people to fork a build
 
 ### Branches
 
-* Create branches
- * Each branch points to a build configuration (made up of a build file and optional dependent files) that is stored in a Git repo somewhere else
+* Add and remove branches
+* Each branch points to a build configuration (made up of a build file and optional dependent files) that is stored in a Git repo (somewhere else)
 * Guide developers to use standard branch organization and naming
 * Allow branches to be set up as nightly builds
-* Make branches available to install for testing purposes
-* Migrate a commit from one repo/branch to another. For instance, you may have a testing repo where you build things. Once tested you can then take the latest build from that and put (+re-sign) in the stable repo that you give to users. (This is the build-commit-from flatpak command.) 
+* Make branches available to install for testing purposes (could be presented as a "public" property)
+* Migrate a commit from one repo/branch to another. For instance, you may have a testing repo where you build things. Once tested you can then take the latest build from that and put (+re-sign) in the stable repo that you give to users. (This is the build-commit-from flatpak command.)
 
 ### Building
 
 * Trigger a build in a branch through the website, a CLI or an IDE
 * Notify developers when a build has finished
-* Provide useful debug information if a build fails
-* See an overview of builds for a project - build history, queued builds, which builds have been pushed where
-* Store logs of old builds for later debug use
+* View information about previous builds
+ * Which version of each module was built
+ * Useful debug information if a build fails
+ * Logs for later debug use
+* See an overview of builds for each app - build history, queued builds, which builds have been pushed where
 
 ### Publishing
 
@@ -76,12 +78,13 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 * Present an attractive, easy to understand landing page for new visitors to the site
  * Should explain Flathub to potential users, invite them to try it out
+* Browse and search for apps and show details about each one
+ * What details to show?
 * Developer documentation will be needed for the site; how will this fit with developer documentation on flatpak.org?
-* While the primary audience for Flathub is application developers, there probably ought to be something there for end users also
 
 ### Site administration
 
-* Interface for reviewing apps before they are published in the Flatpak Store for the first time
+* Interface for reviewing apps before they are published in the Flatpak Store
 * Notifications for admins when new apps require review
 * ???
 * ???
