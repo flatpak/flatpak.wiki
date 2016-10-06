@@ -24,27 +24,32 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Register and authenticate as a user
  * Upload a GPG key for your user account
 * Edit user details
-* Create and edit projects
+* Create projects (each project is a single OSTree repository)
  * Should there be a way to identify yourself as the author of an app/domain? eg. the official GIMP project
  * We're only going to accept open source projects in the first instance; will need a statement about this somewhere
  * Might need to be some statement or argeement about licence compliance
+* Edit project properties
 * Assign members to projects
 * Maintain member permissions for project repos
-* Create OSTree repositories for a project. We always use one repository per application to simplify the workflow.
-* Allow releases to be signed using GPG. Current running theory: the infrastructure will automatically generate a key for each repository. The user will then optionally be able to authenticate using their personal GPG key in order to make a release.
+
+### Branches
+
+* Create branches
+ * Each branch has a build configuration, made up of a build file and optional dependent files
+ * Build configurations are stored and versioned; it should be possible to view/access this history
+* Guide developers to use standard branch organization and naming
+* Allow branches to be set up as nightly builds
+* Make branches available to install for testing purposes
 
 ### Building
 
-* Trigger a build in a repository by uploading a json file or a tarball with json file + dependent files
-* Manually trigger a build through the website, a CLI, or an IDE.
+* Trigger a build in a branch through the website, a CLI or an IDE
 * See an overview of builds for a project - build history, queued builds, which builds have been migrated where
-* Keep all build inputs around in a git repository or in a branch of the ostree
+* Keep all build inputs around in a git repository or in a branch of the OSTree
 * Migrate a commit from one repo/branch to another. For instance, you may have a testing repo where you build things. Once tested you can then take the latest build from that and put (+re-sign) in the stable repo that you give to users. (This is the build-commit-from flatpak command.) 
 
 ### Publishing
 
-* Set up nightly builds
-* Make nightly/alpha/beta builds available to install
 * Push builds to the Flatpak Store
  * Human review of new apps, to ensure licence compliance/identity of the submitter?
 * Revert an app in the Flatpak Store
@@ -55,6 +60,12 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Commandline utility to upload build inputs and trigger a build 
 * Application reporting and revocation - users need a way to report an application if it misbehaves in a serious way; it should be possible to remove apps from the store and notify users who already have it installed
 
+## To be figured out
+
+* Allow releases to be signed using GPG. Current running theory: the infrastructure will automatically generate a key for each repository. The user will then optionally be able to authenticate using their personal GPG key in order to make a release.
+ * What gets signed exactly: branches, repos, releases?
+ * Will we require installable versions to be signed? This could just apply to the Store or to any installable version.
+
 ## Future feature set
 
 Functionality and features that we might want to add later:
@@ -62,6 +73,7 @@ Functionality and features that we might want to add later:
 * Teams - to make it easy for groups of people to work on multiple projects at the same time
 * Graphical build file editor?
 * For users: a web-front end for the app store, which allows apps to be installed and managed on your device via the website, like Google Play
+* Conflict resolution for claims to names and trademarks - in case someone who isn't the author registers the name of an app
 
 ## Workflow
 
