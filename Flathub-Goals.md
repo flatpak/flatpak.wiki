@@ -1,11 +1,12 @@
 This is a UX design page for Flathub. It details user experience and functional goals for the design, along with possible workflows.
 
-## High-Level Goals
+## High-level goals
 
 * Easy and obvious for a application developer new to Flatpak to build and publish an app .
 * Site organisation should be clear and as simple as possible
 * Reflect and reinforce Flatpak concepts and workflows
 * Modern and attractive in appearance/experience
+* Integrate with local developer tools
 
 ## Users
 
@@ -24,9 +25,9 @@ This is a UX design page for Flathub. It details user experience and functional 
  * Upload a GPG key for your user account
 * Edit user details
 * Create and edit projects
- * Should be a way to identify yourself as the author of an app/domain. eg. the official GIMP project
- * We're only going to accept open source projects in the first instance
- * Might need to be some statement about licence compliance
+ * Should there be a way to identify yourself as the author of an app/domain? eg. the official GIMP project
+ * We're only going to accept open source projects in the first instance; will need a statement about this somewhere
+ * Might need to be some statement or argeement about licence compliance
 * Assign members to projects
 * Maintain member permissions for project repos
 * Create OSTree repositories for a project. We always use one repository per application to simplify the workflow.
@@ -35,7 +36,7 @@ This is a UX design page for Flathub. It details user experience and functional 
 ### Building
 
 * Trigger a build in a repository by uploading a json file or a tarball with json file + dependent files
-* Manually trigger through the website, a CLI, or an IDE.
+* Manually trigger a build through the website, a CLI, or an IDE.
 * See an overview of builds for a project - build history, queued builds, which builds have been migrated where
 * Keep all build inputs around in a git repository or in a branch of the ostree
 * Migrate a commit from one repo/branch to another. For instance, you may have a testing repo where you build things. Once tested you can then take the latest build from that and put (+re-sign) in the stable repo that you give to users. (This is the build-commit-from flatpak command.) 
@@ -54,6 +55,14 @@ This is a UX design page for Flathub. It details user experience and functional 
 * 'Push to Flathub' button in GNOME Builder
 * Commandline utility to upload build inputs and trigger a build 
 * Application reporting and revocation - users need a way to report an application if it misbehaves in a serious way; it should be possible to remove apps from the store and notify users who already have it installed
+
+## Future feature set
+
+Functionality and features that we might want to add later:
+
+* Teams - to make it easy for groups of people to work on multiple projects at the same time
+* Graphical build file editor?
+* For users: a web-front end for the app store, which allows apps to be installed and managed on your device via the website, like Google Play
 
 ## Workflow
 
