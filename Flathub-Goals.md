@@ -51,9 +51,10 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 ### Publishing
 
-* Push builds to the Flatpak Store
- * Human review of new apps, to ensure licence compliance/identity of the submitter?
-* Revert an app in the Flatpak Store
+* Publish an app in the Flatpak Store for the first time
+ * Process needed for review of new apps that are published to the store?
+* Push updates to the Flatpak Store version
+* Revert an update to the Flatpak Store version
 
 ### Tooling and integration
 
@@ -89,6 +90,9 @@ Functionality and features that we might want to add later:
 * Graphical build file editor?
 * For users: a web-front end for the app store, which allows apps to be installed and managed on your device via the website, like Google Play
 * Conflict resolution for claims to names and trademarks - in case someone who isn't the author registers the name of an app
+* Allow app developers to view status information about the apps they've published in the Flatpak Store
+ * Ratings
+ * Number of installations (segmented by distro, version, etc)
 
 ## Workflow
 
