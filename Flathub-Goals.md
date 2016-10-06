@@ -34,6 +34,7 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Remove apps
 * Apps always belong to a user (or a team, but that'll come later); this is reflected in the URL. Example: "flathub.com/alexl/gnome-contacts"
  * This makes it possible for different people to have builds of the same app; or people to fork a build
+ * Needs to be possible to migrate apps from user to user - say if someone wants to pass on maintainership
 
 ### Branches
 
@@ -100,7 +101,8 @@ This is a UX design page for Flathub. It details user experience and functional 
 Functionality and features that we might want to add later:
 
 * Organizations - to make it easy for groups of people to work on multiple projects at the same time
-* Graphical build file editor?
+ * It will be possible for apps to belong to either a user or an organization
+ * Will need to include permissions for organization members: start builds, add/remove branches, publish to the store, add/remove apps, able to install certain builds (beta/alpha, etc), and so on
 * For users: a web-front end for the app store, which allows apps to be installed and managed on your device via the website, like Google Play
 * Conflict resolution for claims to names and trademarks - in case someone who isn't the author registers the name of an app
 * Allow app developers to view status information about the apps they've published in the Flatpak Store
