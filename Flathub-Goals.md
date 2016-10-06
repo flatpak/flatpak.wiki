@@ -68,6 +68,13 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Developer documentation will be needed for the site; how will this fit with developer documentation on flatpak.org?
 * While the primary audience for Flathub is application developers, there probably ought to be something there for end users also
 
+### Site administration
+
+* Interface for reviewing apps before they are published in the Flatpak Store for the first time
+* Notifications for admins when new apps require review
+* ???
+* ???
+
 ## To be figured out
 
 * Allow releases to be signed using GPG. Current running theory: the infrastructure will automatically generate a key for each repository. The user will then optionally be able to authenticate using their personal GPG key in order to make a release.
