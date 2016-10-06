@@ -23,9 +23,9 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 * Register and authenticate as a user
  * Required information: name, email address, password
- * Upload a GPG key for your user account
 * Edit user details
  * Picture, name, email address, website/Github URL, bio, password...
+ * Possibly upload a GPG key for your user account; need to figure out the signing story before deciding about this
 * Create apps (each app is a single OSTree repository)
  * Identify yourself as the author of the app, or as a member of the official development team (will likely have to be done through the domain)
  * We're only going to accept open source projects in the first instance; will need a statement about this somewhere
