@@ -55,11 +55,11 @@ This is a UX design page for Flathub. It details user experience and functional 
  * Process needed for review of new apps that are published to the store?
 * Push updates to the Flatpak Store version
 * Revert an update to the Flatpak Store version
+* Remove an app from the Flatpak Store? How would this work?
 
 ### Tooling and integration
 
-* 'Push to Flathub' button in GNOME Builder
-* Commandline utility to upload build inputs and trigger a build 
+* Commandline utility to upload build inputs, trigger builds
 * Application reporting and revocation - users need a way to report an application if it misbehaves in a serious way; it should be possible to remove apps from the store and notify users who already have it installed
 
 ### Documentation/public face
