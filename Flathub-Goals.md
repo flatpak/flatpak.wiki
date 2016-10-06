@@ -22,20 +22,23 @@ This is a UX design page for Flathub. It details user experience and functional 
 ### Accounts and project admin
 
 * Register and authenticate as a user
+ * Required information: name, email address, password
  * Upload a GPG key for your user account
 * Edit user details
+ * Picture, name, email address, website/Github URL, bio, password...
 * Create apps (each app is a single OSTree repository)
  * Should there be a way to identify yourself as the author of an app/domain? eg. the official GIMP project
  * We're only going to accept open source projects in the first instance; will need a statement about this somewhere
  * Might need to be some statement or argeement about licence compliance
-* Edit app properties
+* Edit app properties?
+* Remove apps
+* Apps always belong to a user (or a team, but that'll come later); this is reflected in the URL. Example: "flathub.com/alexl/gnome-contacts"
+ * This makes it possible for different people to have builds of the same app; or people to fork a build
 
 ### Branches
 
 * Create branches
- * Each branch has a build configuration, made up of a build file and optional dependent files
- * Build configurations are stored and versioned; it should be possible to view/access this history. 
- * One alternative is to enforce configuration to be stored in git and punt on the visualization/modification of this to e.g. github.
+ * Each branch points to a build configuration (made up of a build file and optional dependent files) that is stored in a Git repo somewhere else
 * Guide developers to use standard branch organization and naming
 * Allow branches to be set up as nightly builds
 * Make branches available to install for testing purposes
@@ -51,9 +54,15 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 ### Publishing
 
-* Publish an app in the Flatpak Store for the first time
- * Process needed for review of new apps that are published to the store?
+* Publish an app in the Flatpak Store for the first time; each new app must be reviewed:
+ * Ensure that the publisher is the app author
+ * Check that the app is what it claims to be
+ * Check that it has appropriate permissions
+ * Possibly some automatic security tests
+ * Inform the publisher when their app is on the store (or has been denied)
 * Push updates to the Flatpak Store version
+ * These won't usually require review; possible exceptions - if permissions/app name/icon changes
+ * Might want to run automated tests each time
 * Revert an update to the Flatpak Store version
 * Remove an app from the Flatpak Store? How would this work?
 
