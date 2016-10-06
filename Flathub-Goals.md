@@ -24,19 +24,18 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Register and authenticate as a user
  * Upload a GPG key for your user account
 * Edit user details
-* Create projects (each project is a single OSTree repository)
+* Create apps (each app is a single OSTree repository)
  * Should there be a way to identify yourself as the author of an app/domain? eg. the official GIMP project
  * We're only going to accept open source projects in the first instance; will need a statement about this somewhere
  * Might need to be some statement or argeement about licence compliance
-* Edit project properties
-* Assign members to projects
-* Maintain member permissions for project repos
+* Edit app properties
 
 ### Branches
 
 * Create branches
  * Each branch has a build configuration, made up of a build file and optional dependent files
- * Build configurations are stored and versioned; it should be possible to view/access this history
+ * Build configurations are stored and versioned; it should be possible to view/access this history. 
+ * One alternative is to enforce configuration to be stored in git and punt on the visualization/modification of this to e.g. github.
 * Guide developers to use standard branch organization and naming
 * Allow branches to be set up as nightly builds
 * Make branches available to install for testing purposes
@@ -48,6 +47,7 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Notify developers when a build has finished
 * Provide useful debug information if a build fails
 * See an overview of builds for a project - build history, queued builds, which builds have been pushed where
+* Store logs of old builds for later debug use
 
 ### Publishing
 
@@ -61,6 +61,7 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 * Commandline utility to upload build inputs, trigger builds
 * Application reporting and revocation - users need a way to report an application if it misbehaves in a serious way; it should be possible to remove apps from the store and notify users who already have it installed
+* Automatic scanning of builds, useful for everyone, but very important as a first step in reviewing for pushing to the app store
 
 ### Documentation/public face
 
@@ -86,7 +87,7 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 Functionality and features that we might want to add later:
 
-* Teams - to make it easy for groups of people to work on multiple projects at the same time
+* Organizations - to make it easy for groups of people to work on multiple projects at the same time
 * Graphical build file editor?
 * For users: a web-front end for the app store, which allows apps to be installed and managed on your device via the website, like Google Play
 * Conflict resolution for claims to names and trademarks - in case someone who isn't the author registers the name of an app
