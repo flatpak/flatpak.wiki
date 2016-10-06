@@ -40,13 +40,14 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Guide developers to use standard branch organization and naming
 * Allow branches to be set up as nightly builds
 * Make branches available to install for testing purposes
+* Migrate a commit from one repo/branch to another. For instance, you may have a testing repo where you build things. Once tested you can then take the latest build from that and put (+re-sign) in the stable repo that you give to users. (This is the build-commit-from flatpak command.) 
 
 ### Building
 
 * Trigger a build in a branch through the website, a CLI or an IDE
-* See an overview of builds for a project - build history, queued builds, which builds have been migrated where
-* Keep all build inputs around in a git repository or in a branch of the OSTree
-* Migrate a commit from one repo/branch to another. For instance, you may have a testing repo where you build things. Once tested you can then take the latest build from that and put (+re-sign) in the stable repo that you give to users. (This is the build-commit-from flatpak command.) 
+* Notify developers when a build has finished
+* Provide useful debug information if a build fails
+* See an overview of builds for a project - build history, queued builds, which builds have been pushed where
 
 ### Publishing
 
@@ -83,7 +84,7 @@ He wants to distribute new versions of his application rapidly, and Flatpak look
 
 1. He starts by creating an account. It asks for his name, e-mail address and password.
 2. Next he creates a project for his application and gives the project a name
-3. He enters the build inputs (via uploading a tarball? always require a git repo with inputs?) (json file, patches, scripts, etc)
+3. He enters the build inputs (via uploading a tarball? always require a Git repo with inputs?) (json file, patches, scripts, etc)
 4. (Flathub imports this into the source branch of the ostree repository)
 5. He sees that the build get queued. (will he get a time estimation?)
 6. He logs out from FlatHub.
