@@ -12,7 +12,7 @@ This is a UX design page for Flathub. It details user experience and functional 
 
 * Part of the process of getting an application into the Flatpak Store
 * A way to make builds available to others for testing - making an app public but not offering to every user through the store
-* Shared builds between teams
+* Shared builds between team members
 * Automated builds
 * Builds on multiple architectures
 * A way to explore other people's builds
