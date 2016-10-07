@@ -8,8 +8,7 @@ He wants to distribute new versions of his application rapidly, and Flatpak look
  . At this point there are other options for the branch, but Robert ignores them for now.
 4. Now that he has a branch, Robert sees that he can start a build, which he does.
 5. He sees that the build get queued. (will he get a time estimation?)
-6. He logs out from FlatHub.
- . Allan Day: Who logs out from websites really? ;)
+6. He closes the Flathub tab in his browser.
 7. A while later he gets an e-mail that the build is done.
  . Allan Day: Or he gets a notification from Builder? Need to think about how this integration would work. Email maybe isn't the best solution for this - builds are repeated frequently, and hopefully shouldn't take too long.
 8. He downloads and tests the build on his local machine, using the branch URL from the website.
