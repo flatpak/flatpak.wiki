@@ -8,6 +8,17 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Modern and attractive in appearance/experience
 * Integrate with developer tools
 
+## What's Flathub for?
+
+* Part of the process of getting an application into the Flatpak Store
+* A way to make builds available to others for testing - making an app public but not offering to every user through the store
+* Shared builds between teams
+* Automated builds
+* Builds on multiple architectures
+* A way to explore other people's builds
+
+Developers are likely to start using Flathub after their application is already in development, and after they have started using Flatpak and flatpak-builder.
+
 ## Users
 
 * Application developers - build, test and publish applications
