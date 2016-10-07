@@ -111,36 +111,3 @@ Functionality and features that we might want to add later:
 * Allow app developers to view status information about the apps they've published in the Flatpak Store
  * Ratings
  * Number of installations (segmented by distro, version, etc)
-
-## Workflow
-
-**Robert** is an application developer of GNOME Twitch, a twitch client.
-He uses Builder for development and stores his code on GitHub.
-He wants to distribute new versions of his application rapidly, and Flatpak looks like a good option.
-
-1. He starts by creating an account. It asks for his name, e-mail address and password.
-2. Next he creates a project for his application and gives the project a name
-3. He enters the build inputs (via uploading a tarball? always require a Git repo with inputs?) (json file, patches, scripts, etc)
-4. (Flathub imports this into the source branch of the ostree repository)
-5. He sees that the build get queued. (will he get a time estimation?)
-6. He logs out from FlatHub.
-7. A while later he gets an e-mail that the build is done.
-8. He downloads and tests the build on his local machine.
-9. After verifying that it works, he signs the build with his gpg-key and publishes it.
-
-**Jeff** is a codeveloper of Robert, but Robert is the maintainer.
-Robert wants to add Jeff to the organization, so that he can upload changes and trigger builds.
-He doesn't want Jeff to do releases though.
-
-1. Jeff creates an account on flathub. Fills out name, e-mail address and password.
-2. He tells Robert to add him to his organization.
-3. Robets logs in, adds Jeff, and sets the permissions to allow Jeff to build but not to publish.
-4. Jeff gets a mail that he was added to the organization.
-5. He is now able to trigger builds, so he uploads a new version, and it gets built.
-6. Robert logs in, download and test the build that Jeff did.
-7. It works fine, so he releases it.
-
-**Peter** really like watching Magic Tournaments over Twitch.
-1. He looks for a app in the software center on his OS.
-2. Finds GNOME Twitch and installs it.
-3. Two days later, he gets the update that Jeff built and Robert released.
