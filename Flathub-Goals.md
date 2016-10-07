@@ -44,6 +44,9 @@ This is a UX design page for Flathub. It details user experience and functional 
 * Allow branches to be set up as nightly builds
 * Make branches available to install for testing purposes (could be presented as a "public" property)
 * Migrate a commit from one repo/branch to another. For instance, you may have a testing repo where you build things. Once tested you can then take the latest build from that and put (+re-sign) in the stable repo that you give to users. (This is the build-commit-from flatpak command.)
+* We might want to require branch names to be prefixed with the username/teamname (at least for builds not
+  verified as official). This ensures that they are always parallel installable, and it makes it obvious where
+  the build comes from.
 
 ### Building
 
