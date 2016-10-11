@@ -13,6 +13,7 @@
 
 * [Flathub](Flathub)
 * [Goals](Flathub-Goals)
+* [Workflows](Flathub-Workflows)
 * [Relevant Art](Flathub-Relevant-Art)
 
 **Miscellaneous**
