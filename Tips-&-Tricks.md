@@ -32,7 +32,7 @@ build the app you can use the `flatpak-builder --run` helper which will automati
 You can (for testing) run an application with a different runtime than it typically uses.
 For instance, to run stable gedit with the latest unstable gnome runtime you can do:
 ```
-flatpak run --runtime-version=master org.gnome.gedit"
+flatpak run --runtime-version=master org.gnome.gedit
 ```
 You can also use a completely different runtime (but same version number):
 ```
