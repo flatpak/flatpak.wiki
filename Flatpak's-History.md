@@ -25,7 +25,10 @@ This page provides a brief timeline of Flatpak's history. It provides informatio
 
 **June 2016** - xdg-app renamed to Flatpak, [flatpak.org](http://flatpak.org) launched. [Accompanying press release](http://flatpak.org/press/2016-06-21-flatpak-released.html) includes endorsements by Red Hat, Endless Computers and Collabora.
 
-**August 2016** - adoption of Flatpak by [Apertis](https://wiki.apertis.org/Main_Page) becomes public knowledge
+**August 2016**
+
+ * [Endless OS](https://endlessm.com/) 3.0 released, the first publicly available OS to use Flatpak
+ * Adoption of Flatpak by [Apertis IVI](https://wiki.apertis.org/Main_Page) becomes public knowledge
 
 **October 2016** - [Flatpak 0.6.13](https://github.com/flatpak/flatpak/releases/tag/0.6.13) released. Introduces major command line improvements, automatic checking and installation for runtimes, capabilities that allow applications that cannot be freely redistributed (like Spotify and Skype) to use Flatpak.
 
