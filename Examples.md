@@ -36,3 +36,4 @@
 - [WebStorm](https://github.com/yogurt1/webstorm-flatpak)
 - [Tomahawk](https://www.tomahawk-player.org/) (music player)
 - [SparkleShare](https://github.com/hbons/org.sparkleshare.SparkleShare)
+- [Corebird](https://github.com/baedert/corebird-flatpak)
