@@ -32,7 +32,7 @@
 - [Telegram Desktop Client](https://github.com/grulja/nightly-build-apps/blob/master/org.telegram.TelegramDesktopDevel.json)
 - [Skype, Skypeforlinux](https://gitlab.com/teuf/skype-flatpak)
 - [CubicSDR](https://github.com/cjcliffe/CubicSDR-flatpak)
-- [Lollypop](https://github.com/yogurt1/lollypop-flatpak) (music player)
+- [Lollypop](https://github.com/gnumdk/lollypop/tree/master/flatpak) (music player)
 - [WebStorm](https://github.com/yogurt1/webstorm-flatpak)
 - [Tomahawk](https://www.tomahawk-player.org/) (music player)
 - [SparkleShare](https://github.com/hbons/org.sparkleshare.SparkleShare)
