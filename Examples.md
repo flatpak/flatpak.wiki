@@ -30,7 +30,7 @@
 - [Minecraft](https://github.com/Kekun/flatpak-minecraft)
 - [Minetest](https://github.com/est31/minetest-flatpak)
 - [Telegram Desktop Client](https://github.com/grulja/nightly-build-apps/blob/master/org.telegram.TelegramDesktopDevel.json)
-- [Skype, Skypeforlinux](https://gitlab.com/teuf/skype-flatpak)
+- [Skype, Skypeforlinux](https://github.com/alexlarsson/skype-app)
 - [CubicSDR](https://github.com/cjcliffe/CubicSDR-flatpak)
 - [Lollypop](https://github.com/gnumdk/lollypop/tree/master/flatpak) (music player)
 - [WebStorm](https://github.com/yogurt1/webstorm-flatpak)
