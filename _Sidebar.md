@@ -6,6 +6,7 @@
 **Technical Details**
 
 * [Application Filesystem](Filesystem)
+* [Extensions](Extensions)
 * [Portals](Portals)
 * [Sandbox](Sandbox)
 
