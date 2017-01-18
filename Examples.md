@@ -10,13 +10,13 @@ This page is an unfiltered list, containing experimental builds. If you want to 
 - [CentOS](https://github.com/matthiasclasen/flatpak-runtime/)
 - [OpenSUSE](https://github.com/fcrozat/opensuse-flatpak-runtime)
 - [GNOME](https://git.gnome.org/browse/gnome-sdk-images)
-- [HawaiiOS](https://github.com/qmlos/flatpak-sdk)
+- [Liri](https://github.com/lirios/flatpak-sdk)
 
 ##Applications
 
 - [KDE](https://github.com/KDE/flatpak-kde-applications)
 - [GNOME](https://git.gnome.org/browse/gnome-apps-nightly/)
-- [HawaiiOS](https://github.com/qmlos/flatpak-apps)
+- [Liri](https://github.com/lirios/flatpak-apps)
 - [Firefox](https://github.com/vrutkovs/firefox-flatpak)
 - [Thunderbird](https://github.com/mariospr/thunderbird-flatpak)
 - [LibreOffice](https://gerrit.libreoffice.org/gitweb?p=dev-tools.git;a=tree;f=flatpak)
