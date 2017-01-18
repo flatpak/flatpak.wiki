@@ -46,3 +46,5 @@ This page is an unfiltered list, containing experimental builds. If you want to 
 - [Arduino IDE](https://github.com/endlessm/arduino-ide-flatpak)
 - [Claws Mail](https://github.com/nhlfr/claws-mail-flatpak)
 - [Codeblocks](https://github.com/endlessm/codeblocks-flatpak)
+- [PPSSPP](https://github.com/Barthalion/flatpak-ppsspp)
+- [Endless Sky](https://github.com/Barthalion/flatpak-endless-sky)
