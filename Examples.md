@@ -30,7 +30,7 @@ This page is an unfiltered list, containing experimental builds. If you want to 
 - [Commercial games](https://github.com/hadess/flatpak-games)
 - [Gimp, MyPaint, Scribus, Darktable](https://github.com/alexlarsson/nightly-build-apps)
 - [Minecraft](https://github.com/Kekun/flatpak-minecraft)
-- [VLC (VideoLan)](https://github.com/endlessm/vlc-flatpak/)
+- [VLC (VideoLan)](https://github.com/kinvolk/vlc-flatpak/)
 - [Minetest](https://github.com/est31/minetest-flatpak)
 - [Telegram Desktop Client](https://github.com/grulja/nightly-build-apps/blob/master/org.telegram.TelegramDesktopDevel.json)
 - [Skype, Skypeforlinux](https://github.com/alexlarsson/skype-app)
