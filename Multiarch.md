@@ -6,9 +6,13 @@ Certain 64-bit applications may include and execute 32-bit programs, therefore n
 Using `--allow=multiarch` is strongly discouraged, and should be avoided whenever possible: it is preferred to build applications from source, or to avoid mixing binaries.
 
 
-# Providing a 32-bit userland
+# Static 32-bit executables
 
-Trying to execute 32-bit binaries works normally when using `--allow=multiarch`: the kernel will check the value of the `PT_INTERP` entry in the [ELF program header](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format#Program_header), which contains the path to the interpreter used to load the program. This typically contains a platform-dependent string with the path of the dynamic linker:
+These only need `--allow=multiarch` to work.
+
+# Dynamic 32-bit executables
+
+Trying to execute 32-bit dynamic executables works normally when using `--allow=multiarch`: the kernel will check the value of the `PT_INTERP` entry in the [ELF program header](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format#Program_header), which contains the path to the interpreter used to load the program. This typically contains a platform-dependent string with the path of the dynamic linker:
 
 | Architecture | Typical Values |
 |:------------:|:---------------|
@@ -22,7 +26,15 @@ Also, note that in general the readily available [runtimes and SDKs](Examples#ru
 
 ## Bundled 32-bit runtime
 
-- *TODO*
+When the set of 32-bit binaries are known at build time, the simplest solution is to provide the needed 32-bit libraries as part of the application bundle, and modify the binaries to point to the dynamic linker at `/app/`: The binary will contain the string with dynamic linker path (e.g. `/lib/ld-linux.so.2` for x86, see table above for other platforms; usually somewhere in its first kilobyte), and can modified it with a hex editor to replace the `/lib` prefix with `/app`. This way the replaced string has the same length, and no other values in the ELF header need to be modified. Once modified, install the binaries normally under `/app/bin`.
+
+As for the shared objects (libraries) needed at runtime, the built application bundle should include:
+
+- Dynamic linker. It must be directly under `/app` instead of the “usual” `/app/lib` due to the modification done to the headers of ELF executables (e.g. `/app/ld-linux.so.2` for x86, see table above for other platforms).
+- Libraries needed by the program under, including the C library (usually this will be `glibc`), `libgcc` and the rest of the libraries listed in the ELF header of the executables (use `readelf -d` to list the `DT_NEEDED` entries from the header). There are two options:
+  - `/app/lib`: Flatpak automatically arranges this location to be searched for libraries. Having mixed 32-bit and 64-bit libraries is possible, as long as their file names *do not clash*.
+  - Separate directory for 32-bit libraries, typically `/app/lib32`: The directory path *must* be added to the `LD_LIBRARY_PATH` environment variable with `--env=LD_LIBRARY_PATH=…` when finishing the build.
+
 
 ## Mixed runtime
 
