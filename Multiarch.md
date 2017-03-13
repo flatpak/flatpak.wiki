@@ -38,7 +38,10 @@ As for the shared objects (libraries) needed at runtime, the built application b
 
 ## Mixed runtime
 
-- *TODO*
+If building and using a custom runtime/SDK is acceptable (or already being done), it can be made to include the
+32-bit libraries. As a bare minimum, it should include the C library (typically `glibc`) and a copy of the dynamic linker in the usual location (e.g. `/lib/ld-linux.so.2` for x86, see table above for other architectures). Application-specific libraries can be provided under `/app/lib` or under a custom subdirectory like `/app/lib32` and adjusting `LD_LIBRARY_PATH` accordingly (see the [previous section](#bundled-32-bit-runtime)).
+
+
 
 ## 64-bit ready runtime
 
