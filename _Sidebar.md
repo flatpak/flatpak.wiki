@@ -9,6 +9,7 @@
 * [Extensions](Extensions)
 * [Portals](Portals)
 * [Sandbox](Sandbox)
+* [Multiarch](Multiarch)
 
 **Flathub**
 
