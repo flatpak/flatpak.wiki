@@ -41,8 +41,10 @@ As for the shared objects (libraries) needed at runtime, the built application b
 If building and using a custom runtime/SDK is acceptable (or already being done), it can be made to include the
 32-bit libraries. As a bare minimum, it should include the C library (typically `glibc`) and a copy of the dynamic linker in the usual location (e.g. `/lib/ld-linux.so.2` for x86, see table above for other architectures). Application-specific libraries can be provided under `/app/lib` or under a custom subdirectory like `/app/lib32` and adjusting `LD_LIBRARY_PATH` accordingly (see the [previous section](#bundled-32-bit-runtime)).
 
-
+This approach might be desirable when there is a sizeable number of application bundles which will use a common set of 32-bit libraries: application bundles will be smaller, and the burden on application packagers is smaller.
 
 ## 64-bit ready runtime
 
-- *TODO*
+Similar to the [mixed runtime](#mixed-runtime) approach, but instead of providing 32-bit libraries within the runtime/SDK, a dangling symbolic link is added at the location where the dynamic linker is expected to be (`/lib/ld-linux.so.2` for x86, see table above for other architectures), pointing to a location under `/app` (e.g. pointing to `/app/lib/ld-linux.so.2`). From this point on, the application bundles are responsible of providing the 32-bit dynamic linker, basic user space libraries, and the additional libraries needed by the application.
+
+This approach might be desirable when there is a few application bundles using 32-bit libraries, as it does not add weight to the runtime, at the cost of slightly increasing the burden on application packagers.
