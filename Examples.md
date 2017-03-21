@@ -10,7 +10,7 @@ This page is an unfiltered list, containing experimental builds. If you want to 
 - [CentOS](https://github.com/matthiasclasen/flatpak-runtime/)
 - [OpenSUSE](https://github.com/fcrozat/opensuse-flatpak-runtime)
 - [GNOME](https://git.gnome.org/browse/gnome-sdk-images)
-- [Liri](https://github.com/lirios/flatpak-sdk)
+- [Liri](https://github.com/lirios/flatpak-runtime)
 
 ## Applications
 
