@@ -2,7 +2,7 @@
 
 This page is an unfiltered list, containing experimental builds. If you want to try installing Flatpaks, the [apps page on flatpak.org](http://flatpak.org/apps.html) is a better resource.
 
-##Runtimes and SDKs
+## Runtimes and SDKs
 
 - [Freedesktop.org yocto base](https://github.com/flatpak/freedesktop-sdk-base)
 - [Freedesktop.org](https://github.com/flatpak/freedesktop-sdk-images)
@@ -12,7 +12,7 @@ This page is an unfiltered list, containing experimental builds. If you want to 
 - [GNOME](https://git.gnome.org/browse/gnome-sdk-images)
 - [Liri](https://github.com/lirios/flatpak-sdk)
 
-##Applications
+## Applications
 
 - [KDE](https://github.com/KDE/flatpak-kde-applications)
 - [GNOME](https://git.gnome.org/browse/gnome-apps-nightly/)
