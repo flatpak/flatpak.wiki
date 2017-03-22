@@ -11,13 +11,13 @@
 * [Sandbox](Sandbox)
 * [Multiarch](Multiarch)
 
-**Flathub**
+**Flatpak Build Service**
 
-* [Flathub](Flathub)
-* [Goals](Flathub-Goals)
-* [Workflows](Flathub-Workflows)
-* [Relevant Art](Flathub-Relevant-Art)
-* [Designs](Flathub-Designs)
+* [Flatpak Build Service](Flatpak-Build-Service)
+* [Goals](Flatpak-Build-Service-Goals)
+* [Workflows](Flatpak-Build-Service-Workflows)
+* [Relevant Art](Flatpak-Build-Service-Relevant-Art)
+* [Designs](Flatpak-Build-Service-Designs)
 
 **Miscellaneous**
 
