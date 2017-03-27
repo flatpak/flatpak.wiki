@@ -11,6 +11,10 @@
 * [Sandbox](Sandbox)
 * [Multiarch](Multiarch)
 
+**Flathub**
+
+* [v1 Specification](Flathub)
+
 **Flatpak Build Service**
 
 * [Flatpak Build Service](Flatpak-Build-Service)
