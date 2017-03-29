@@ -68,3 +68,38 @@ flatpak update \
     --commit=ec07ad6c54e803d1428e5580426a41315e50a14376af033458e7a65bfb2b64f0 \
     org.gnome.Recipes
 ```
+
+# Building 32-bit apps
+
+Flatpak repositories can easily host builds for multiple architectures. An interesting case is hosting both
+x86_64 and i386 builds in the same repository. Since it is very easy, here are the steps to do it:
+
+Make sure you have the i386 version of the sdk installed:
+```
+flatpak install gnome org.gnome.Sdk/i386/3.24
+```
+
+Build your application like before, but add --arch=i386 to the flatpak-builder invokation:
+```
+flatpak-builder --force-clean --repo=repo --ccache \
+                --arch=i386 \
+                --gpg-homedir=gpg --gpg-sign=${RELEASE_GPG_KEY} \
+                --from-git=git://git.gnome.org/recipes --from-git-branch=master \
+                recipes flatpak/org.gnome.Recipes.json
+```
+
+Note that you only need to call flatpak build-update-repo once, after building all architectures:
+```
+flatpak-builder --force-clean --repo=repo --ccache \
+                --gpg-homedir=gpg --gpg-sign=${RELEASE_GPG_KEY} \
+                --from-git=git://git.gnome.org/recipes --from-git-branch=master \
+                recipes flatpak/org.gnome.Recipes.json
+flatpak-builder --force-clean --repo=repo --ccache \
+                --arch=i386 \
+                --gpg-homedir=gpg --gpg-sign=${RELEASE_GPG_KEY} \
+                --from-git=git://git.gnome.org/recipes --from-git-branch=master \
+                recipes flatpak/org.gnome.Recipes.json
+flatpak build-update-repo --generate-static-deltas \
+                          --gpg-homedir=gpg --gpg-sign=${RELEASE_GPG_KEY} \
+                          repo
+```
