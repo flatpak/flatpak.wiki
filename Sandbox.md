@@ -80,16 +80,14 @@ Optionally there are flags to:
 
 There are a few things we could to to further sandbox applications that we're not doing today.
 
-### kdbus
+### dbus
 
-kdbus policies allow us to add per-name (or per-name-with-wildcard) policies of can-own, can-see, can-talk-to.
-If the kernel (and the app) support kdbus, then we can set up policies for the system and session bus, limiting
-what the app can do.
+kdbus policies were designed to allow per-name (or per-name-with-wildcard) policies of can-own, can-see, can-talk-to.
 
 A good policy would be that apps can own their own id as a name, as well as see and talk to the bus and a few dbus
 apis that we deem "safe".
 
-We are currently approximating the kdbus policy features using a filtering D-Bus proxy, but this adds extra overhead for every D-Bus message.
+Since kdbus is not happening, we are currently approximating the kdbus policy features using a filtering D-Bus proxy, but this adds extra overhead for every D-Bus message.
 
 ### SELinux
 
@@ -103,31 +101,28 @@ very small.
 There are a bunch of changes needed to have a proper sandbox for desktop applications.
 Here is a list of some that i know of:
 
- * Need kdbus in the kernel (see above)
  * Need wayland compositor in the session and no access to the Xserver from the sandbox. X is completely insecure and we can't let apps use it.
- * pulseaudio needs a concept of limited access for some clients. Right now any client can read any microphone, and can read and modify stream data and/or properties (like volume) of other clients streams.
  * We need a service that supports arbitration of webcams so that an application can get access to a camera without having to use (unsafe) direct device access. Some initial work is here: https://github.com/wmanley/pulsevideo
  * We need to add joystick support to wayland. The current proposal here is apparently some custom wayland protocol to list joysticks, then you ask to open one and you get back a fd for the input device that the compositor can revoke when the app loses focus. This also needs code in SDL2 to use this.
  * We need to figure out how to best get smartcard support into the sandbox.
  * We need to figure out how to best get scanner support into the sandbox.
- * Printing mainly involves allowing the app access to a cups instance somehow. Need to figure out exactly how this would work.
- * Ryan has plans for a new gsettings backend for use in the sandbox, which only sees the configuration it is allowed to see, and where all modifications/reads go through a session service that applies e.g. lockdown and defaults.
- * The Gnome runtime ships libproxy, but it is not configured to do anything in general. We need to figure out how to best get it to access some session proxy daemon.
+ * Allison has plans for a new gsettings backend for use in the sandbox, which only sees the configuration it is allowed to see, and where all modifications/reads go through a session service that applies e.g. lockdown and defaults.
 
 ## Portals
 
-Once you have a perfectly sandboxed app you can run "trivial" applications like a game, but if you want to run normal desktop applications you need to start opening up "safe" ways that an application can interact with the system. We've previously used the name "Portals" for this. Here are some more or less random example of things that we might need
-portals for:
+Once you have a perfectly sandboxed app you can run "trivial" applications like a game, but if you want to run normal desktop applications you need to start opening up "safe" ways that an application can interact with the system. We've previously used the name "Portals" for this. Here are some things that we already have portals for:
 
  * Opening files or other forms of contents from the users home directory
  * Saving newly created or previously opened files
+ * Compose an email
+ * Get geo location
+ * Open a URI
+
+And here are some that we don't have yet:
  * Sharing content from the app. For instance, select some text and "share with twitter".
  * Set an alarm
  * Access calendar or contacts
  * Grab a picture (probably from a webcam)
- * Compose an email
- * Get geo location
- * Open a URI
 
 There are some initial designs for [the Portal user experience for GNOME](https://wiki.gnome.org/Design/Whiteboards/ApplicationSandboxing).
 
