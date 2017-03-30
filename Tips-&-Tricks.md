@@ -103,3 +103,6 @@ flatpak build-update-repo --generate-static-deltas \
                           --gpg-homedir=gpg --gpg-sign=${RELEASE_GPG_KEY} \
                           repo
 ```
+
+Note that --require-changes is incompatible with doing several builds for different architectures
+from the same git commit, so you should remove that option from your fltapak-builder invokations.
