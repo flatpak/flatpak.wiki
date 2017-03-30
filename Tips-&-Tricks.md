@@ -105,4 +105,4 @@ flatpak build-update-repo --generate-static-deltas \
 ```
 
 Note that --require-changes is incompatible with doing several builds for different architectures
-from the same git commit, so you should remove that option from your fltapak-builder invokations.
+from the same git commit, so you should remove that option from your flatpak-builder invocations.
