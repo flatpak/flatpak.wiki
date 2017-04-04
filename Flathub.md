@@ -23,7 +23,7 @@ A service for hosting and distributing Flatpak applications.
 * GNOME Foundation Board: needs to agree to the plan, resolve legal requirements - Neil/Allan
 * Organize a hackfest - Cosimo
 * Downstream interface - Matthias
-* ~~Create Github repo and team - Alex~~
+* ~~Create [Github repo](https://github.com/flatpak/flathub) and team - Alex~~
 * Setup IRC channel and private mailing list for the review team - Allan
 * Recruit review team - Allan
   * Reviewers to sign the key
@@ -32,7 +32,7 @@ A service for hosting and distributing Flatpak applications.
 
 ## Development plan
 
-* Pull all the recipes together
+* Pull all the recipes together - happening [here](https://github.com/flatpak/flathub)
 * Build scripts (based on existing ones from Alex and Endless)
 * Local builds
 * Stable releases
