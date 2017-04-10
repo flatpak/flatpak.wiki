@@ -6,7 +6,7 @@
  * Allan
  * Matthias
  * Alex
- * Ebassi
+ * Emmanuele
  * Florian
  * Jorge
  * Juraj
