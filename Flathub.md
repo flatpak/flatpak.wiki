@@ -33,6 +33,6 @@ A service for hosting and distributing Flatpak applications.
 ## Development plan
 
 * Pull all the recipes together - happening [here](https://github.com/flatpak/flathub)
-* Build scripts (based on existing ones from Alex and Endless)
+* Build scripts (based on existing ones from Alex and Endless) - happening [here](http://flathub.org/builds/#/)
 * Local builds
 * Stable releases
