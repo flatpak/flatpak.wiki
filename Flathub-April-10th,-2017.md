@@ -62,7 +62,7 @@
   * Would be great to have numbers for app publishers about the number of downloads
 
 ### Store API in flatpak
-  * Jorge shared a small presentation about this idea
+  * Jorge shared a [small presentation](https://docs.google.com/presentation/d/1uA2JKbLLu5FGlUXmPv3NQP1eZgTky3Qt1zP6lgS0Jsk/edit?usp=sharing) about this idea
   * Would require a "smart server" with a REST API
   * Could be good to have a better search experience from the command line
 
@@ -91,6 +91,6 @@
   * Recruit a small team of people for reviews/management (Allan)
     * Sysadmin wanted -- ask the GNOME sysadmin list (Allan)
   * KDE applications/outreach
-    * Alexei has been quite active, we'll try to get him involved, especially if it helps with the ARM story
+    * Aleix has been quite active, we'll try to get him involved, especially if it helps with the ARM story
   * Improve the website - replace the homepage at flathub.org with a placeholder (Allan to ask Jimmac)
   * Dogfooding!
