@@ -37,7 +37,7 @@
     * But for now it's just an idea, does not exist
 
 ### Review team?
-  * Right now just Alexander and Jurf
+  * Right now just Alexander and Juraj
   * Alex can add more people to the team
 
 ### Can we start adding recipes?
