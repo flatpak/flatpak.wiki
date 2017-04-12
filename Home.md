@@ -17,8 +17,8 @@ The sandboxing is done with a set of technologies, including:
 
  * cgroups
  * namespaces
- * selinux (not currenly used)
- * wayland (because X11 is inherently insecure)
+ * SELinux (not currenly used)
+ * Wayland (because X11 is inherently insecure)
 
 However, sandboxing requires a lot of changes to applications and new APIs for sandboxed access to resources. So, in the short term the Flatpak initiative will focus on the first goal. Lennart Poettering has posted some documents ([here](http://0pointer.net/blog/revisiting-how-we-put-together-linux-systems.html) and [here](https://docs.google.com/document/d/1QTgxakyUVFMkvr-xFY2Xg9lYjcJLd6kPTl3Ij5_dL7Q/edit) that describe how this could work, and we're using many of these ideas.
 
@@ -52,5 +52,5 @@ Here is a list of [outstanding tasks](https://github.com/flatpak/flatpak/issues)
 ## Host system requirements
 
 OSTree uses hardlinks, but has otherwise very little requirements on the underlying filesystem.
-The sandbox setup code is using kernel namespaces, the clone() syscall, seccomp filters, bind mounts, as well as cgroups and systemd --user.
-In order to provide access to services like X11, Wayland, D-Bus or pulseaudio, these services must be present in the user session, of course.
+The sandbox setup code is using kernel namespaces, the `clone()` syscall, seccomp filters, bind mounts, as well as cgroups and `systemd --user`.
+In order to provide access to services like X11, Wayland, D-Bus or PulseAudio, these services must be present in the user session, of course.
