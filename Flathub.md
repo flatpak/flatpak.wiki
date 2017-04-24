@@ -32,7 +32,7 @@ A service for hosting and distributing Flatpak applications.
 
 ## Development plan
 
-* Pull all the recipes together - happening [here](https://github.com/flatpak/flathub)
+* Pull all the recipes together - happening [here](https://github.com/flathub/)
 * Build scripts (based on existing ones from Alex and Endless) - happening [here](http://flathub.org/builds/#/)
 * Local builds
 * Stable releases
