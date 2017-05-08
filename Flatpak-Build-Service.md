@@ -1,4 +1,4 @@
-Planning and design pages for Flathub, a build and distribution service for Flatpak.
+Planning and design pages for a build and distribution service for Flatpak. This is very similar to the [Flathub](https://github.com/flathub/flathub/wiki) initiative.
 
 Long writeup with background and motivation: https://lists.freedesktop.org/archives/xdg-app/2016-August/000378.html
 
