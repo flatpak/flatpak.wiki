@@ -18,21 +18,14 @@ A service for hosting and distributing Flatpak applications.
 * Disclaimer that Flathub has no obligation to distribute anything
 * Build status and logs (could be Travis)
 
-## Action items
+## Links
 
-* GNOME Foundation Board: needs to agree to the plan, resolve legal requirements - Neil/Allan
-* Organize a hackfest - Cosimo
-* Downstream interface - Matthias
-* ~~Create [Github repo](https://github.com/flatpak/flathub) and team - Alex~~
-* Setup IRC channel and private mailing list for the review team - Allan
-* Recruit review team - Allan
-  * Reviewers to sign the key
-  * Document review and contribution procedure
-* Organize 2-weekly call - Allan
+* [Build recipes](https://github.com/flathub/)
+* [Build status](http://flathub.org/builds/#/)
+* [Flathub homepage](http://flathub.org/)
+* [Submission guidelines](Submission-Guidelines)
+* [Review guidelines](Review-Guidelines)
 
-## Development plan
+## Meeting minutes
 
-* Pull all the recipes together - happening [here](https://github.com/flathub/)
-* Build scripts (based on existing ones from Alex and Endless) - happening [here](http://flathub.org/builds/#/)
-* Local builds
-* Stable releases
+* [10-04-2017](Flathub-April-10th,-2017)
