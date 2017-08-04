@@ -117,17 +117,17 @@ Prototype something based on the Host command but have it start the command in a
  * for apps: the idea is that the uploader is responsible for the claimed licence(s)
  * for runtimes: difficult to be sure - advice needed
 
-# binary publishing
+## binary publishing
 
 * eg mozilla, if they publish their stuff as binaries
  * do we have/want a way to point to 3rd party remotes / refs / etc?
 
-# electron apps
+## electron apps
 
 * cosimo is updating the base app, will upload it
 * electron apps can then be built provided they have their node dependencies flattened with yarn
 
-# buildstream
+## buildstream
 
 * gnome runtime definitions can be shared with gnome
 * freedesktop?
@@ -138,7 +138,7 @@ Prototype something based on the Host command but have it start the command in a
  * move modules to the freedesktop layer progressively / make a new buildstream base layer
 * apps - json format is easier for now
 
-# runtime EOL
+## runtime EOL
 
 * lifecycles are currently very undefined
 * although Flathub can provide some "peer pressure" for people to update, but part of the point of Flatpak is that people can not update but rely on security updates
