@@ -2,9 +2,9 @@
 
 ## Recursive sandbox
 
-Needed for stuff like thumbnailers/pixbuf loaders and browser sandboxes if they are to be run inside Flatpak. At present new support for Gtk+ sandboxing thumbnailers is disabled when the app is inside Flatpak, arguably lowering security.
+Needed for stuff like thumbnailers/pixbuf loaders and browser sandboxes if they are to be run inside Flatpak. At present newly added support for sandboxing `gnome-desktop` thumbnailers is disabled when the app is inside Flatpak, arguably lowering security.
 
-Starting new user namespaces is a priveleged operation which isn't possible inside a Flatpak sandbox, and other things like Chrome's sandbox setuid helper also fail.
+Starting new user namespaces is a privileged operation which is impossible inside a Flatpak sandbox, and other things like Chrome's sandbox setuid helper also fail.
 
 Prototype something based on the Host command but have it start the command in a sandbox with the same r/o /usr and /app as the flatpak
 
