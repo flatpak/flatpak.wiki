@@ -6,7 +6,9 @@ Needed for stuff like thumbnailers/pixbuf loaders and browser sandboxes if they 
 
 Starting new user namespaces is a privileged operation which is impossible inside a Flatpak sandbox, and other things like Chrome's sandbox setuid helper also fail.
 
-Prototype something based on the Host command but have it start the command in a sandbox with the same r/o /usr and /app as the flatpak
+Prototype something based on the Host command but have it start the command in a sandbox with the same r/o /usr and /app as the flatpak.
+
+Filed as https://github.com/flatpak/flatpak/issues/953
 
 ## GL drivers
 
