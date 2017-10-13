@@ -33,7 +33,7 @@ Flatpak has been mainly driven by Alex Larsson, with some help from Matthias Cla
 
 Places where Flatpak discussion takes place:
 
- * Mailing list: http://lists.freedesktop.org/mailman/listinfo/xdg-app
+ * Mailing list: http://lists.freedesktop.org/mailman/listinfo/flatpak
  * IRC: #flatpak on Freenode or #gnome-os on GimpNet
 
 ### What
