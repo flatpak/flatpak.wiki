@@ -19,7 +19,7 @@ The sandboxing is done with a set of technologies, including:
  * namespaces
  * Wayland (because X11 is inherently insecure)
 
-However, sandboxing requires a lot of changes to applications and new APIs for sandboxed access to resources. So, in the short term the Flatpak initiative will focus on the first goal. Lennart Poettering has posted some documents ([here](http://0pointer.net/blog/revisiting-how-we-put-together-linux-systems.html) and [here](https://docs.google.com/document/d/1QTgxakyUVFMkvr-xFY2Xg9lYjcJLd6kPTl3Ij5_dL7Q/edit) that describe how this could work, and we're using many of these ideas.
+However, sandboxing requires a lot of changes to applications and new APIs for sandboxed access to resources. So, in the short term the Flatpak initiative will focus on the first goal. Lennart Poettering has posted some documents ([here](http://0pointer.net/blog/revisiting-how-we-put-together-linux-systems.html) and [here](https://docs.google.com/document/d/1QTgxakyUVFMkvr-xFY2Xg9lYjcJLd6kPTl3Ij5_dL7Q/edit)) that describe how this could work, and we're using many of these ideas.
 
 For details see [sandbox implementation](../wiki/Sandbox).
 
