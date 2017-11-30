@@ -1,3 +1,6 @@
+## Overview
+This page is for brainstorming ways to improve the state of Flatpak and Flathub documentation to improve the developer experience.
+
 ## Proposed Sitemap
 - Home
   - [About Flatpak](http://docs.flatpak.org/en/latest/introduction.html)
