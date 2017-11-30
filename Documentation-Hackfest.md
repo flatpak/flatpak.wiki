@@ -32,7 +32,7 @@ This page is for brainstorming ways to improve the state of Flatpak and Flathub 
       - QMake
       - Meson
       - Python
-      - NodeJS
+      - Electron
       - Vala
       - Java
   - [Export files](http://docs.flatpak.org/en/latest/elements-of-a-flatpak-app.html#application-structure)
