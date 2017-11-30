@@ -1,0 +1,57 @@
+## Proposed Sitemap
+- Home
+  - [About Flatpak](http://docs.flatpak.org/en/latest/introduction.html)
+    - OSTree snapshot vs. file bundle
+    - Compared to Snap and AppImage
+- Get Started
+  - Quick start guide
+    - [Install flatpak](http://flatpak.org/getting.html)
+    - [add remote, install runtime & sample app](http://docs.flatpak.org/en/latest/getting-setup.html)
+  - Your first flatpak
+    - Init, build, bundle, install & run “hello world” in < 5 minutes
+- Building
+  - [Runtimes & SDKs](http://docs.flatpak.org/en/latest/getting-setup.html#installing-an-sdk)
+    - [SDK environment vs. host environment](http://docs.flatpak.org/en/latest/introduction.html#sdks-software-developer-kits)
+  - Flatpak build vs flatpak- builder
+  - Flatpak build
+    - [Creating a flatpak directory](http://docs.flatpak.org/en/latest/building-simple-apps.html#creating-an-app) (build- init)
+    - [Building from sources](http://docs.flatpak.org/en/latest/building-simple-apps.html#building) (build)
+    - [Granting permissions](http://docs.flatpak.org/en/latest/building-simple-apps.html#completing-the-build) (build- finish)
+    - [About the metadata file](http://docs.flatpak.org/en/latest/elements-of-a-flatpak-app.html#metadata-files)
+  - [Flatpak- builder](http://docs.flatpak.org/en/latest/flatpak-builder.html)
+    - [Creating a new manifest.json](http://docs.flatpak.org/en/latest/flatpak-builder.html#manifests)
+    - Building modules from source
+      - [Build API](https://github.com/cgwalters/build-api/)
+    - Tutorials
+      - Make
+      - Autotools
+      - CMake
+      - QMake
+      - Meson
+      - Python
+      - NodeJS
+      - Vala
+      - Java
+  - [Export files](http://docs.flatpak.org/en/latest/elements-of-a-flatpak-app.html#application-structure)
+  - Testing your flatpak
+    - [Local repo](http://docs.flatpak.org/en/latest/building-simple-apps.html#completing-the-build) (build- export)
+    - [Per- user app installation](http://docs.flatpak.org/en/latest/building-simple-apps.html#completing-the-build)
+    - Getting a shell in your app’s sandbox
+    - [Overriding permissions](http://docs.flatpak.org/en/latest/working-with-the-sandbox.html#overriding-sandbox-permissions)
+  - [Adding extensions](http://docs.flatpak.org/en/latest/introduction.html#extensions)
+  - [Localization](http://docs.flatpak.org/en/latest/flatpak-builder.html?highlight=locale#splitting-things-up)
+- Publishing
+  - [Creating a .flatpak file](http://docs.flatpak.org/en/latest/distributing-applications.html#single-file-bundles)
+  - Flatpak repositories
+    - .flatpakrepo
+  - [Hosting your own](http://docs.flatpak.org/en/latest/distributing-applications.html#hosting-a-repository)
+    - .flatpakref
+  - [Using Flathub](https://github.com/flathub/flathub/wiki/Submission-Guidelines)
+- Reference
+  - [Flatpak command- line arguments](http://docs.flatpak.org/en/latest/command-reference.html)
+  - Metadata file format
+  - Manifest file format
+  - [Sandbox Permissions](http://docs.flatpak.org/en/latest/working-with-the-sandbox.html#useful-sandbox-permissions)
+  - .flatpak bundle file format
+  - [.flatpakrepo file format](http://docs.flatpak.org/en/latest/distributing-applications.html#referring-to-repositories)
+  - [.flatpakref file format](http://docs.flatpak.org/en/latest/distributing-applications.html#referring-to-repositories)
