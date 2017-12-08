@@ -15,16 +15,21 @@ This page is for brainstorming ways to improve the state of Flatpak and Flathub 
 - Building
   - [Runtimes & SDKs](http://docs.flatpak.org/en/latest/getting-setup.html#installing-an-sdk)
     - [SDK environment vs. host environment](http://docs.flatpak.org/en/latest/introduction.html#sdks-software-developer-kits)
-  - Flatpak build vs flatpak- builder
-  - Flatpak build
-    - [Creating a flatpak directory](http://docs.flatpak.org/en/latest/building-simple-apps.html#creating-an-app) (build- init)
-    - [Building from sources](http://docs.flatpak.org/en/latest/building-simple-apps.html#building) (build)
-    - [Granting permissions](http://docs.flatpak.org/en/latest/building-simple-apps.html#completing-the-build) (build- finish)
-    - [About the metadata file](http://docs.flatpak.org/en/latest/elements-of-a-flatpak-app.html#metadata-files)
   - [Flatpak- builder](http://docs.flatpak.org/en/latest/flatpak-builder.html)
     - [Creating a new manifest.json](http://docs.flatpak.org/en/latest/flatpak-builder.html#manifests)
+      - build-options
+      - finish-args
+      - modules
+        - buildsystem
+        - sources
+        - cleanup
     - Building modules from source
-      - [Build API](https://github.com/cgwalters/build-api/)
+      - Build Systems
+        - autotools
+        - cmake
+        - cmake-ninja
+        - meson
+        - simple
     - Tutorials
       - Make
       - Autotools
@@ -52,6 +57,12 @@ This page is for brainstorming ways to improve the state of Flatpak and Flathub 
   - [Using Flathub](https://github.com/flathub/flathub/wiki/Submission-Guidelines)
 - Reference
   - [Flatpak command- line arguments](http://docs.flatpak.org/en/latest/command-reference.html)
+  - Flatpak build vs flatpak- builder
+  - Flatpak build
+    - [Creating a flatpak directory](http://docs.flatpak.org/en/latest/building-simple-apps.html#creating-an-app) (build- init)
+    - [Building from sources](http://docs.flatpak.org/en/latest/building-simple-apps.html#building) (build)
+    - [Granting permissions](http://docs.flatpak.org/en/latest/building-simple-apps.html#completing-the-build) (build- finish)
+    - [About the metadata file](http://docs.flatpak.org/en/latest/elements-of-a-flatpak-app.html#metadata-files)
   - Metadata file format
   - Manifest file format
   - [Sandbox Permissions](http://docs.flatpak.org/en/latest/working-with-the-sandbox.html#useful-sandbox-permissions)
