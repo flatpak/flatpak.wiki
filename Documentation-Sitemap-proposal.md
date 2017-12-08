@@ -44,9 +44,11 @@ This page is for brainstorming ways to improve the state of Flatpak and Flathub 
   - Testing your flatpak
     - [Local repo](http://docs.flatpak.org/en/latest/building-simple-apps.html#completing-the-build) (build- export)
     - [Per- user app installation](http://docs.flatpak.org/en/latest/building-simple-apps.html#completing-the-build)
-    - Getting a shell in your app’s sandbox
+    - Debugging your Flatpak
+      - Getting a shell in your app’s sandbox
       - Debugging tools in the SDK
-    - [Overriding permissions](http://docs.flatpak.org/en/latest/working-with-the-sandbox.html#overriding-sandbox-permissions)
+      - Creating a .Debug extension
+      - [Overriding permissions](http://docs.flatpak.org/en/latest/working-with-the-sandbox.html#overriding-sandbox-permissions)
   - [Adding extensions](http://docs.flatpak.org/en/latest/introduction.html#extensions)
   - [Localization](http://docs.flatpak.org/en/latest/flatpak-builder.html?highlight=locale#splitting-things-up)
 - Publishing
