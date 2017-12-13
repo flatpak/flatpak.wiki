@@ -69,7 +69,7 @@ In addition to the issues encountered in test 1, test 2 also identified the foll
  * If you try to install a flatpakref on Ubuntu just using the GUI, it fails. The error message is technical and unhelpful, and the website doesn't warn why it would happen.
  * The command line instructions on Flathub state that they require flatpak 0.6.13 or newer, but most people won't know whether flatpak is installed, or what version they have.
  * The CLI asks a lot of questions, is noisy, and uses a lot of technical terminology which users won't necessarily understand.
-  * It asks whether you want to add the flathub repo, but its not clear what this is or what the consequences of saying yes/no are
+  * It asks whether you want to add the flathub repo, but it's not clear what this is or what the consequences of saying yes/no are
   * It isn't clear when an app has been successfully installed
  * I was unable to find how to launch the app I'd installed and there was no information anywhere how to install it (either on the website or from the CLI)
  * The link to the command line tutorial on Flathub is dead
