@@ -32,7 +32,7 @@ _Test was conducted with a new installation of Fedora 27, running in GNOME Boxes
  * The apps page on flatpak.org is a dead end with too much text
  * The link to Flathub from flatpak.org isn't obvious and it drops you into a section that is really confusing
  * Following the path from flatpak.org, there's no simple explanation of what Flathub is or why it's good.
- * The grid of applications on Flathub isn't easy to use - there's no way to browse by category, and there aren't recommendations. It isn't clear whether Flathub provides access to apps I couldn't get otherwise.
+ * The grid of applications on Flathub isn't easy to use - there's no way to browse by category, and there aren't recommendations. It isn't clear whether Flathub provides access to apps I couldn't get elsewhere.
  * Software repeatedly shows banners that say "Sorry, something went wrong". This is disconcerting and confusing.
  * Initial installation of the first application feels incredibly slow, to the point of wanting to give up
  * Launching the app is very slow
@@ -59,7 +59,7 @@ _Test performed with a new install of Ubuntu 17.10, running in GNOME Boxes. Soft
    . Found in remote flathub, do you want to install it? [y/n]:"
    * All of this appeared at once - there was no distinct searching phase, so it took some reading to understand. There's also lots of technical stuff in here and it's not very human-friendly. But I enter y and it downloads something (a runtime, whatever that is), which is probably a good thing?
    * The progress that is shown in the terminal is pretty noisy and technical. When it exits, it's hard to figure out that audacity has been successfully installed.
- * I take a leap of faith and go to try and run the flatpak that I've installed. However, it's not listed with my other applications. I search for audacity from the activities overview and it comes up as a result, when I click on it it's shown in Software but isn't shown as being installed.
+ * I take a leap of faith and go to try and run the flatpak that I've installed. However, it's not listed with my other applications. I search for audacity from the activities overview and it comes up as a result, when I click on it, it's shown in Software but isn't shown as being installed.
  * At this point, someone might just install the version from Software. I go back to the the web page where I got the installation instruction, and there's no information about how to run the app. I try the command line tutorial link, but it returns a 404.
 
 ### Issues
