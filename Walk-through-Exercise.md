@@ -66,7 +66,7 @@ _Test performed with a new install of Ubuntu 17.10, running in GNOME Boxes. Soft
 
 In addition to the issues encountered in test 1, test 2 also identified the following:
 
- * If you try to install a flatpakref on Ubuntu just using the GUI, it fails. The error message is technical and unhelpful, and the website doesn't warn why it would happen.
+ * If you try to install a flatpakref on Ubuntu just using the GUI, it fails. The [error message is technical and unhelpful](https://bugzilla.gnome.org/show_bug.cgi?id=791629), and the website doesn't warn why it would happen.
  * The command line instructions on Flathub state that they require flatpak 0.6.13 or newer, but most people won't know whether flatpak is installed, or what version they have.
  * The CLI asks a lot of questions, is noisy, and uses a lot of technical terminology which users won't necessarily understand.
   * It asks whether you want to add the flathub repo, but it's not clear what this is or what the consequences of saying yes/no are
