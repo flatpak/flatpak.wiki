@@ -35,7 +35,7 @@ _Test was conducted with a new installation of Fedora 27, running in GNOME Boxes
  * The grid of applications on Flathub isn't easy to use - there's no way to browse by category, and there aren't recommendations. It isn't clear whether Flathub provides access to apps I couldn't get elsewhere.
  * [Software repeatedly shows banners that say "Sorry, something went wrong"](https://bugzilla.gnome.org/show_bug.cgi?id=791630). This is disconcerting and confusing.
  * Initial installation of the first application feels incredibly slow, to the point of wanting to give up
- * Launching the app is very slow
+ * [Launching the app is very slow](https://github.com/flatpak/flatpak/issues/589)
  * Many of the apps on Flathub are poor or are buggy
 
 ## Test 2: Ubuntu 17.10
