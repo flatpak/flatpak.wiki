@@ -99,7 +99,11 @@ Installed:
 
 Complete!
 ```
-A progress bar is shown beside each step while it is completed.
+A progress bar is shown beside each step while it is completed. Progress bars look like:
+
+```
+<item>                                   20% [=============-             ] 5.1 MB/s | 9.1 MB   00:30 ETA
+```
 
 ### Snappy
 
@@ -108,7 +112,7 @@ $ snap install hello
 2017-12-14T18:56:26Z INFO Waiting for restart...
 hello 2.10 from 'canonical' installed
 ```
-Shows a progress bar which is replaced with the installed message when complete.
+Shows a progress bar which is replaced with the installed message when complete. The progress bar is shown by inverting the colour of the background for the line.
 
 ## flatpak issues
 
