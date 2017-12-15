@@ -126,4 +126,4 @@ Shows a progress bar which is replaced with the installed message when complete.
  * It feels a bit chatty
  * Technical lingo in the progress strings - `delta parts`, `loose fetched`, `metadata` and `content objects`
  * "Progress bars" don't disappear after completion, resulting in additional visual noise
- * Single block of text is hard to read
+ * The big block of text is hard to read
