@@ -25,7 +25,7 @@ $ flatpak install flathub org.baedert.corebird
      ID: org.baedert.corebird     Architecture: x86_64
 Version: stable                     Repository: flathub
 
-org.baedert.corebird successfully installed
+org.baedert.corebird installed
 
 $ █
 ```
@@ -38,13 +38,12 @@ User enters the install command:
 
 `$ flatpak install flathub org.baedert.corebird█`
 
-List of things to be installed is presented, along with a confirmation step:
+List of things to be installed is presented, along with a confirmation step (column headings should be in bold:
 
 ```
 $ flatpak install org.baedert.corebird
 
-Name                             Architecture   Version   Repository
-================================================================================
+ID                               Architecture   Version   Repository
 org.gnome.Platform               x86_64         3.26      flathub              
 org.gtk.Gtk3theme.Ambiance       x86_64         3.22      flathub              
 org.gnome.Platform.Locale        x86_64         3.22      flathub              
@@ -58,8 +57,7 @@ If y is entered, the confirmation is replaced by a line that shows progress. "Ch
 ```
 $ flatpak install org.baedert.corebird
 
-Name                             Architecture   Version   Repository
-================================================================================
+ID                               Architecture   Version   Repository
 [+] org.gnome.Platform           x86_64         3.26      flathub              
 [+] org.gtk.Gtk3theme.Ambiance   x86_64         3.22      flathub              
 [/] org.gnome.Platform.Locale    x86_64         3.22      flathub              
@@ -74,15 +72,14 @@ Once installation is complete, if a remote was specified, the user is asked whet
 ```
 $ flatpak install org.baedert.corebird
 
-Name                             Architecture   Version   Repository
-================================================================================
+ID                               Architecture   Version   Repository
 [+] org.gnome.Platform           x86_64         3.26      flathub              
 [+] org.gtk.Gtk3theme.Ambiance   x86_64         3.22      flathub              
 [+] org.gnome.Platform.Locale    x86_64         3.22      flathub              
 [+] org.baedert.corebird.Locale  x86_64         stable    flathub
 [+] org.baedert.corebird         x86_64         stable    flathub
 
-org.baedert.corebird successfully installed
+org.baedert.corebird installed
 
 Permanently add remote 'flathub'? [y/n]: █
 ```
@@ -91,15 +88,14 @@ If the answer is y, the confirmation prompt is replaced by a status message and 
 ```
 $ flatpak install org.baedert.corebird
 
-Name                             Architecture   Version   Repository
-================================================================================
+ID                               Architecture   Version   Repository
 [+] org.gnome.Platform           x86_64         3.26      flathub              
 [+] org.gtk.Gtk3theme.Ambiance   x86_64         3.22      flathub              
 [+] org.gnome.Platform.Locale    x86_64         3.22      flathub              
 [+] org.baedert.corebird.Locale  x86_64         stable    flathub
 [+] org.baedert.corebird         x86_64         stable    flathub
 
-org.baedert.corebird successfully installed
+org.baedert.corebird installed
 
 remote 'flathub' permanently added
 
@@ -126,7 +122,7 @@ When installation is complete, the progress line is replaced by a status message
 ```
 $ flatpak uninstall org.baedert.corebird
 
-org.baedert.corebird successfully uninstalled
+org.baedert.corebird uninstalled
 
 $ █
 ```
@@ -144,11 +140,12 @@ $ flatpak uninstall org.baedert.corebird
 
 Uninstalling...
 
-[-] org.gnome.Platform/x86_64/3.26
-[-] org.gtk.Gtk3theme.Ambiance/x86_64/3.22
-[/] org.gnome.Platform.Locale/x86_64/3.22
-[ ] org.baedert.corebird.Locale/x86_64/stable
-[ ] org.baedert.corebird/x86_64/stable
+ID                               Architecture   Version
+[-] org.gnome.Platform           x86_64         3.26
+[-] org.gtk.Gtk3theme.Ambiance   x86_64         3.22
+[/] org.gnome.Platform.Locale    x86_64         3.22
+[ ] org.baedert.corebird.Locale  x86_64         stable
+[ ] org.baedert.corebird         x86_64         stable
 ```
 
 ```
@@ -156,11 +153,12 @@ $ flatpak uninstall org.baedert.corebird
 
 Uninstall complete
 
-[-] org.gnome.Platform/x86_64/3.26
-[-] org.gtk.Gtk3theme.Ambiance/x86_64/3.22
-[-] org.gnome.Platform.Locale/x86_64/3.22
-[-] org.baedert.corebird.Locale/x86_64/stable
-[-] org.baedert.corebird/x86_64/stable
+ID                               Architecture   Version
+[-] org.gnome.Platform           x86_64         3.26
+[-] org.gtk.Gtk3theme.Ambiance   x86_64         3.22
+[-] org.gnome.Platform.Locale    x86_64         3.22
+[-] org.baedert.corebird.Locale  x86_64         stable
+[-] org.baedert.corebird         x86_64         stable
 
 $ █
 ```
