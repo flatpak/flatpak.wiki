@@ -41,7 +41,7 @@ Other issues:
  * [Software repeatedly shows banners that say "Sorry, something went wrong"](https://bugzilla.gnome.org/show_bug.cgi?id=791630). This is disconcerting and confusing.
  * Initial installation of the first application feels incredibly slow, to the point of wanting to give up
  * [Launching the app is very slow](https://github.com/flatpak/flatpak/issues/589)
- * Many of the apps on Flathub are poor or are buggy
+ * Many of the apps on Flathub are poor and/or buggy
 
 ## Test 2: Ubuntu 17.10
 
@@ -73,8 +73,9 @@ In addition to the issues encountered in test 1, test 2 also identified the foll
 
  * If you try to install a flatpakref on Ubuntu just using the GUI, it fails. The [error message is technical and unhelpful](https://bugzilla.gnome.org/show_bug.cgi?id=791629), and the website doesn't warn why it would happen.
  * The command line instructions on Flathub state that they require flatpak 0.6.13 or newer, but most people won't know whether flatpak is installed, or what version they have.
- * The CLI asks a lot of questions, is noisy, and uses a lot of technical terminology which users won't necessarily understand.
-  * It asks whether you want to add the flathub repo, but it's not clear what this is or what the consequences of saying yes/no are
-  * It isn't clear when an app has been successfully installed
- * I was unable to find how to launch the app I'd installed (this was because [you have to restart in order for flatpak apps to show up in the correct places](https://github.com/flatpak/flatpak/issues/1256))
+ * [CLI issues](https://github.com/flatpak/flatpak/issues/1257):
+   * It asks a lot of questions, is noisy, and uses a lot of technical terminology which users won't necessarily understand.
+   * It asks whether you want to add the flathub repo, but it's not clear what this is or what the consequences of saying yes/no are. Also, it asks at the wrong time, before the installation.
+   * It isn't clear when an app has been successfully installed
+ * I was unable to find how to launch the app I'd installed (this was because [you have to restart in order for flatpak apps to show up in the correct places](https://github.com/flatpak/flatpak/issues/1256), and I hadn't encountered a guide that told me to do this)
  * The link to the command line tutorial on Flathub is dead
