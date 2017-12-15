@@ -97,7 +97,7 @@ ID                               Architecture   Version   Repository
 
 org.baedert.corebird installed
 
-remote 'flathub' permanently added
+Remote 'flathub' permanently added
 
 $ █
 ```
