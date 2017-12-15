@@ -27,12 +27,17 @@ _Test was conducted with a new installation of Fedora 27, running in GNOME Boxes
 
 ### Issues
 
+[Website issues](https://github.com/flatpak/flatpak.github.io/issues/213):
+
  * The flatpak.org home page doesn't offer a clear path for new users
  * flatpak.org advertises "get flatpak", but users won't know whether they need this or not
  * The apps page on flatpak.org is a dead end with too much text
  * The link to Flathub from flatpak.org isn't obvious and the location it takes you to is surprising and disorientating
  * Following the path from flatpak.org, there's no simple explanation of what Flathub is or why it's good.
- * The grid of applications on Flathub isn't easy to use - there's no way to browse by category, and there aren't recommendations. It isn't clear whether Flathub provides access to apps I couldn't get elsewhere.
+ * The grid of applications on Flathub isn't easy to use - there's no way to browse by category, and there aren't recommendations. It isn't clear whether Flathub provides access to apps I couldn't get elsewhere
+
+Other issues:
+
  * [Software repeatedly shows banners that say "Sorry, something went wrong"](https://bugzilla.gnome.org/show_bug.cgi?id=791630). This is disconcerting and confusing.
  * Initial installation of the first application feels incredibly slow, to the point of wanting to give up
  * [Launching the app is very slow](https://github.com/flatpak/flatpak/issues/589)
@@ -71,5 +76,5 @@ In addition to the issues encountered in test 1, test 2 also identified the foll
  * The CLI asks a lot of questions, is noisy, and uses a lot of technical terminology which users won't necessarily understand.
   * It asks whether you want to add the flathub repo, but it's not clear what this is or what the consequences of saying yes/no are
   * It isn't clear when an app has been successfully installed
- * I was unable to find how to launch the app I'd installed and there was no information anywhere how to install it (either on the website or from the CLI)
+ * I was unable to find how to launch the app I'd installed (this was because [you have to restart in order for flatpak apps to show up in the correct places](https://github.com/flatpak/flatpak/issues/1256))
  * The link to the command line tutorial on Flathub is dead
