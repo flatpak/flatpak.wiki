@@ -1,0 +1,106 @@
+An experimental design for what the flatpak CLI could look like.
+
+## Installing a single app
+
+User enters the install command:
+
+`$ flatpak install corebird█`
+
+Details for the app are shown, along with install progress:
+
+```
+$ flatpak install corebird
+
+Name:    org.baedert.corebird     Architecture:  x86_64
+Version: stable                   Repository:    flathub
+
+Installing...  [======================                   ] 60%   5.1 MB/s  00:21
+```
+When installation is complete, the progress line is replaced by a status message and the command exits:
+
+```
+$ flatpak install corebird
+
+Name:    org.baedert.corebird     Architecture:  x86_64
+Version: stable                   Repository:    flathub
+
+corebird successfully installed
+
+$ █
+```
+
+## Multiple installs
+
+When installing an app requires other things to be installed at the same time.
+
+User enters the install command:
+
+`$ flatpak install corebird█`
+
+List of things to be installed is presented, along with a confirmation step:
+
+```
+$ flatpak install corebird
+
+Name                             Architecture   Version   Repository
+================================================================================
+org.gnome.Platform               x86_64         3.26      flathub              
+org.gtk.Gtk3theme.Ambiance       x86_64         3.22      flathub              
+org.gnome.Platform.Locale        x86_64         3.22      flathub              
+org.baedert.corebird.Locale      x86_64         stable    flathub
+org.baedert.corebird             x86_64         stable    flathub
+
+Proceed with installation? [y/n]: █
+```
+If y is entered, the confirmation is replaced by a line that shows progress. "Check marks" appear against each item, to indicate which ones have been installed or are in the process of being installed:
+
+```
+$ flatpak install corebird
+
+Name                             Architecture   Version   Repository
+================================================================================
+[+] org.gnome.Platform           x86_64         3.26      flathub              
+[+] org.gtk.Gtk3theme.Ambiance   x86_64         3.22      flathub              
+[/] org.gnome.Platform.Locale    x86_64         3.22      flathub              
+[ ] org.baedert.corebird.Locale  x86_64         stable    flathub
+[ ] org.baedert.corebird         x86_64         stable    flathub
+
+Installing 3/5...   [=====                              ] 60%    5.1 MB/s  00:21
+```
+
+Once installation is complete, if a remote was specified, the user is asked whether to permanently add it:
+
+```
+$ flatpak install corebird
+
+Name                             Architecture   Version   Repository
+================================================================================
+[+] org.gnome.Platform           x86_64         3.26      flathub              
+[+] org.gtk.Gtk3theme.Ambiance   x86_64         3.22      flathub              
+[+] org.gnome.Platform.Locale    x86_64         3.22      flathub              
+[+] org.baedert.corebird.Locale  x86_64         stable    flathub
+[+] org.baedert.corebird         x86_64         stable    flathub
+
+corebird successfully installed
+
+Permanently add remote 'flathub'? [y/n]: █
+```
+If the answer is y, the confirmation prompt is replaced by a status message and the command exits:
+
+```
+$ flatpak install corebird
+
+Name                             Architecture   Version   Repository
+================================================================================
+[+] org.gnome.Platform           x86_64         3.26      flathub              
+[+] org.gtk.Gtk3theme.Ambiance   x86_64         3.22      flathub              
+[+] org.gnome.Platform.Locale    x86_64         3.22      flathub              
+[+] org.baedert.corebird.Locale  x86_64         stable    flathub
+[+] org.baedert.corebird         x86_64         stable    flathub
+
+corebird successfully installed
+
+remote 'flathub' permanently added
+
+$ █
+```
