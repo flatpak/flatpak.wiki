@@ -106,7 +106,7 @@ An experimental design for what the flatpak CLI could look like.
 
 ## Uninstalling a single app
 
-User enters the install command:
+User enters the command:
 
 `$ flatpak uninstall org.baedert.corebird█`
 
@@ -129,11 +129,11 @@ $ █
 
 ## Uninstalling multiple items
 
-User enters the install command:
+User enters the command:
 
 `$ flatpak uninstall org.baedert.corebird█`
 
-List of items is shown as they are uninstalled, with "check marks" next to them and a spinner for the item that is currently being uninstalled:
+List of items is shown, with "check marks" next to them and a spinner for the item that is currently being uninstalled:
 
 ```
 $ flatpak uninstall org.baedert.corebird
