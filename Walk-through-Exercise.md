@@ -77,5 +77,6 @@ In addition to the issues encountered in test 1, test 2 also identified the foll
    * It asks a lot of questions, is noisy, and uses a lot of technical terminology which users won't necessarily understand.
    * It asks whether you want to add the flathub repo, but it's not clear what this is or what the consequences of saying yes/no are. Also, it asks at the wrong time, before the installation.
    * It isn't clear when an app has been successfully installed
+   * [Reverse DNS IDs contribute to the feeling of unfriendliness](https://github.com/flatpak/flatpak/issues/1258)
  * I was unable to find how to launch the app I'd installed (this was because [you have to restart in order for flatpak apps to show up in the correct places](https://github.com/flatpak/flatpak/issues/1256), and I hadn't encountered a guide that told me to do this)
  * The link to the command line tutorial on Flathub is dead
