@@ -39,7 +39,7 @@ _Test was conducted with a new installation of Fedora 27, running in GNOME Boxes
 Other issues:
 
  * [Software repeatedly shows banners that say "Sorry, something went wrong"](https://bugzilla.gnome.org/show_bug.cgi?id=791630). This is disconcerting and confusing.
- * Initial installation of the first application feels incredibly slow, to the point of wanting to give up
+ * Initial installation of the first application [feels incredibly slow](https://bugzilla.gnome.org/show_bug.cgi?id=791658), to the point of wanting to give up
  * [Launching the app is very slow](https://github.com/flatpak/flatpak/issues/589)
  * Many of the apps on Flathub are poor and/or buggy
 
