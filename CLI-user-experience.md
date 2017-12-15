@@ -2,30 +2,29 @@ Research into CLI user experience for flatpak.
 
 ## Installing an app - relevant art
 
+Example output when installing something.
+
 ### flatpak
 
-This is following the commands that are given on flathub.com.
+This is following one of the commands that is given on flathub.com.
 
 ```
 $ flatpak install --from https://flathub.org/repo/appstream/org.baedert.corebird.flatpakref
-This application depends on runtimes from:
-  https://flathub.org/repo/
-Configure this as new remote 'flathub' [y/n]: y
+The remote 'flathub', at location https://flathub.org/repo/ contains additional applications.
+Should the remote be kept for future installations? [y/n]: y
 Installing: org.baedert.corebird/x86_64/stable
 Required runtime for org.baedert.corebird/x86_64/stable (org.gnome.Platform/x86_64/3.26) is not installed, searching...
 Found in remote flathub, do you want to install it? [y/n]: y
 Installing: org.gnome.Platform/x86_64/3.26 from flathub
-10 delta parts, 75 loose fetched; 207706 KiB transferred in 33 seconds
-                                                                                                 
+[####################] 10 delta parts, 74 loose fetched; 207705 KiB transferred in 27 seconds
+Installing: org.gtk.Gtk3theme.Ambiance/x86_64/3.22 from flathub
+[####################] 1 delta parts, 1 loose fetched; 292 KiB transferred in 1 seconds
 Installing: org.gnome.Platform.Locale/x86_64/3.26 from flathub
-
-5 metadata, 1 content objects fetched; 14 KiB transferred in 1 seconds                                                                                                 
+[####################] 4 metadata, 1 content objects fetched; 14 KiB transferred in 0 seconds
 Installing: org.baedert.corebird/x86_64/stable from flathub
-
-1 delta parts, 4 loose fetched; 6935 KiB transferred in 19 seconds                                                                                                     
+[####################] 1 delta parts, 3 loose fetched; 6934 KiB transferred in 1 seconds
 Installing: org.baedert.corebird.Locale/x86_64/stable from flathub
-
-4 metadata, 1 content objects fetched; 4 KiB transferred in 6 seconds
+[####################] 3 metadata, 1 content objects fetched; 3 KiB transferred in 0 seconds
 ```
 
 ### DNF
@@ -114,11 +113,13 @@ Shows a progress bar which is replaced with the installed message when complete.
 ## flatpak issues
 
  * Reverse DNS names for apps are a pain
- * Doesn't confirm installation
- * We're training users to use `--from` and link to a `.flatpakref`, rather than doing `flapak install flathub <app name>`. The `--from` is awkward.
- * No indication of download sizes before confirmation
- * Confirmation steps are given individually rather than grouped together
- * No progress bars
- * It feels very chatty
+ * You have to state where you want to install from
+ * Doesn't confirm installation when complete
+ * We're training users to use `--from` and link to a `.flatpakref`, rather than doing `flapak install flathub <app name>`, and the `--from` is awkward (this is probably an issue with the website).
+ * No indication of download sizes before download
+ * If there are multiple confirmation steps, they appear sequentially, rather than being grouped together
+ * It asks if you want to install some things along with the app (like the runtime), but not others. To the uninitiated this feels inconsistent, but also surprising - I just asked to install the app, not all this other stuff. What is it, anyway?
+ * It feels a bit chatty
  * Technical lingo in the progress strings - `delta parts`, `loose fetched`, `metadata` and `content objects`
- * Reports on transfer rate after each step is complete - doesn't seem all that helpful. It's stated in KiB, and is fairly verbose.
+ * "Progress bars" don't disappear after completion, resulting in additional visual noise
+ * Single block of text is hard to read
