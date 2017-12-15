@@ -53,7 +53,7 @@ org.baedert.corebird             x86_64         stable    flathub
 
 Proceed with installation? [y/n]: █
 ```
-If y is entered, the confirmation is replaced by a line that shows progress. "Check marks" appear against each item, to indicate which ones have been installed or are in the process of being installed:
+If y is entered, the confirmation is replaced by a line that shows progress. "Check marks" appear against each item, to indicate which ones have been installed. The box for the item that's being installed has a "spinner" next to it:
 
 ```
 $ flatpak install org.baedert.corebird
@@ -66,7 +66,7 @@ Name                             Architecture   Version   Repository
 [ ] org.baedert.corebird.Locale  x86_64         stable    flathub
 [ ] org.baedert.corebird         x86_64         stable    flathub
 
-Installing 3/5...   [=====                              ] 60%    5.1 MB/s  00:21
+Installing 3/5...   [=====                                ] 60%  5.1 MB/s  00:21
 ```
 
 Once installation is complete, if a remote was specified, the user is asked whether to permanently add it:
@@ -117,14 +117,14 @@ User enters the install command:
 Spinner is shown next to status message:
 
 ```
-$ flatpak install corebird
+$ flatpak uninstall org.baedert.corebird
 
 / Uninstalling org.baedert.corebird/x86_64/stable...
 ```
 When installation is complete, the progress line is replaced by a status message and the command exits:
 
 ```
-$ flatpak install corebird
+$ flatpak uninstall org.baedert.corebird
 
 org.baedert.corebird successfully uninstalled
 
