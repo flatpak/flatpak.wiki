@@ -79,4 +79,4 @@ In addition to the issues encountered in test 1, test 2 also identified the foll
    * It isn't clear when an app has been successfully installed
    * [Reverse DNS IDs contribute to the feeling of unfriendliness](https://github.com/flatpak/flatpak/issues/1258)
  * I was unable to find how to launch the app I'd installed (this was because [you have to restart in order for flatpak apps to show up in the correct places](https://github.com/flatpak/flatpak/issues/1256), and I hadn't encountered a guide that told me to do this)
- * The link to the command line tutorial on Flathub is dead
+ * [The link to the command line tutorial on Flathub is dead](https://github.com/flathub/flathub/issues/190)
