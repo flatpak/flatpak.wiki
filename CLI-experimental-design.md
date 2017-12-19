@@ -3,8 +3,7 @@ An experimental design for what the flatpak CLI could look like. There's a page 
 ## Goals
 
  * Efficient information display
-   * Effectively structure information
-   * Make effective use of white space
+   * Effectively structure information, including use of white space
    * Avoid unnecessary visual noise
    * Prioritise the most important information
    * Don't show useless information
