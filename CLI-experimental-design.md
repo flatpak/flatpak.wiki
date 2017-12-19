@@ -130,7 +130,6 @@ Spinner is shown next to status message:
 
 ```
 $ flatpak uninstall org.baedert.corebird
-
 / Uninstalling org.baedert.corebird/x86_64/stable...
 ```
 When installation is complete, the progress line is replaced by a status message and the command exits:
