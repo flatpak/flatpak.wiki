@@ -7,6 +7,9 @@ An experimental design for what the flatpak CLI could look like. There's a page 
    * Make effective use of white space
    * Avoid unnecessary visual noise
    * Prioritise the most important information
+   * Don't show useless information
+ * Be succinct, but also try to speak like a human
+ * Follow standard English grammar and punctuation rules
  * Be consistent:
    * Consistent tone and terminology
    * Consistent layouts
