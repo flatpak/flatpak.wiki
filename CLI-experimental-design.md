@@ -152,6 +152,15 @@ ID                                 Arch      Version
 Uninstall complete
 $ █
 ```
+## Search
+
+```
+$ flatpak search corebird
+Corebird - Native GTK Twitter client
+ID: org.baedert.corebird   Arch: x86_64   Version: stable   Remote: flathub
+$ █
+```
+
 ## Info
 
 ```
