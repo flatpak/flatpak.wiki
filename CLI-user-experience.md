@@ -27,7 +27,7 @@ Installing: org.baedert.corebird.Locale/x86_64/stable from flathub
 [####################] 3 metadata, 1 content objects fetched; 3 KiB transferred in 0 seconds
 ```
 
-### DNF
+### dnf
 
 ```
 sudo dnf install audacity
@@ -105,7 +105,7 @@ A progress bar is shown beside each step while it is completed. Progress bars lo
 <item>                                   20% [=============-             ] 5.1 MB/s | 9.1 MB   00:30 ETA
 ```
 
-### Snappy
+### snap
 
 ```
 $ snap install hello
@@ -157,3 +157,28 @@ $ flatpak remote-info flathub org.gimp.gimp
 error: Error searching remote flathub: Can't find ref org.gimp.gimp
 ```
 (`error:` is bold and red.)
+
+### dnf
+
+```
+$ sudo dnf install croebird
+[sudo] password for ****: 
+No match for argument: croebird
+Error: Unable to find a match
+```
+### apt
+
+```$ sudo apt install croebird
+[sudo] password for ***: 
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+E: Unable to locate package croebird
+```
+
+### snap
+
+```
+$ snap install croebird
+error: snap "croebird" not found
+```
