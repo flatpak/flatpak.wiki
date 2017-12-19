@@ -9,7 +9,7 @@ User enters the install command:
 Details for the app are shown, along with install progress:
 
 ```
-$ flatpak install org.baedert.corebird
+$ flatpak install flathub org.baedert.corebird
 
      ID: org.baedert.corebird     Architecture: x86_64
 Version: stable                     Repository: flathub
