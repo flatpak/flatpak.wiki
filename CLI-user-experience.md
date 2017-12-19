@@ -180,6 +180,70 @@ License      : GPLv3+
 Description  : Native GTK Twitter client for the Linux desktop.
 ```
 
+### apt
+
+```$ apt search corebird
+Sorting... Done
+Full Text Search... Done
+corebird/artful 1.6-1 amd64
+  Native Gtk+ Twitter client for the Linux desktop
+```
+```
+apt show corebird
+Package: corebird
+Version: 1.6-1
+Priority: optional
+Section: universe/net
+Origin: Ubuntu
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Philip Rinn <rinni@inventati.org>
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Installed-Size: 1,682 kB
+Depends: gstreamer1.0-plugins-good, dconf-gsettings-backend | gsettings-backend, libatk1.0-0 (>= 1.12.4), libc6 (>= 2.14), libcairo2 (>= 1.14.0), libgdk-pixbuf2.0-0 (>= 2.27.1), libglib2.0-0 (>= 2.44), libgspell-1-1 (>= 1.0.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0 (>= 3.21.5), libjson-glib-1.0-0 (>= 1.2.0), libpango-1.0-0 (>= 1.14.0), libsoup2.4-1 (>= 2.41.90), libsqlite3-0 (>= 3.7.15)
+Recommends: gstreamer1.0-plugins-bad
+Homepage: http://corebird.baedert.org
+Download-Size: 502 kB
+APT-Sources: http://gb.archive.ubuntu.com/ubuntu artful/universe amd64 Packages
+Description: Native Gtk+ Twitter client for the Linux desktop
+ Corebird is a modern and lightweight Twitter client for the GNOME 3 desktop. It
+ features inline image and video preview, creation of lists and favorites,
+ filtering of tweets and full text search. Corebird is able to manage multiple
+ Twitter accounts.
+```
+
+
+### snap
+
+```
+$ snap search corebird
+Name      Version  Developer     Notes  Summary
+corebird  1.7.3    snapcrafters  -      Corebird Twitter Client
+```
+```
+$ snap info corebird
+name:      corebird
+summary:   Corebird Twitter Client
+publisher: snapcrafters
+contact:   https://github.com/snapcrafters/corebird/issues
+description: |
+  Corebird is a modern and lightweight Twitter client for the GNOME 3 desktop.
+  It features inline image and video preview, creation of lists and favorites,
+  filtering of tweets and full text search. Corebird is able to manage multiple
+  Twitter accounts.
+snap-id: jpPjOVJYHmcVHb0EJVC6hVlq6eCEYkZ5
+commands:
+  - corebird
+tracking:    stable
+installed:   1.7.3 (65) 36MB -
+refreshed:   2017-11-20 08:33:15 +0000 UTC
+channels:               
+  stable:    1.7.3 (65) 36MB -
+  candidate: 1.7.3 (88) 30MB -
+  beta:      1.7.3 (88) 30MB -
+  edge:      1.7.3 (88) 30MB -
+```
+
+
 ## 'Errors'
 
 ### flatpak
