@@ -133,6 +133,14 @@ Shows a progress bar which is replaced with the installed message when complete.
 ### flatpak
 
 ```
+$ flatpak search corebird
+Application ID       Version Branch Remotes Description   
+org.baedert.corebird 1.7.3   stable flathub Twitter Client
+```
+
+(Headings are in bold.)
+
+```
 $ flatpak remote-info flathub org.gimp.GIMP
 Ref: app/org.gimp.GIMP/x86_64/stable
 ID: org.gimp.GIMP
@@ -147,6 +155,30 @@ Installed size: 127.2 MB
 Runtime: org.gnome.Platform/x86_64/3.24
 ```
 (Labels are in bold.)
+
+### dnf
+
+```
+$ dnf search corebird
+======================== Name Exactly Matched: corebird ========================
+corebird.x86_64 : Native GTK Twitter client
+```
+
+```
+$ dnf info corebird
+Available Packages
+Name         : corebird
+Version      : 1.7.2
+Release      : 1.fc27
+Arch         : x86_64
+Size         : 596 k
+Source       : corebird-1.7.2-1.fc27.src.rpm
+Repo         : updates
+Summary      : Native GTK Twitter client
+URL          : http://corebird.baedert.org/
+License      : GPLv3+
+Description  : Native GTK Twitter client for the Linux desktop.
+```
 
 ## 'Errors'
 
