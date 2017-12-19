@@ -89,7 +89,6 @@ org.baedert.corebird installed
 
 Permanently add remote 'flathub'? [y/n]: █
 ```
-(Plus characters could be green here.)
 
 If the answer is y, the confirmation prompt is replaced by a status message and the command exits:
 
