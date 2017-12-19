@@ -74,7 +74,7 @@ ID                                Arch        Version      Remote       Download
 Installing 3/5...   [=====                                ] 60%  5.1 MB/s  00:21
 ```
 
-Once installation is complete, if a remote was specified, the user is asked whether to permanently add it:
+If a new remote was specified, the user is asked whether to permanently add it:
 
 ```
 $ flatpak install org.baedert.corebird
