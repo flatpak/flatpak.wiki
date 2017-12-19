@@ -154,10 +154,21 @@ $ █
 ```
 ## Search
 
+`search` and `info` feature the user-facing app name and description, whereas other commands don't so much. This is because they are more exploratory and potentially useful for end-user cases.
+
 ```
 $ flatpak search corebird
 Corebird - Native GTK Twitter client
 ID: org.baedert.corebird   Arch: x86_64   Version: stable   Remote: flathub
+$ █
+```
+
+```
+$ flatpak search tux
+Found in remote 'flathub'                                           ID                                     Arch     Version
+Extreme Tux - High speed arctic racing game based on Tux Racer      Racernet.sourceforge.ExtremeTuxRacer   x86_64   stable
+Tuxpaint -  A drawing program for children                          org.tuxpaint.Tuxpaint                  x86_64   stable
+Tux Football - A great 2D soccer (sometimes called football) game   net.sourceforge.TuxFootball            x86_64   stable
 $ █
 ```
 
