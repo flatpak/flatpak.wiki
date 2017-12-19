@@ -54,9 +54,9 @@ org.baedert.corebird.Locale       x86_64      stable       flathub       96.0 kB
 
 Proceed with installation? [y/n]: █
 ```
-(Items are ordered logically, so .Locale extensions follow the item they relate to.)
-
 (It might not be necessary to show the remote here, since it's already in the command.)
+
+Items are ordered logically, so .Locale extensions follow the item they relate to.
 
 If y is entered, the confirmation is replaced by a line that shows progress. "Check marks" appear against each item, to indicate which ones have been installed. The box for the item that's being installed has a "spinner" next to it:
 
