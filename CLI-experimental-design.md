@@ -1,9 +1,10 @@
-An experimental design for what the flatpak CLI could look like.
+An experimental design for what the flatpak CLI could look like. There's a page that has a [small amount of background research](https://github.com/flatpak/flatpak/wiki/CLI-user-experience).
 
 ## Goals
 
  * Efficient information display
    * Effectively structure information
+   * Make effective use of white space
    * Avoid unnecessary visual noise
    * Prioritise the most important information
  * Be consistent:
@@ -11,6 +12,7 @@ An experimental design for what the flatpak CLI could look like.
    * Consistent layouts
    * Consistent information in output
  * Play it straight - avoid gimmicks, use neutral language, stick to the point
+ * Anticipate errors and user intent. Be helpful.
 
 ## Installing a single app
 
@@ -22,9 +24,8 @@ Details for the app are shown, along with install progress:
 
 ```
 $ flatpak install flathub org.baedert.corebird
-
-     ID: org.baedert.corebird     Architecture: x86_64
-Version: stable                     Repository: flathub
+     ID: org.baedert.corebird     Arch: x86_64
+Version: stable                 Remote: flathub
 
 Installing...  [======================                   ] 60%   5.1 MB/s  00:21
 ```
@@ -34,9 +35,8 @@ When installation is complete, the progress line is replaced by a status message
 
 ```
 $ flatpak install flathub org.baedert.corebird
-
-     ID: org.baedert.corebird     Architecture: x86_64
-Version: stable                     Repository: flathub
+     ID: org.baedert.corebird     Arch: x86_64
+Version: stable                 Remote: flathub
 
 org.baedert.corebird installed
 
@@ -55,7 +55,6 @@ List of things to be installed is presented, along with a confirmation step (col
 
 ```
 $ flatpak install org.baedert.corebird
-
 ID                                Arch        Version      Remote       Download
 org.gnome.Platform                x86_64      3.26         flathub      294.7 MB
 org.gnome.Platform.Locale         x86_64      3.26         flathub      107.8 MB
@@ -71,7 +70,6 @@ If y is entered, the confirmation is replaced by a line that shows progress. "Ch
 
 ```
 $ flatpak install org.baedert.corebird
-
 ID                                Arch        Version      Remote       Download
 [+] org.gnome.Platform            x86_64      3.26         flathub      294.7 MB
 [+] org.gnome.Platform.Locale     x86_64      3.26         flathub      107.8 MB
@@ -86,7 +84,6 @@ Once installation is complete, if a remote was specified, the user is asked whet
 
 ```
 $ flatpak install org.baedert.corebird
-
 ID                                Arch        Version      Remote       Download
 [+] org.gnome.Platform            x86_64      3.26         flathub      294.7 MB
 [+] org.gnome.Platform.Locale     x86_64      3.26         flathub      107.8 MB
@@ -104,7 +101,6 @@ If the answer is y, the confirmation prompt is replaced by a status message and 
 
 ```
 $ flatpak install org.baedert.corebird
-
 ID                                Arch        Version      Remote       Download
 [+] org.gnome.Platform            x86_64      3.26         flathub      294.7 MB
 [+] org.gnome.Platform.Locale     x86_64      3.26         flathub      107.8 MB
@@ -138,7 +134,6 @@ When installation is complete, the progress line is replaced by a status message
 
 ```
 $ flatpak uninstall org.baedert.corebird
-
 org.baedert.corebird uninstalled
 
 $ █
@@ -154,7 +149,6 @@ List of items is shown, with "check marks" next to them and a spinner for the it
 
 ```
 $ flatpak uninstall org.baedert.corebird
-
 Uninstalling...
 
 ID                                 Arch      Version
@@ -167,7 +161,6 @@ ID                                 Arch      Version
 
 ```
 $ flatpak uninstall org.baedert.corebird
-
 Uninstall complete
 
 ID                                 Arch      Version
@@ -179,3 +172,21 @@ ID                                 Arch      Version
 
 $ █
 ```
+## 'Errors'
+
+```
+$ flatpak remote-info flathub org.gimp.gimp
+Unable to find 'org.gimp.gimp' in remote 'flathub'. Did you mean 'org.gimp.Gimp'?
+
+$ █
+```
+
+```
+$ flatpak remote-indo flathub org.gimp.Gimp
+Unknown command, 'remote-indo'. Did you mean 'remote-info'?
+
+See 'flatpak --help' for more information
+
+$ █
+```
+
