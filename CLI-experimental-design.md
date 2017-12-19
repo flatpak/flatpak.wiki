@@ -174,17 +174,39 @@ ID                                 Arch      Version
 
 $ █
 ```
+## Info
+
+```
+$ flatpak remote-info flathub org.gimp.GIMP
+GIMP - Create images and edit photographs
+
+       ID: org.gimp.GIMP
+      Ref: app/org.gimp.GIMP/x86_64/stable
+     Arch: x86_64
+   Branch: stable
+ Download: 47.2 MB
+Installed: 127.2 MB
+  Runtime: org.gnome.Platform/x86_64/3.24
+
+   Commit: 7bda4b1cadf3d096f849e34f18c5934fa2e6dbe97b3269cabc2176e96e2a25fb
+   Parent: 64a5dae3bfa8ef3a5c7b7a4e2f497f3e0d5c297c496710998d98846ac3fafcc8
+  Subject: Build org.gimp.GIMP at 2f9a3362289727807db5b74d6ebf426d8a1f09a7
+     Date: 2017-10-17 16:39:40 +0000
+
+$ █
+```
+
 ## 'Errors'
 
 ```
 $ flatpak remote-info flathub org.gimp.gimp
-Unable to find 'org.gimp.gimp' in remote 'flathub'. Did you mean 'org.gimp.Gimp'?
+Unable to find 'org.gimp.gimp' in remote 'flathub'. Did you mean 'org.gimp.GIMP'?
 
 $ █
 ```
 
 ```
-$ flatpak remote-indo flathub org.gimp.Gimp
+$ flatpak remote-indo flathub org.gimp.GIMP
 Unknown command, 'remote-indo'. Did you mean 'remote-info'?
 
 See 'flatpak --help' for more information
