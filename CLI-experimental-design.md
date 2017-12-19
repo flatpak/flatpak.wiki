@@ -46,7 +46,7 @@ $ flatpak install org.baedert.corebird
 
 ID                                Arch        Version      Remote       Download
 org.gnome.Platform                x86_64      3.26         flathub      294.7 MB
-org.gnome.Platform.Locale         x86_64      3.26         flathub      107.8 MB        
+org.gnome.Platform.Locale         x86_64      3.26         flathub      107.8 MB
 org.gtk.Gtk3theme.Ambiance        x86_64      3.22         flathub        1.5 MB
 org.baedert.corebird              x86_64      stable       flathub        7.3 MB
 org.baedert.corebird.Locale       x86_64      stable       flathub       96.0 kB
