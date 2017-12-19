@@ -114,7 +114,7 @@ hello 2.10 from 'canonical' installed
 ```
 Shows a progress bar which is replaced with the installed message when complete. The progress bar is shown by inverting the colour of the background for the line.
 
-## flatpak issues
+### flatpak issues
 
  * Reverse DNS names for apps are a pain
  * You have to state where you want to install from
@@ -127,3 +127,33 @@ Shows a progress bar which is replaced with the installed message when complete.
  * Technical lingo in the progress strings - `delta parts`, `loose fetched`, `metadata` and `content objects`
  * "Progress bars" don't disappear after completion, resulting in additional visual noise
  * The big block of text is hard to read
+
+## Information about an app
+
+### flatpak
+
+```
+$ flatpak remote-info flathub org.gimp.GIMP
+Ref: app/org.gimp.GIMP/x86_64/stable
+ID: org.gimp.GIMP
+Arch: x86_64
+Branch: stable
+Date: 2017-10-17 16:39:40 +0000
+Subject: Build org.gimp.GIMP at 2f9a3362289727807db5b74d6ebf426d8a1f09a7
+Commit: 7bda4b1cadf3d096f849e34f18c5934fa2e6dbe97b3269cabc2176e96e2a25fb
+Parent: 64a5dae3bfa8ef3a5c7b7a4e2f497f3e0d5c297c496710998d98846ac3fafcc8
+Download size: 47.2 MB
+Installed size: 127.2 MB
+Runtime: org.gnome.Platform/x86_64/3.24
+```
+(Labels are in bold.)
+
+## 'Errors'
+
+### flatpak
+
+```
+$ flatpak remote-info flathub org.gimp.gimp
+error: Error searching remote flathub: Can't find ref org.gimp.gimp
+```
+(`error:` is bold and red.)
