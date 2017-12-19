@@ -1,5 +1,17 @@
 An experimental design for what the flatpak CLI could look like.
 
+## Goals
+
+ * Efficient information display
+   * Effectively structure information
+   * Avoid unnecessary visual noise
+   * Prioritise the most important information
+ * Be consistent:
+   * Consistent tone and terminology
+   * Consistent layouts
+   * Consistent information in output
+ * Play it straight - avoid gimmicks, use neutral language, stick to the point
+
 ## Installing a single app
 
 User enters the install command:
