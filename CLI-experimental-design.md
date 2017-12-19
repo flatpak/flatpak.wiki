@@ -19,7 +19,7 @@ An experimental design for what the flatpak CLI could look like. There's a page 
 
 ## Installing a single app
 
-Details for the app are shown, along with install progress:
+Details for the app are shown, along with install progress (labels should probably be in bold):
 
 ```
 $ flatpak install flathub org.baedert.corebird
@@ -39,11 +39,9 @@ Installation complete
 $ █
 ```
 
-## Multiple installs
+## Installing multiple items
 
-When installing an app requires other things to be installed at the same time.
-
-List of things to be installed is presented, along with a confirmation step (column headings should be in bold:
+List of things to be installed is presented, along with a confirmation step (column headings should be in bold):
 
 ```
 $ flatpak install flathub org.baedert.corebird
