@@ -51,13 +51,13 @@ org.gtk.Gtk3theme.Ambiance        x86_64      3.22         flathub        1.5 MB
 org.baedert.corebird              x86_64      stable       flathub        7.3 MB
 org.baedert.corebird.Locale       x86_64      stable       flathub       96.0 kB
 
-Proceed with installation? [y/n]: █
+Proceed with installation? [Y/n]: █
 ```
 (It might not be necessary to show the remote here, since it's already in the command.)
 
-Items are ordered logically, so .Locale extensions follow the item they relate to.
+Items in the list are ordered logically, so .Locale extensions follow the item they relate to.
 
-If y is entered, the confirmation is replaced by a line that shows progress. "Check marks" appear against each item, to indicate which ones have been installed. The box for the item that's being installed has a "spinner" next to it:
+Question defaults to Y, as indicated by the capitalisation. If proceed is selected, the confirmation is replaced by a line that shows progress. "Check marks" appear against each item, to indicate which ones have been installed. The box for the item that's being installed has a "spinner" next to it:
 
 ```
 $ flatpak install flathub org.baedert.corebird
@@ -84,7 +84,7 @@ ID                                Arch        Version      Remote       Download
 
 org.baedert.corebird installed
 
-Permanently add remote 'flathub'? [y/n]: █
+Permanently add remote 'flathub'? [Y/n]: █
 ```
 
 If the answer is y, the confirmation prompt is replaced by a status message and the command exits:
