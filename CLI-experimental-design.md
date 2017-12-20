@@ -156,6 +156,8 @@ $ █
 
 `search` and `info` feature the user-facing app name and description, whereas other commands don't so much. This is because they are more exploratory and potentially useful for end-user cases.
 
+Single result:
+
 ```
 $ flatpak search corebird
 Corebird - Native GTK Twitter client
@@ -163,6 +165,7 @@ ID: org.baedert.corebird   Arch: x86_64   Version: stable   Remote: flathub
 $ █
 ```
 
+Multiple results (column headers would be in bold):
 ```
 $ flatpak search tux
 Found in remote 'flathub'                                           ID                                     Arch     Version
