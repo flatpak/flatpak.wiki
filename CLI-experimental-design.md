@@ -200,13 +200,13 @@ $ █
 
 ```
 $ flatpak remote-info flathub org.gimp.gimp
-Unable to find 'org.gimp.gimp' in remote 'flathub'. Did you mean 'org.gimp.GIMP'?
+Remote 'flathub' does not contain 'org.gimp.gimp'. Did you mean 'org.gimp.GIMP'?
 $ █
 ```
 
 ```
 $ flatpak remote-indo flathub org.gimp.GIMP
-Unknown command, 'remote-indo'. Did you mean 'remote-info'?
+'remote-indo' is not a flatpak command. Did you mean 'remote-info'?
 
 See 'flatpak --help' for more information
 $ █
