@@ -208,7 +208,7 @@ $ █
 $ flatpak remote-indo flathub org.gimp.GIMP
 'remote-indo' is not a flatpak command. Did you mean 'remote-info'?
 
-See 'flatpak --help' for more information
+See 'flatpak --help' for information
 $ █
 ```
 
