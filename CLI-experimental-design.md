@@ -200,15 +200,17 @@ $ █
 
 ```
 $ flatpak remote-info flathub org.gimp.gimp
-Remote 'flathub' does not contain 'org.gimp.gimp'. Did you mean 'org.gimp.GIMP'?
+Remote 'flathub' does not contain 'org.gimp.gimp'. Did you mean:
+      org.gimp.GIMP
 $ █
 ```
 
 ```
 $ flatpak remote-indo flathub org.gimp.GIMP
-'remote-indo' is not a flatpak command. Did you mean 'remote-info'?
+'remote-indo' is not a flatpak command (see 'flatpak --help').
 
-See 'flatpak --help' for information
+Did you mean:
+      remote-info
 $ █
 ```
 
