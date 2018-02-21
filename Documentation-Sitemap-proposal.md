@@ -11,7 +11,7 @@ This page is for brainstorming ways to improve the state of Flatpak and Flathub 
     - [Install flatpak](http://flatpak.org/getting.html)
     - [add remote, install runtime & sample app](http://docs.flatpak.org/en/latest/getting-setup.html)
   - Your first flatpak
-    - Init, build, bundle, install & run “hello world” in < 5 minutes
+    - [Init, build, bundle, install & run “hello world” in < 5 minutes](https://docs.flatpak.org/en/latest/first-flatpak.html)
 - Building
   - [Runtimes & SDKs](http://docs.flatpak.org/en/latest/getting-setup.html#installing-an-sdk)
     - [SDK environment vs. host environment](http://docs.flatpak.org/en/latest/introduction.html#sdks-software-developer-kits)
