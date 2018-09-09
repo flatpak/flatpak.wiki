@@ -40,3 +40,15 @@ First idea by Alex: Split summary file by architecture
 
 We should fix open cves in the 1.6 freedesktop runtime, get kde and gnome runtimes rebased to 1.8,
 and then push for everybody to move to 1.8-based runtimes.
+
+## Sixh topic: exporting directories
+
+Open questions: do symlinks work ? do we expose too much ?
+
+Alex says this is complicated - you could bind mount after the fact, but only if you keep
+privileges in the sandbox pid 1, which would be bad.
+
+This is an often-requested feature. Research needed.
+
+## Next topic: staging/test builds in flathub
+
