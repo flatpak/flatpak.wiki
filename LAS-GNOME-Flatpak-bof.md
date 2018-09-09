@@ -32,4 +32,11 @@ openqa is being recommended
 
 ## Fourth topic: Scalability
 
-Flathub uses a lot of refs in a single repo, which causes some scalability
+Flathub uses a lot of refs in a single repo, which causes some scalability problems
+
+First idea by Alex: Split summary file by architecture
+
+## Fifth topic: runtime maintenance
+
+We should fix open cves in the 1.6 freedesktop runtime, get kde and gnome runtimes rebased to 1.8,
+and then push for everybody to move to 1.8-based runtimes.
