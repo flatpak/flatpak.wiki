@@ -59,3 +59,5 @@ The service could do a bunch of things, like sign, trigger qe, batch updates to 
 ## Other topics
 
 Add qt to freedesktop runtime: conclusion: just add the lts qt version
+
+Use fs-verity in OSTree: it is really interesting, and Alex wants to do it.
