@@ -53,3 +53,5 @@ This is an often-requested feature. Research needed.
 ## Next topic: staging/test builds in flathub
 
 Alex wants a service that builders upload bundles to, which then imports the bundles into a repo.
+
+The service could do a bunch of things, like sign, trigger qe, batch updates to summary files...
