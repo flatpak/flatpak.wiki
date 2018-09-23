@@ -38,10 +38,10 @@ First idea by Alex: Split summary file by architecture
 
 ## Fifth topic: runtime maintenance
 
-We should fix open cves in the 1.6 freedesktop runtime, get kde and gnome runtimes rebased to 1.8,
-and then push for everybody to move to 1.8-based runtimes.
+We should fix open cves in the 1.6 freedesktop runtime, get kde and gnome runtimes rebased to 18.08,
+and then push for everybody to move to 18.08-based runtimes.
 
-## Sixh topic: exporting directories
+## Sixth topic: exporting directories
 
 Open questions: do symlinks work ? do we expose too much ?
 
