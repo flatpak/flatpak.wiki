@@ -24,7 +24,7 @@ The current default sandbox of Flatpak setup is:
    * `/etc` has
      * passwd & group bind mounted from host
      * machine-id bind mounted from host
-     * `resolve.conf` symlinked to `/run/user/$pid/flatpak-monitor/resolv.conf`
+     * `resolv.conf` symlinked to `/run/user/$pid/flatpak-monitor/resolv.conf`
      * everything else in `/usr/etc` has a symlink from `/etc`
    * All mounts are nosuid
    * All mounts are nodev except:
