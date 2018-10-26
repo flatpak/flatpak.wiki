@@ -1,6 +1,6 @@
 This page describes the sandbox implementation of Flatpak as it currently exists, and how we want to have it work, as well as what we need to change in the Linux environment for this to work.
 
-Flatpak uses a helper called flatpak-bwrap (borrowed from project atomic's [bubblewrap](https://github.com/projectatomic/bubblewrap)) to set up the sandbox. flatpak-bwrap needs
+Flatpak uses a helper called `flatpak-bwrap` (borrowed from project atomic's [bubblewrap](https://github.com/projectatomic/bubblewrap)) to set up the sandbox. flatpak-bwrap needs
 the CAP_SYSADMIN and CAP_MKNOD capabilities. It can either be installed with these file capabilities, or setuid root, in which case it will acquire the capabilities it needs and then go back to the real user id.
 
 ## The current Flatpak sandbox
@@ -8,73 +8,75 @@ the CAP_SYSADMIN and CAP_MKNOD capabilities. It can either be installed with the
 The current default sandbox of Flatpak setup is:
 
  * All processes run as the user with no capabilities
- * All processes run in a transient systemd user scope with the name flatpak-$appid-$pid
+ * All processes run in a transient systemd user scope with the name `flatpak-$appid-$pid`
  * A filesystem namespace where:
-   * / is a private tmpfs not visible anywhere else. This is pivot_root:ed into so it is the new / and all other mounts from the host are unmounted from the namespace.
-   * /usr is a bind mount of the runtime
-   * /app is a bind mount of the application
-   * $HOME/.var/app/$APPID is a bind mount of the per-application, per-user writable data store
-   * /proc shows only the processes in the app sandbox
-   * /sys is a read-only bind mount of the host /sys
-   * /dev contains
-     * /dev/full, /dev/null, /dev/random, /dev/urandom, /dev/tty and /dev/zero
-     * /dev/shm is a private tmpfs
-   * /run/user/$uid is set up and $XDG_RUNTIME_DIR points to it
-   * host fonts are bind mounted to /run/host/fonts
-   * /etc has
+   * `/` is a private tmpfs not visible anywhere else. This is pivot_root:ed into so it is the new `/` and all other mounts from the host are unmounted from the namespace.
+   * `/usr` is a bind mount of the runtime
+   * `/app` is a bind mount of the application
+   * `$HOME/.var/app/$APPID` is a bind mount of the per-application, per-user writable data store
+   * `/proc` shows only the processes in the app sandbox
+   * `/sys` is a read-only bind mount of the host `/sys`
+   * `/dev` contains
+     * `/dev/full`, `/dev/null`, `/dev/random`, `/dev/urandom`, `/dev/tty` and `/dev/zero`
+     * `/dev/shm` is a private tmpfs
+   * `/run/user/$uid` is set up and `$XDG_RUNTIME_DIR` points to it
+   * host fonts are bind mounted to `/run/host/fonts`
+   * `/etc` has
      * passwd & group bind mounted from host
      * machine-id bind mounted from host
-     * resolve.conf symlinked to /run/user/$pid/flatpak-monitor/resolv.conf
-     * everything else in /usr/etc has a symlink from /etc
+     * `resolve.conf` symlinked to `/run/user/$pid/flatpak-monitor/resolv.conf`
+     * everything else in `/usr/etc` has a symlink from `/etc`
    * All mounts are nosuid
    * All mounts are nodev except:
-     * /dev
-     * /dev/pts
+     * `/dev`
+     * `/dev/pts`
    * All mounts are read-only, except:
      * root tmpfs (e.g. for tmp subdir and transient home)
-     * /var
-     * /proc (except /proc/sys, proc/sysrq-trigger, /proc/irq and /proc/bus which are read-only)
-     * /dev/pts
-     * /dev/shm
+     * `/var`
+     * `/proc` (except `/proc/sys`, `/proc/sysrq-trigger`, `/proc/irq` and `/proc/bus` which are read-only)
+     * `/dev/pts`
+     * `/dev/shm`
  * Seccomp is used to disable unnecessary system calls
  * A private pid namespace with a minimal init process that reaps zombies
- * PR_SET_NO_NEW_PRIVS set so that execve() can never raise privileges for any child
+ * `PR_SET_NO_NEW_PRIVS` set so that `execve()` can never raise privileges for any child
  * A watcher monitor that exits when pid 2 (the initial process) of the app exits, returning its exit status
  * A private user namespace
  * A private ipc namespace
  * A private network namespace with only an ipv4 loopback device
- * A session dbus socket is available which goes through a filtering proxy. The app is allowed to own its own app id, and sub-names on the bus, and is only allowed to talk to org.freedesktop.DBus.
+ * A session dbus socket is available which goes through a filtering proxy. The app is allowed to own its own app id, and sub-names on the bus, and is only allowed to talk to `org.freedesktop.DBus`.
  * Environment variables set:
-   * PATH=/app/bin:/usr/bin
-   * LD_LIBRARY_PATH=/app/lib
-   * XDG_CONFIG_DIRS=/app/etc/xdg:/etc/xdg
-   * XDG_DATA_DIRS=/app/share:/usr/share
-   * XDG_RUNTIME_DIR=/run/user/$pid
+```
+   PATH=/app/bin:/usr/bin
+   LD_LIBRARY_PATH=/app/lib
+   XDG_CONFIG_DIRS=/app/etc/xdg:/etc/xdg
+   XDG_DATA_DIRS=/app/share:/usr/share
+   XDG_RUNTIME_DIR=/run/user/$pid
+```
 
 There is also a dbus-activated service (flatpak-session-helper) in the user session (outside the sandbox) which
-monitors /etc/resolv.conf and /etc/localtime and copies them to /run/user/$uid/flatpak-monitor/ every time they
+monitors `/etc/resolv.conf` and `/etc/localtime` and copies them to `/run/user/$uid/flatpak-monitor/` every time they
 change. If this directory is mounted into the sandbox, system setting changes are propagated to the app.
 
 Optionally there are flags to:
- * Add a read-write (nosuid, nodev) bind mount from system $HOME (replacing the /var/home symlink)
- * Add read-write bind mounts to non-system locations in the system / (such as /opt, /src, /media, etc)
- * Allow additional sub-bind mounts under /app and /usr.
- * Take an advisory read-lock on the .ref file in each bind-mounted filesystem, which can be used
+ * Add a read-write (nosuid, nodev) bind mount from system $HOME (replacing the `/var/home` symlink)
+ * Add read-write bind mounts to non-system locations in the system / (such as `/opt`, `/src`, `/media`, etc)
+ * Allow additional sub-bind mounts under `/app` and `/usr`.
+ * Take an advisory read-lock on the `.ref` file in each bind-mounted filesystem, which can be used
    to detect if any app is still using these files. The lock is owned by pid 1, so will be released
    when the last process of the app dies.
  * Use the host network namespace
  * Use the host ipc namespace (useful to allow XShm support)
- * Make /app writable (useful when building apps)
- * Make /usr writable (useful when building runtimes)
+ * Make `/app` writable (useful when building apps)
+ * Make `/usr` writable (useful when building runtimes)
  * Make /run/user/$uid bind-mount the sockets for:
    * system dbus
    * session dbus
    * user pulseaudio daemon
    * wayland compositor
    * X11 unix domain socket
- * Bind mount /run/user/$uid/dconf directory if the home directory is visible to the user
- * Bind mount run/user/$uid/flatpak-monitor to get resolv.conf and localtime updates. This also sets the TZ environment variable so that glibc picks up the new localtime.
- * Bind mount the host /dev/dri
+ * Bind mount `/run/user/$uid/dconf` directory if the home directory is visible to the user
+ * Bind mount `run/user/$uid/flatpak-monitor` to get `resolv.conf` and `localtime` updates. This also sets the `TZ` environment variable so that glibc picks up the new localtime.
+ * Bind mount the host `/dev/dri`
 
 ## More sandboxing we want
 
