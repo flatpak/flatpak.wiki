@@ -1,7 +1,7 @@
 This page describes the sandbox implementation of Flatpak as it currently exists, and how we want to have it work, as well as what we need to change in the Linux environment for this to work.
 
 Flatpak uses a helper called `flatpak-bwrap` (borrowed from project atomic's [bubblewrap](https://github.com/projectatomic/bubblewrap)) to set up the sandbox. `flatpak-bwrap` needs
-the `CAP_SYSADMIN` and `CAP_MKNOD` capabilities. It can either use non-privileged user namespaces for this, or be installed setuid root, in which case it will acquire the capabilities it needs and then go back to the real user id.
+the `CAP_SYS_ADMIN` and `CAP_NET_ADMIN` capabilities. It can either use non-privileged user namespaces for this, or be installed setuid root, in which case it will acquire the capabilities it needs and then go back to the real user id.
 
 ## The current Flatpak sandbox
 
