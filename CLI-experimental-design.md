@@ -18,21 +18,59 @@ An experimental design for what the flatpak CLI could look like. There's a page 
 
 ## Installing a single app
 
-Details for the app are shown, along with install progress (labels should probably be in bold):
+Information shown about the app:
 
 ```
-$ flatpak install flathub org.baedert.corebird
+$ flatpak install flathub org.gnome.podcasts
+
 ID: org.baedert.corebird   Arch: x86_64   Version: stable   Download: 16.2 MB
+
+Permissions:
+   ipc                network            pulseaudio
+   wayland            x11                dri
+   file access [1]    dbus access [2]    bus ownership [3]
+
+   [1] xdg-run/dconf, ~/.config/dconf:ro
+   [2] ca.desrt.dconf
+   [3] org.mpris.MediaPlayer2.Podcasts
+
+Proceed with installation? [Y/n] █
+```
+
+Progress feedback:
+
+```
+$ flatpak install flathub org.gnome.podcasts
+
+ID: org.baedert.corebird   Arch: x86_64   Version: stable   Download: 16.2 MB
+
+Permissions:
+   ipc                network            pulseaudio
+   wayland            x11                dri
+   file access [1]    dbus access [2]    bus ownership [3]
+
+   [1] xdg-run/dconf, ~/.config/dconf:ro
+   [2] ca.desrt.dconf
+   [3] org.mpris.MediaPlayer2.Podcasts
 
 Downloading...  [======================               ] 60%   5.1 MB/s  00:21
 ```
 'Downloading...' changes to 'Installing...' when installing.
 
 When installation is complete, the progress line is replaced by a status message and the command exits:
-
 ```
-$ flatpak install flathub org.baedert.corebird
-ID: org.baedert.corebird   Arch: x86_64   Version: stable   Download: 16.2 MB
+$ flatpak install flathub org.gnome.podcasts
+
+ID: org.gnome.podcasts   Arch: x86_64   Version: stable   Download: 16.2 MB
+
+Permissions:
+   ipc                network            pulseaudio
+   wayland            x11                dri
+   file access [1]    dbus access [2]    bus ownership [3]
+
+   [1] xdg-run/dconf, ~/.config/dconf:ro
+   [2] ca.desrt.dconf
+   [3] org.mpris.MediaPlayer2.Podcasts
 
 Installation complete
 $ █
@@ -43,13 +81,22 @@ $ █
 List of things to be installed is presented, along with a confirmation step (column headings should be in bold):
 
 ```
-$ flatpak install flathub org.baedert.corebird
+$ flatpak install flathub org.gnome.podcasts
 ID                                Arch        Version      Remote       Download
 org.gnome.Platform                x86_64      3.26         flathub      294.7 MB
 org.gnome.Platform.Locale         x86_64      3.26         flathub      107.8 MB
 org.gtk.Gtk3theme.Ambiance        x86_64      3.22         flathub        1.5 MB
-org.baedert.corebird              x86_64      stable       flathub        7.3 MB
-org.baedert.corebird.Locale       x86_64      stable       flathub       96.0 kB
+org.gnome.podcasts                x86_64      stable       flathub        7.3 MB
+org.gnome.podcasts.Locale         x86_64      stable       flathub       96.0 kB
+
+org.gnome.podcasts permissions:
+   ipc                network            pulseaudio
+   wayland            x11                dri
+   file access [1]    dbus access [2]    bus ownership [3]
+
+   [1] xdg-run/dconf, ~/.config/dconf:ro
+   [2] ca.desrt.dconf
+   [3] org.mpris.MediaPlayer2.Podcasts
 
 Proceed with installation? [Y/n]: █
 ```
@@ -60,13 +107,22 @@ Items in the list are ordered logically, so .Locale extensions follow the item t
 Question defaults to Y, as indicated by the capitalisation. If proceed is selected, the confirmation is replaced by a line that shows progress. "Check marks" appear against each item, to indicate which ones have been installed. The box for the item that's being installed has a "spinner" next to it:
 
 ```
-$ flatpak install flathub org.baedert.corebird
+$ flatpak install flathub org.gnome.podcasts
 ID                                Arch        Version      Remote       Download
 [+] org.gnome.Platform            x86_64      3.26         flathub      294.7 MB
 [+] org.gnome.Platform.Locale     x86_64      3.26         flathub      107.8 MB
 [/] org.gtk.Gtk3theme.Ambiance    x86_64      3.22         flathub        1.5 MB
-[ ] org.baedert.corebird          x86_64      stable       flathub        7.3 MB
-[ ] org.baedert.corebird.Locale   x86_64      stable       flathub       96.0 kB
+[ ] org.gnome.podcasts            x86_64      stable       flathub        7.3 MB
+[ ] org.gnome.podcasts.Locale     x86_64      stable       flathub       96.0 kB
+
+org.gnome.podcasts permissions:
+   ipc                network            pulseaudio
+   wayland            x11                dri
+   file access [1]    dbus access [2]    bus ownership [3]
+
+   [1] xdg-run/dconf, ~/.config/dconf:ro
+   [2] ca.desrt.dconf
+   [3] org.mpris.MediaPlayer2.Podcasts
 
 Installing 3/5...   [=====                                ] 60%  5.1 MB/s  00:21
 ```
@@ -74,15 +130,24 @@ Installing 3/5...   [=====                                ] 60%  5.1 MB/s  00:21
 If a new remote was specified, the user is asked whether to permanently add it:
 
 ```
-$ flatpak install org.baedert.corebird
+$ flatpak install org.gnome.podcasts
 ID                                Arch        Version      Remote       Download
 [+] org.gnome.Platform            x86_64      3.26         flathub      294.7 MB
 [+] org.gnome.Platform.Locale     x86_64      3.26         flathub      107.8 MB
 [+] org.gtk.Gtk3theme.Ambiance    x86_64      3.22         flathub        1.5 MB
-[+] org.baedert.corebird          x86_64      stable       flathub        7.3 MB
-[+] org.baedert.corebird.Locale   x86_64      stable       flathub       96.0 kB
+[+] org.gnome.podcasts          x86_64      stable       flathub        7.3 MB
+[+] org.gnome.podcasts.Locale   x86_64      stable       flathub       96.0 kB
 
-org.baedert.corebird installed
+org.gnome.podcasts permissions:
+   ipc                network            pulseaudio
+   wayland            x11                dri
+   file access [1]    dbus access [2]    bus ownership [3]
+
+   [1] xdg-run/dconf, ~/.config/dconf:ro
+   [2] ca.desrt.dconf
+   [3] org.mpris.MediaPlayer2.Podcasts
+
+org.gnome.podcasts installed
 
 Permanently add remote 'flathub'? [Y/n]: █
 ```
@@ -90,21 +155,48 @@ Permanently add remote 'flathub'? [Y/n]: █
 If the answer is y, the confirmation prompt is replaced by a status message and the command exits:
 
 ```
-$ flatpak install org.baedert.corebird
+$ flatpak install org.gnome.podcasts
 ID                                Arch        Version      Remote       Download
 [+] org.gnome.Platform            x86_64      3.26         flathub      294.7 MB
 [+] org.gnome.Platform.Locale     x86_64      3.26         flathub      107.8 MB
 [+] org.gtk.Gtk3theme.Ambiance    x86_64      3.22         flathub        1.5 MB
-[+] org.baedert.corebird          x86_64      stable       flathub        7.3 MB
-[+] org.baedert.corebird.Locale   x86_64      stable       flathub       96.0 kB
+[+] org.gnome.podcasts          x86_64      stable       flathub        7.3 MB
+[+] org.gnome.podcasts.Locale   x86_64      stable       flathub       96.0 kB
 
-org.baedert.corebird installed
+org.gnome.podcasts permissions:
+   ipc                network            pulseaudio
+   wayland            x11                dri
+   file access [1]    dbus access [2]    bus ownership [3]
+
+   [1] xdg-run/dconf, ~/.config/dconf:ro
+   [2] ca.desrt.dconf
+   [3] org.mpris.MediaPlayer2.Podcasts
+
+org.gnome.podcasts installed
 
 Remote 'flathub' permanently added
 $ █
 ```
 
-An experimental design for what the flatpak CLI could look like.
+## App installation, fuzzy search
+
+```
+$ flatpak install meld
+Found 'org.gnome.meld' in remote 'flathub'.
+
+Proceed with installation? [Y/n]: █
+```
+
+```
+$ flatpak install meld
+Two matches found:
+
+   ID                    Arch        Version      Remote       Download
+1. org.gnome.meld        x86_64      3.26         flathub      12 MB
+2. org.melder.Melder     x86_64      3.26         flathub      18 MB
+
+Selection (0 to abort): █
+```
 
 ## Uninstalling a single app
 
