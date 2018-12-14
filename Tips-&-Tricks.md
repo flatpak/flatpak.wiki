@@ -42,26 +42,16 @@ Note: If you just want to use the sdk instead of the platform like the above, a 
 
 # Downgrading
 
-It is possible to install an older build of an application (or runtime). Currently, this involves the ostree
-commandline utility.
+It is possible to install an older build of an application (or runtime).
 
-Here is an example of it can be done. In the example, /var/lib/flatpak/ is the (system-wide) flatpak installation where the application is installed, recipes is the name of the remote, and app/org.gnome.Recipes/x86_64/master is the flatpak ref, which is used as the ostree branch name.
 
-First, you pull older revisions into the ostree repository:
+First you look for the commit you are interested in:
 
 ```
-ostree --repo=/var/lib/flatpak/repo \
-       pull --depth=250 --commit-metadata-only \
-       recipes app/org.gnome.Recipes/x86_64/master
-```
-Then, you look for the commit you are interested in:
-
-```
-ostree --repo=/var/lib/flatpak/repo \
-       log app/org.gnome.Recipes/x86_64/master
+flatpak remote-info --log flathub org.gnome.Recipes
 ```
 
-Finally, you deploy the commit:
+Then you deploy the commit:
 
 ```
 flatpak update \
