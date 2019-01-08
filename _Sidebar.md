@@ -3,6 +3,10 @@
 * [Example Apps and Runtimes](Examples)
 * [Tips & Tricks](Tips-&-Tricks)
 
+**Information for Distributors**
+
+* [Hints for shipping Flatpak](Distribution)
+
 **Technical Details**
 
 * [Application Filesystem](Filesystem)
