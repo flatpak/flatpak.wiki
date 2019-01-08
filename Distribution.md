@@ -23,10 +23,12 @@ The default system installation is in `/var/lib/flatpak`, and you may want to in
 
 Flatpak will read static configuration in `/etc/flatpak`. You an predefine custom installations in `/etc/flatpak/installations.d` and remotes for the default system installation in `/etc/flatpak/remotes.d`, but it would be unusual for a distro package to do so.
 
+## Bash completion
+
+Shell completion is an important aspect of the Flatpak commandline UX. It provides completion files for both bash and zsh.
+
 ## Session setup
 
 Flatpak relies on adding its installation locations to the `XDG_DATA_DIRS` environment variable to make desktop shells find flatpak apps. To this end, it installs a shell snipplet in `/etc/profile.d` and a systemd user environment generator in `/usr/lib/systemd/user-environment-generators`. Both of these should be included in distro packages.
 
-## Bash completion
-
-Shell completion is an important aspect of the Flatpak commandline UX. It provides completion files for both bash and zsh.
+Flatpak also relies on `XDG_RUNTIME_DIR` as the location for transient data, such as the document portal fuse mountpoint in `$XDG_RUNTIME_DIR/doc`, or the instance directories for running sandboxes in `$XDG_RUNTIME_DIR/.flatpak`. The typical location for `XDG_RUNTIME_DIR` is `/run/user/$UID`.
