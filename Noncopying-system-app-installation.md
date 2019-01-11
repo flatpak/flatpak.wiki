@@ -36,7 +36,16 @@ The key problem above is that the unprivileged user process may hold an open fil
   * It canonicalizes permissions on the contents of the temporary pull directory, removing any setuid bits, then chowns the files to `root:root`
   * Now it calls into libOSTree to pull from the temporary directory into the system repo. libOSTree has already been taught to hardlink root-owned files (after verifying their checksums).
 
+# Open questions
+
+* What is the performance penalty of writing to the temporary directory via a (multi-process) FUSE filesystem?
+* How does it compare to the performance penalty of just copying the data, on SSD or HDD?
+
 # Rejected solutions
+
+## Add a "destructive pull" operation to libOSTree
+
+We could teach libOSTree to delete each object in the temporary repository after it has been verified and copied to the system repo. This would solve the "double disk space" issue, but not the "double disk IO" issue.
 
 ## `mount --bind` with a barrier directory
 
