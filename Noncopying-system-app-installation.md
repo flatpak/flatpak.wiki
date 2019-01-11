@@ -1,3 +1,5 @@
+_This page describes a **proposed** optimization._
+
 # Background
 
 Today, unprivileged users install a Flatpak to the system repo as follows:
