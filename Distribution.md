@@ -32,3 +32,7 @@ Shell completion is an important aspect of the Flatpak commandline UX. It provid
 Flatpak relies on adding its installation locations to the `XDG_DATA_DIRS` environment variable to make desktop shells find flatpak apps. To this end, it installs a shell snipplet in `/etc/profile.d` and a systemd user environment generator in `/usr/lib/systemd/user-environment-generators`. Both of these should be included in distro packages.
 
 Flatpak also relies on `XDG_RUNTIME_DIR` as the location for transient data, such as the document portal fuse mountpoint in `$XDG_RUNTIME_DIR/doc`, or the instance directories for running sandboxes in `$XDG_RUNTIME_DIR/.flatpak`. The typical location for `XDG_RUNTIME_DIR` is `/run/user/$UID`.
+
+## Other things to package
+
+Flatpak applications rely on portals, so you should also package xdg-desktop-portal and one of the backends, xdg-desktop-portal-gtk or xdg-desktop-portal-kde. It is recommended that the installing flatpak should also make the portals available via hard or soft package dependencies.
