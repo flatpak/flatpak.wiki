@@ -5,3 +5,4 @@ Here are some of the upcoming Flatpak/OSTree/repo-manager features being discuss
 * features needed for splitting Flathub into free and proprietary (Alex Larsson)
 * better support for deltas—being able to chain them, taking them out of the summary, etc. (Rob McQueen)
 * upstreaming Endless' app renaming support (Will Thompson)
+* Better reporting of download/diskspace sizes (Alex Larsson)
