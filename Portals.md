@@ -1,3 +1,5 @@
+_See also the [xdg-desktop-portal docs](https://flatpak.github.io/xdg-desktop-portal/portal-docs.html)._
+
 Portals are high-level session bus APIs that provide selective access to resources to sandboxed applications. The implicit expectation of portals is that the user will always be involved in granting or rejecting a portal request,
 thus most portal APIs will lead to user interaction in the form of dialogs.
 
