@@ -5,8 +5,6 @@ Since such dialogs must fit into the user experience of the desktop shell, the p
 
 ## The FileChooser portal
 
-(Note that the filechooser portal is not present in flatpak.git yet)
-
 The file chooser portal provides indirect file access to sandboxed applications. The basic idea of the portal is that sandboxed apps are not allowed to directly open files (outside the filesystem ''playground'' that is part of the sandbox). Instead, the portal can be used to selectively make files available inside the sandbox, via a fuse filesystem that is mounted at `/run/user/$uid/doc/`.
 
 A number of D-Bus services are working in concert to achieve this. The document portal service maintains a database of what apps have access to what files. This database is backing the fuse filesystem that is mounted at `/run/user/$uid/doc/` inside the sandbox. It is also mounted outside the sandbox, so you can easily inspect it. Per-application access permissions are stored using the permission store D-Bus service.
