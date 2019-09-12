@@ -25,7 +25,7 @@ Note: Only the failed module build directory will be there to look at. If you sp
 If you've just built an application and want to test it, you don't have to export the appdir to a repo and then install it. Instead you can use `flatpak build appdir bash` to get a shell in the application, so you can test it.
 
 Note: This will be a typical "build" environment, so the app may not have access to all the permissions it requests. If you need these you have to manually specify them again. If you're using flatpak-builder to
-build the app you can use the `flatpak-builder --run` helper which will automatically call `flatpak build` with all the finish-args that your manifest specified.
+build the app you can use the `flatpak-builder --run` helper which will automatically call `flatpak build` with all the finish-args that your manifest specified, except filesystem ones.
 
 # Testing an app with a different runtime
 
