@@ -19,7 +19,7 @@
 
 * [Flatpak Build Service](Flatpak-Build-Service)
 * [Goals](Flatpak-Build-Service-Goals)
-* [Workflows](Flatpak-Build-Service-Workflows)
+* [Workflows](Flatpak-Build-Service-Workflows-Example)
 * [Relevant Art](Flatpak-Build-Service-Relevant-Art)
 * [Designs](Flatpak-Build-Service-Designs)
 
