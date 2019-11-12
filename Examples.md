@@ -1,6 +1,6 @@
 # A list of source repositories with example applications
 
-This page is an unfiltered list, containing experimental builds. If you want to try installing Flatpaks, the [apps page on flatpak.org](http://flatpak.org/apps.html) is a better resource.
+This page is an unfiltered list, containing experimental builds. If you want to try installing Flatpaks, [Flathub.org](http://flatpak.org/apps.html) is a better resource.
 
 ## Runtimes and SDKs
 
