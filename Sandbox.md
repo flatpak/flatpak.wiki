@@ -5,6 +5,8 @@ the `CAP_SYS_ADMIN` and `CAP_NET_ADMIN` capabilities. It can either use non-priv
 
 ## The current Flatpak sandbox
 
+> TIP: Run `flatpak run --command=bash REF` where REF names an installed application such as org.gnome.Recipes, to explore a Flatpak app's sandbox. 
+
 The current default sandbox of Flatpak setup is:
 
  * All processes run as the user with no capabilities
@@ -131,3 +133,6 @@ There are some initial designs for [the Portal user experience for GNOME](https:
 Existing portal APIs:
 
  * [Document Portal](../wiki/DocumentPortal)
+
+## See also
+[Flatpak application filesystem organization](https://github.com/flatpak/flatpak/wiki/Filesystem)
