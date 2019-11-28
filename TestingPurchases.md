@@ -27,7 +27,7 @@ id) and the second to "buy" the app (just click the link to buy it).
 
 ## Running your own flat-manager
 
-To get a feeling for how the server is set up, you can use the existing up API server, but with a local repo. To do this you need flat-manager from git master. Then you configure it as per README.md, but add this line to the example repo config [here](https://github.com/flatpak/flat-manager/blob/master/example-config.json#L5):
+To get a feeling for how the server is set up, you can use the existing API server, but with a local repo. To do this you need flat-manager from git master. Then you configure it as per README.md, but add this line to the example repo config [here](https://github.com/flatpak/flat-manager/blob/master/example-config.json#L5):
 ```
 "require-auth-for-token-types": [2],
 ```
