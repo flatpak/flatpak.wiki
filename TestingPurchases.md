@@ -17,7 +17,7 @@ $ ./flatpak-sample-authenticator --replace --no-idle-exit
 
 Then you can configure flatpak to use it and install a protected app like this:
 ```
-$ flatpak remote-add --user --no-gpg-verify --authenticator-name=org.flatpak.Authenticator.Sample --authenticator-options='{"url": <"http://flatauth.mooo.com:6043">}' test-auth http://flatauth.mooo.com:6042/repo/testauth
+$ flatpak remote-add --user --no-gpg-verify --authenticator-name=org.flatpak.Authenticator.Sample --authenticator-option=url="http://flatauth.mooo.com:6043" test-auth http://flatauth.mooo.com:6042/repo/testauth
 $ flatpak install --user test-auth org.gnome.eog
 ```
 
