@@ -98,3 +98,17 @@ flatpak build-update-repo --generate-static-deltas \
 ```
 
 Note that if you use --require-changes when doing several builds for different architectures from the same git commit, you may see some scary git output in the log about 'detached HEADs' - those are safe to ignore here.
+
+# Adding languages
+
+If you want to install locales for other languages that the one you are using, it is possible to add extra language with the following command:
+
+```
+flatpak config --set extra-languages "nb;nn;fr"
+```
+
+Replace the value with a semi-colon separated list of the language codes you want to have installed.
+
+Then update with `flatpak update`. If the languages are not installed. It will automatically download extra languages. This does not uninstall removed languages.
+
+For more details: https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-config
