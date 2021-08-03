@@ -47,6 +47,6 @@ If you are using an operating system where `bwrap` is [setuid](#setuid) by defau
 * Make the `bwrap` executable non-setuid:
     * If you are using a Debian-based system: `sudo dpkg-statoverride --update --add root root 0755 /usr/bin/bwrap`
     * If you are using an Arch Linux-based system: install the `bubblewrap` package instead of `bubblewrap-suid`
-    * If you are using Gentoo: disable the `suid` USE flag for the `bubblewrap package
+    * If you are using Gentoo: disable the `suid` USE flag for the `bubblewrap` package
     * Otherwise: `sudo chmod u-s /usr/bin/bwrap` (you will need to repeat this every time you upgrade `bubblewrap`)
 * `systemctl --user restart flatpak-portal.service`, or log out and back in
