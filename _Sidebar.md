@@ -6,6 +6,7 @@
 **Information for Distributors**
 
 * [Hints for shipping Flatpak](Distribution)
+* [User namespace requirements](User-namespace-requirements)
 
 **Technical Details**
 
