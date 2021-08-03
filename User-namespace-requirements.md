@@ -12,8 +12,8 @@ This mode is available in most recent operating systems in their default configu
 
 * all recent versions of Ubuntu, Fedora, etc.
 * Debian version 11 or newer, in its default configuration
+* Red Hat Enterprise Linux version 8 or newer, in its default configuration
 * Arch Linux with the default `linux` kernel and the `bubblewrap` package
-* (Unconfirmed) Red Hat Enterprise Linux version 8 or newer?
 
 If you are designing an operating system or tuning system parameters, the requirements for this mode are:
 
