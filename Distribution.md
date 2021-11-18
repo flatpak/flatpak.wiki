@@ -4,15 +4,7 @@ Flatpak is designed to be shipped as part of a Linux distribution.
 
 ## Building Flatpak
 
-Flatpak uses traditional autotools. The standard
-
-```
-./autogen.sh
-./configure
-make
-make install
-```
-should be sufficient to get Flatpak built.
+See https://github.com/flatpak/flatpak/blob/master/CONTRIBUTING.md
 
 ## Filesystem layout
 
