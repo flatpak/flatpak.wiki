@@ -53,7 +53,7 @@ $ curl http://127.0.0.1:8080/repo/stable/objects/32/820032f58cb1229edffdc66dc829
 ```
 At this point we can add a remote to this repo so we can test with flatpak:
 ```
-$ flatpak remote-add --user --no-gpg-verify --authenticator-name=org.flatpak.Authenticator.Sample --authenticator-options='{"url": <"http://flatauth.mooo.com:6043">}'  local-test-auth http://127.0.0.1:8080/repo/stable
+$ flatpak remote-add --user --no-gpg-verify --authenticator-name=org.flatpak.Authenticator.Sample --authenticator-option=url="http://flatauth.mooo.com:6043"  local-test-auth http://127.0.0.1:8080/repo/stable
 $ flatpak install --user local-test-auth org.gnome.eog
 ```
 
