@@ -64,7 +64,6 @@ However, the actual server setup is pretty simple.
 
 First check out https://github.com/alexlarsson/flat-auth/, then create a file called `authconfig.py` containing something like:
 ```
-baseURL='http://flatauth.mooo.com:6043'
 api_secret="this is top sekrit"
 repo_secret="secret"
 googleClientID = ... here goes the google app id
