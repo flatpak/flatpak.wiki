@@ -73,7 +73,7 @@ googleClientSecret = ... here goes the google app secret
 
 And then run it with:
 ```
-$ flask-3 run --host=0.0.0.0 --port=6043
+$ FLASK_APP=auth.py flask-3 run --host=0.0.0.0 --port=6043
 ```
 
 Obviously you need to change the base url to wherever you server runs. You also need to tweak the flatpak remote setup to use this uri instead of the old one.
