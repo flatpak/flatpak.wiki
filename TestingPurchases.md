@@ -34,7 +34,7 @@ To get a feeling for how the server is set up, you can use the existing API serv
 
 This will make flat-manager require a token matching the ref for all commits with `token-type` 2.
 
-Now, build something we want to test, I'm using [eye of gnome](org.gnome.eog) as an example here:
+Now, build something we want to test, I'm using [eye of gnome](https://github.com/flathub/org.gnome.eog) as an example here:
 
 ```
 $ flatpak-builder --repo build-repo builddir org.gnome.eog.yml
