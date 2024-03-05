@@ -26,7 +26,7 @@ If you are designing an operating system or tuning system parameters, the requir
 
 This mode is a fallback for older operating systems where the kernel either does not support user namespaces, or has been configured to disallow their use by unprivileged users.
 
-**Some Flatpak features will not work in this mode.** In particular, this affects anything that needs `flatpak-spawn --share-pids` or `flatpak-spawn --expose-pids`, including [Chromium](https://github.com/flathub/org.chromium.Chromium) and some features of [Steam](https://github.com/flathub/com.valvesoftware.Steam). We expect that increasingly many Flatpak apps will require unprivileged bubblewrap in future.
+**This mode is not recommended, and some Flatpak apps and features will not work.** In particular, this affects anything that needs `flatpak-spawn --share-pids` or `flatpak-spawn --expose-pids`, including [Chromium](https://github.com/flathub/org.chromium.Chromium) and [Steam](https://github.com/flathub/com.valvesoftware.Steam). We expect that increasingly many Flatpak apps will require unprivileged bubblewrap in future.
 
 Only a few operating systems are known to need this:
 
