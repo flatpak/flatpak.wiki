@@ -1,3 +1,9 @@
+See https://docs.flatpak.org/en/latest/tips-and-tricks.html
+
+<details>
+
+<summary>Old content</summary>
+
 # Debugging
 
 To debug a flatpak application, these steps might be helpful:
@@ -112,3 +118,5 @@ Replace the value with a semi-colon separated list of the language codes you wan
 Then update with `flatpak update`. If the languages are not installed. It will automatically download extra languages. This does not uninstall removed languages.
 
 For more details: https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-config
+
+</details>
