@@ -1,3 +1,10 @@
+See https://docs.flatpak.org/en/latest/multiarch.html
+
+<details>
+
+<summary>Old content</summary>
+
+
 Certain 64-bit applications may include and execute 32-bit programs, therefore needing a mixed “multiarch” userland. By default the [sandbox](Sandbox) disallows running 32-bit programs; the restriction can be lifted by finishing the build with `--allow=multiarch`. While **it is recommended to avoid packaging together mixed 64-bit and 32-bit binaries**, this might not always be possible when:
 
 - The application uses binaries originally not built with the application (e.g. downloaded from the network, or supplied by the user), which might be 32-bit.
@@ -48,3 +55,5 @@ This approach might be desirable when there is a sizeable number of application 
 Similar to the [mixed runtime](#mixed-runtime) approach, but instead of providing 32-bit libraries within the runtime/SDK, a dangling symbolic link is added at the location where the dynamic linker is expected to be (`/lib/ld-linux.so.2` for x86, see table above for other architectures), pointing to a location under `/app` (e.g. pointing to `/app/lib/ld-linux.so.2`). From this point on, the application bundles are responsible of providing the 32-bit dynamic linker, basic user space libraries, and the additional libraries needed by the application.
 
 This approach might be desirable when there is a few application bundles using 32-bit libraries, as it does not add weight to the runtime, at the cost of slightly increasing the burden on application packagers.
+
+</details>
