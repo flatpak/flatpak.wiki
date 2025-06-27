@@ -1,3 +1,9 @@
+See https://docs.flatpak.org/en/latest/extension.html
+
+<details>
+
+<summary>Old content</summary>
+
 An extension is an optional piece that can be plugged into a filesystem. They can be created for both applications and runtimes and are used for several purposes:
 
  * To separate translations and debug information from each application. Since these parts can be large and are not always wanted, it makes sense to allow them to be optionally installed alongside the application.
@@ -17,3 +23,5 @@ More complicated extension points can accept multiple extensions that are mounte
     subdirectories=true
 
 Here, the `subdirectories=true` key means that an extension with the `org.freedesktop.Platform.GStreamer.mp3` ID would be mounted within `/usr/lib/extensions/gstreamer-1.0/mp3` in the sandbox. This is how the `org.freedesktop.Platform` knows where to look for GStreamer plugins.
+
+</details>
