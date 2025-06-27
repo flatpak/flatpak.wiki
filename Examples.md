@@ -2,7 +2,7 @@ See https://docs.flatpak.org/en/latest/available-runtimes.html
 
 <details>
 
-<summary>Content</summary>
+<summary>Old content</summary>
 
 
 # A list of source repositories with example applications
