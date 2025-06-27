@@ -1,3 +1,10 @@
+See https://docs.flatpak.org/en/latest/available-runtimes.html
+
+<details>
+
+<summary>Content</summary>
+
+
 # A list of source repositories with example applications
 
 This page is an unfiltered list, containing experimental builds. If you want to try installing Flatpaks, [Flathub.org](http://flatpak.org/apps.html) is a better resource.
@@ -49,3 +56,5 @@ This page is an unfiltered list, containing experimental builds. If you want to 
 - [Codeblocks](https://github.com/endlessm/codeblocks-flatpak)
 - [PPSSPP](https://github.com/Barthalion/flatpak-ppsspp)
 - [Endless Sky](https://github.com/Barthalion/flatpak-endless-sky)
+
+</details>
