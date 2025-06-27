@@ -1,4 +1,8 @@
-_See also the [xdg-desktop-portal docs](https://flatpak.github.io/xdg-desktop-portal/portal-docs.html)._
+See https://flatpak.github.io/xdg-desktop-portal/docs/
+
+<details>
+
+<summary>Old content</summary>
 
 Portals are high-level session bus APIs that provide selective access to resources to sandboxed applications. The implicit expectation of portals is that the user will always be involved in granting or rejecting a portal request,
 thus most portal APIs will lead to user interaction in the form of dialogs.
@@ -129,3 +133,5 @@ The `impl` interface name for a portal interface is obtained by replacing the `o
 The `impl` interface has all the same methods as the portal interface, with two additional string parameters prepended to the argument list: the first string is the bus name of the application making the call, the second string is its application id.
 
 The `impl` interface also has all the same signals as the portal interface, with one additional parameter prepended to the argument list: the bus name of the application that this signal should be directed back at.
+
+</details>
